@@ -207,7 +207,7 @@ function aplicarImp(){const{modo,res}=impEstado;let nuevos=0,act=0;const marcar=
 let origenModo='crear',partesSel={};
 function abrirOrigen(modo){origenModo=modo;partesSel={};
  $('orit').textContent=modo==='actualizar'?`Actualizar «${D.perfiles[catI].nombre}» desde Word`:'Crear perfil desde Word';
- $('oriuno').querySelector('small').textContent=modo==='actualizar'?'Un archivo con los 7 documentos seguidos.':'Un archivo con los 7 documentos seguidos. Puede elegir varios expedientes a la vez: se crea un perfil por cada uno.';
+ $('oriuno').querySelector('small').textContent=modo==='actualizar'?'Un archivo con los 6 documentos seguidos.':'Un archivo con los 6 documentos seguidos. Puede elegir varios expedientes a la vez: se crea un perfil por cada uno.';
  $('oripartes').hidden=true;renderPartes();$('origen').classList.add('on');$('oriuno').focus()}
 function renderPartes(){$('partes').innerHTML=DOCLIST.map(([k,n],i)=>`<div class="parte"><span><b>${i+1}. ${esc(n)}</b><small>${partesSel[k]?'📎 '+esc(partesSel[k].name):'sin adjuntar'}</small></span>
   <span class="pbtn">${partesSel[k]?`<button type="button" class="btn sm" data-quitarp="${k}" aria-label="Quitar ${esc(n)}">×</button>`:''}<button type="button" class="btn sm" data-parte="${k}">${partesSel[k]?'Cambiar':'Adjuntar'}</button></span></div>`).join('');

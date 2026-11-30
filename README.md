@@ -2,15 +2,14 @@
 
 Llena automáticamente el expediente de un contrato de prestación de servicios (contratación directa) a partir de unos 12 datos, y lo entrega en **Word**, en **PDF** o directo a la **impresora**, siempre con el membrete del hospital: logo y escudo arriba, marca de agua y pie de página.
 
-Los 7 documentos:
+Los 6 documentos:
 
 1. Requerimiento de necesidad
-2. Estudios previos (completos: justificación, riesgos, criterios, garantías, estudio jurídico…)
+2. Estudios previos (16 puntos: necesidad y su justificación, conveniencia, condiciones técnicas, riesgos, criterios, garantías, estudio jurídico…)
 3. Certificado de idoneidad
-4. Designación de supervisión
-5. Notificación al supervisor
-6. Contrato (las 30 cláusulas completas)
-7. Acta de inicio
+4. Designación de supervisión, con la notificación al supervisor
+5. Contrato (las 30 cláusulas completas)
+6. Acta de inicio
 
 Trae un catálogo de **28 perfiles** sacados de los expedientes reales de 2026 y un **registro de contratistas**: al digitar una cédula ya registrada, los datos de la persona se llenan solos y se ven sus contratos anteriores.
 
@@ -70,7 +69,7 @@ software-contratacion/
 ├── src/
 │   ├── template.html           # pantalla y estilos
 │   ├── app.js                  # formulario, cálculos, validación, catálogo, ajustes, guardado
-│   ├── documentos.js           # TEXTO de los 7 documentos (aquí se corrige la redacción)
+│   ├── documentos.js           # TEXTO de los 6 documentos (aquí se corrige la redacción)
 │   ├── exportar.js             # vista previa, Word (.docx) y PDF
 │   ├── contratistas.js         # registro de contratistas por cédula
 │   └── inicio.js               # arranque
@@ -109,7 +108,7 @@ En la pestaña **Catálogo de perfiles**:
 Al pulsar 📎, el programa pregunta **cómo tiene los documentos**:
 
 - **Todo en un solo Word**: el expediente completo en un archivo. Para crear, puede elegir varios expedientes a la vez.
-- **Un Word por documento**: siete casillas (Necesidad, Estudios previos, Idoneidad, Designación, Notificación, Contrato, Acta de inicio) para adjuntar cada uno por separado. Se pueden adjuntar solo los que tenga. Lo más completo sale de los Estudios previos; si faltan, el objeto, las obligaciones, los alcances, el rubro, el valor y el plazo se toman del Contrato y del Acta.
+- **Un Word por documento**: seis casillas (Necesidad, Estudios previos, Idoneidad, Designación y notificación, Contrato, Acta de inicio) para adjuntar cada uno por separado. Se pueden adjuntar solo los que tenga. Lo más completo sale de los Estudios previos; si faltan, el objeto, las obligaciones, los alcances, el rubro, el valor y el plazo se toman del Contrato y del Acta.
 
 El Word se lee dentro del navegador: el documento no se sube a internet.
 
@@ -126,7 +125,7 @@ python3 build.py
 - **Word**: letra Arial Narrow 10,5, como los expedientes originales. Se puede editar normalmente.
 - **PDF**: letra Liberation Sans, de las mismas medidas que Arial. Puede tener una o dos páginas más que el Word.
 - Los márgenes de arriba y de abajo se ajustaron para que el texto no tape el logo ni el pie.
-- La numeración de los estudios previos quedó corrida de 1 a 17 (en los originales se repetía).
+- La numeración de los estudios previos va de 1 a 16 (la justificación es el 1.1).
 
 ## Hoja de ruta sugerida
 
