@@ -1635,7 +1635,7 @@
   },
   {
    "id": "bacteriologos",
-   "nombre": "Bacteriólogo(a)",
+   "nombre": "Bacteriólogo(a) – Laboratorio clínico",
    "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO BACTERIÓLOGO PARA APOYAR LA PRESTACIÓN DE LOS SERVICIOS DEL LABORATORIO CLÍNICO, DESARROLLANDO LAS ACTIVIDADES PROPIAS DE SU PERFIL PROFESIONAL, CON EL FIN DE GARANTIZAR LA CONTINUIDAD, OPORTUNIDAD, CALIDAD Y SEGURIDAD EN EL PROCESAMIENTO DE MUESTRAS BIOLÓGICAS Y DEMÁS PROCEDIMIENTOS INHERENTES AL LABORATORIO CLÍNICO, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS PROTOCOLOS INSTITUCIONALES, LOS ESTÁNDARES DE CALIDAD Y LAS NECESIDADES DEL SERVICIO, PARA LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
    "tipo": "SERVICIOS PROFESIONALES",
    "obligaciones": [
@@ -1695,7 +1695,84 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Bacteriólogo(a)",
+   "variante": "Laboratorio clínico"
+  },
+  {
+   "id": "bacteriologo-disponibilidad",
+   "nombre": "Bacteriólogo(a) – Turnos de disponibilidad",
+   "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO BACTERIÓLOGA EN EL LABORATORIO CLÍNICO DE LA EMPRESA SOCIAL DEL ESTADO CUBRIENDO TURNOS DE DISPONIBILIDADES, PARA LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+   "tipo": "SERVICIOS PROFESIONALES",
+   "obligaciones": [
+    "Prestar los servicios profesionales de Bacteriólogo(a) para apoyar la gestión operativa y asistencial del laboratorio clínico de la E.S.E., asegurando la atención oportuna, continua y segura conforme a la demanda del servicio.",
+    "Realizar la toma, recepción, preparación, procesamiento, lectura e interpretación de muestras biológicas (hematología, microbiología, coprología, uroanálisis, química sanguínea, entre otros), cumpliendo estrictamente con los manuales de procedimientos del laboratorio.",
+    "Ejecutar, registrar y evaluar diariamente los controles de calidad internos de los equipos y reactivos, así como participar en la gestión y reporte de los controles de calidad externos, reportando de inmediato cualquier desviación técnica al supervisor del contrato.",
+    "Validar y registrar oportunamente los resultados de los exámenes de laboratorio en la plataforma informática o registro institucional dispuesto por la E.S.E., garantizando la veracidad, confidencialidad y trazabilidad de los datos.",
+    "Identificar, notificar e informar de manera prioritaria e inmediata los resultados con valores de pánico o críticos al médico tratante o al área asistencial correspondiente, registrando la novedad según el protocolo institucional.",
+    "Aplicar la política e indicadores de Seguridad del Paciente, previniendo, gestionando y reportando eventos adversos, incidentes o fallas en las barreras de seguridad asociadas al proceso de laboratorio clínico.",
+    "Cumplir rigurosamente las normas de bioseguridad, el uso permanente de Elementos de Protección Personal (EPP) y los protocolos de manejo y segregación de residuos hospitalarios y similares (PGIRASA).",
+    "Realizar la verificación inicial, calibración básica, limpieza y mantenimiento de primer nivel del instrumental y equipos asignados al área, reportando oportunamente las fallas técnicas o requerimientos de mantenimiento correctivo/preventivo.",
+    "Apoyar la verificación de fechas de vencimiento, lote, semaforización y correctas condiciones de almacenamiento y conservación (cadena de frío) de los reactivos e insumos del laboratorio clínico.",
+    "Ajustar el desarrollo de sus actividades a la normatividad vigente en salud (Sistema Obligatorio de Garantía de Calidad - SOGCS), las guías de práctica clínica, procedimientos y protocolos institucionales adoptados por la E.S.E.",
+    "Presentar los informes periódicos de actividades ejecutadas que requiera la supervisión del contrato, junto con las planillas de soporte de pago a los sistemas de seguridad social integral (salud, pensión y ARL) como requisito para el trámite de pago.",
+    "Desarrollar las demás actividades profesionales del área de bacteriología que correspondan a la naturaleza del contrato, requeridas para garantizar la continuidad del servicio de salud según los lineamientos de la E.S.E. Hospital Local María La Baja.",
+    "Diligenciar de manera oportuna, clara, completa y veraz la historia clínica e instrumentos de registro institucional (físicos o digitales), conforme a la Resolución 1995 de 1999 y normatividad complementaria.",
+    "Garantizar la calidad del dato para la consolidación de los RIPS (Registros Individuales de Prestación de Servicios de Salud) y reportes de metas físicas/indicadores del servicio.",
+    "Cumplir con los estándares del Sistema Obligatorio de Garantía de Calidad en Salud (SOGCS) y las metas de seguridad del paciente adoptadas por la E.S.E. Hospital Local María La Baja.",
+    "Notificar de manera inmediata las fallas de atención, eventos adversos e incidentes detectados durante la prestación del servicio, participando en sus comités de análisis cuando sea requerido."
+   ],
+   "supervisor": "cie",
+   "alcances": [
+    "Ejecutar el procesamiento de muestras biológicas en las áreas de hematología, química sanguínea, coprología, uroanálisis, microbiología, inmunología y demás pruebas autorizadas dentro del portafolio de la E.S.E.",
+    "Validar, interpretar y firmar los resultados de los exámenes de laboratorio con rigor profesional y estricto apego a los tiempos de entrega (oportunidad).",
+    "Garantizar la aplicación de los Controles de Calidad Internos (CCI) y participar activamente en los Programas de Control de Calidad Externo (CCE).",
+    "Cumplir y hacer cumplir las normas de bioseguridad, el plan de gestión integral de residuos hospitalarios (PGIRASA) y las guías de manejo de muestras.",
+    "Notificar e intervenir de manera inmediata los valores críticos reportados en las muestras, activando las alertas al personal médico correspondiente.",
+    "Registrar oportunamente el ingreso, procesamiento y entrega de resultados en el sistema de información asistencial de la E.S.E.",
+    "Reportar de forma prioritaria las enfermedades de notificación obligatoria (SIVIGILA) según las directrices del Ministerio de Salud y Protección Social.",
+    "Verificar la calibración, mantenimiento preventivo/correctivo y adecuado funcionamiento de los equipos e insumos a su cargo, reportando cualquier anomalía a la dirección o coordinación técnica.",
+    "Participar en las capacitaciones, comités institucionales, auditorías y procesos de acreditación o habilitación en los que sea requerida su presencia técnica."
+   ],
+   "necesidad": [
+    "La E.S.E. Hospital Local María La Baja, en cumplimiento de su función constitucional y legal de prestar servicios de salud con calidad, oportunidad, seguridad y continuidad a la población de su área de influencia, requiere mantener operativo y fortalecido el servicio de laboratorio clínico, el cual resulta fundamental como apoyo diagnóstico en los procesos de atención asistencial en urgencias, hospitalización, consulta externa y programas de promoción y prevención.",
+    "La E.S.E. Hospital Local María La Baja requiere contratar los servicios profesionales de un bacteriólogo para fortalecer la atención del Laboratorio Clínico, garantizando la continuidad, oportunidad y calidad en la prestación del servicio, así como la cobertura de las disponibilidades requeridas por la institución.",
+    "Para garantizar la correcta ejecución de la fase preanalítica, analítica y postanalítica del laboratorio, así como el cumplimiento de los estándares del Sistema Obligatorio de Garantía de Calidad en Salud (SOGCS) fijados por la normatividad vigente, la Institución requiere disponer de talento humano profesional idóneo con formación especializada en Bacteriología.",
+    "Dado que la capacidad operativa actual del personal de planta de la entidad es insuficiente para absorber la demanda continua y permanente de procesamiento de muestras biológicas y procedimientos inherentes al área, se hace indispensable la vinculación de un profesional en Bacteriología bajo la modalidad de prestación de servicios profesionales.",
+    "Esta contratación permitirá prevenir represamientos en el diagnóstico, garantizar la oportunidad y confiabilidad en la entrega de resultados técnicos, velar por la estricta aplicación de los controles de calidad y protocolos de bioseguridad institucionales, y asegurar la atención integral y segura de los usuarios que acuden a la E.S.E. Hospital Local María La Baja."
+   ],
+   "conveniencia": [],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área hospitalaria que coadyuven a la labor de seguridad y protección de los elementos físicos, materiales y talento humano."
+   ],
+   "rubro": "AC.2.4.5.02.09.01",
+   "rubroNombre": "Honorarios profesionales",
+   "idoneidad": "",
+   "vigTexto": "",
+   "mesesSug": 1,
+   "valorSug": 640000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "LAURA VANESSA MORALES DÍAZ",
+    "ndoc": "1052347891",
+    "sexo": "f",
+    "cdp": "2026.CEN.02.000907",
+    "rp": "2026.CEN.02.000907",
+    "consec": 105,
+    "fnec": "2026-08-31",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "vigSug": {
+    "vmodo": "dias",
+    "meses": 0,
+    "vdias": 5
+   },
+   "pagoSug": {
+    "pmodo": "unico"
+   },
+   "grupo": "Bacteriólogo(a)",
+   "variante": "Turnos de disponibilidad"
   },
   {
    "id": "enfermeras",
@@ -2175,6 +2252,7 @@
   "C-HLMLB-20260901-01",
   "C-HLMLB-20260901-08",
   "C-HLMLB-20260901-09",
+  "C-HLMLB-20260901-105",
   "C-HLMLB-20260901-15",
   "C-HLMLB-20260901-18",
   "C-HLMLB-20260901-19",
