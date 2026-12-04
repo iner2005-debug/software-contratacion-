@@ -376,7 +376,7 @@
   },
   {
    "id": "aux-enfermeria-cons-externa",
-   "nombre": "Auxiliar de enfermería – consulta externa",
+   "nombre": "Auxiliar de enfermería – Consulta externa",
    "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR DE ENFERMERIA PARA DESARROLLAR LAS ACTIVIDADES ASISTENCIALES INHERENTES A SU PERFIL EN EL SERVICIO DE CONSULTA EXTERNA, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS PROTOCOLOS INSTITUCIONALES, LOS ESTÁNDARES DE CALIDAD Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
    "tipo": "APOYO A LA GESTIÓN",
    "obligaciones": [
@@ -416,11 +416,13 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Auxiliar de enfermería",
+   "variante": "Consulta externa"
   },
   {
    "id": "aux-enfermeria-urgencias",
-   "nombre": "Auxiliar de enfermería – urgencias",
+   "nombre": "Auxiliar de enfermería – Urgencias",
    "objeto": "PRESTACION DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR DE ENFERMERIA EN EL AREA DE URGENCIAS DE LA EMPRESA SOCIAL DEL ESTADO HOSPITAL LOCAL MARIA LA BAJA.",
    "tipo": "APOYO A LA GESTIÓN",
    "obligaciones": [
@@ -463,7 +465,9 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Auxiliar de enfermería",
+   "variante": "Urgencias"
   },
   {
    "id": "auxiliares-de-farmacia",
@@ -2110,6 +2114,7 @@
   "C-HLMLB-20260901-25",
   "C-HLMLB-20260901-42",
   "C-HLMLB-20260901-43",
+  "C-HLMLB-20260901-44",
   "C-HLMLB-20260901-45",
   "C-HLMLB-20260901-46",
   "C-HLMLB-20260901-54",
