@@ -1972,7 +1972,7 @@
   },
   {
    "id": "vacunadoras",
-   "nombre": "Vacunador(a)",
+   "nombre": "Vacunador(a) – Vacunadora – PAI",
    "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO VACUNADORA PARA DESARROLLAR LAS ACTIVIDADES INHERENTES A SU PERFIL, RELACIONADAS CON EL PROGRAMA AMPLIADO DE INMUNIZACIONES (PAI), DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
    "tipo": "APOYO A LA GESTIÓN",
    "obligaciones": [
@@ -2037,7 +2037,67 @@
      2000000,
      2000000
     ]
-   }
+   },
+   "grupo": "Vacunador(a)",
+   "variante": "Vacunadora – PAI"
+  },
+  {
+   "id": "vacunacion-apoyo-administrativo",
+   "nombre": "Vacunador(a) – Apoyo administrativo al PAI",
+   "objeto": "PRESTACIÓN DE SERVICIOS Y APOYO ADMINISTRATIVO PARA DESARROLLAR LAS ACTIVIDADES INHERENTES A SU PERFIL, RELACIONADAS CON EL PROGRAMA AMPLIADO DE INMUNIZACIONES DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA E.S.E. HOSPITAL LOCAL DE MARIA LA BAJA.",
+   "tipo": "APOYO A LA GESTIÓN",
+   "obligaciones": [
+    "Mantener los lugares y elementos directamente involucrados con la atención del paciente con las condiciones de asepsia necesaria.",
+    "Ejecutar el procedimiento de vacunación a la población objeto (infantil, gestantes, adulto mayor, etc.) de acuerdo con el esquema nacional vigente del Programa Ampliado de Inmunizaciones (PAI) y los lineamientos técnicos del Ministerio de Salud.",
+    "Garantizar el estricto control, mantenimiento y monitoreo diario de la cadena de frío de los biológicos a su cargo, registrando las temperaturas en los formatos institucionales establecidos para asegurar la potencia y conservación de las vacunas.",
+    "Diligenciar de manera oportuna, veraz y con calidad los carnés de vacunación, el sistema de información nominal (PAIWEB), los diarios de campo y demás herramientas de registro clínico o administrativo exigidas por la E.S.E.",
+    "Participar activamente en el desarrollo de las jornadas intramurales (en sede) y extramurales (brigadas, microprogramación, vacunación casa a casa) según el cronograma y las necesidades del Hospital Local María La Baja.",
+    "Realizar el seguimiento de cohortes y la búsqueda activa comunitaria e institucional de población objeto con esquemas incompletos, con el fin de disminuir los índices de deserción y alcanzar las metas de cobertura asignadas.",
+    "Clasificar y disponer los residuos hospitalarios y similares generados durante la actividad de vacunación (en especial los cortopunzantes y biológicos), dando estricto cumplimiento al Plan de Gestión Integral de Residuos Hospitalarios (PGIRH) de la institución.",
+    "Brindar orientación, información y educación clara a los usuarios, padres o cuidadores sobre la importancia de las vacunas, las dosis pendientes, las posibles reacciones adversas (ESAVI) y los cuidados post-vacunación.",
+    "Detectar y notificar de manera inmediata al área de epidemiología o coordinación del PAI cualquier caso sospechoso de evento adverso derivado de la inmunización, siguiendo los protocolos de vigilancia en salud pública.",
+    "Apoyar en el control de inventarios de biológicos, jeringas y demás insumos del servicio, reportando oportunamente las fechas de vencimiento, saldos y necesidades de stock para evitar el desabastecimiento o la pérdida de insumos.",
+    "Cumplir rigurosamente con las normas de bioseguridad, técnicas de asepsia y lavado de manos antes, durante y después de la atención a cada usuario, protegiendo su integridad y la del paciente.",
+    "Asistir y participar en las asistencias técnicas, capacitaciones, comités o reuniones de evaluación del PAI convocadas por la E.S.E., la Secretaría de Salud o entes de control, con el fin de actualizar conocimientos y evaluar indicadores.",
+    "Elaborar y presentar al supervisor del contrato un informe mensual detallado de las actividades desarrolladas, consolidando las dosis aplicadas y los soportes requeridos presentando Cuenta de Cobro y anexando planilla de seguridad social debidamente pagada para el respectivo trámite de pago, previa certificado de cumplimiento del supervisor de la entidad."
+   ],
+   "supervisor": "cie",
+   "alcances": [
+    "La contratación tiene como limites satisfacer la necesidad presentada, para la PRESTACION DE SERVICIOS Y APOYO ADMINISTRATIVO PARA DESARROLLAR LAS ACTIVIDADES INHERENTES A SU PERFIL, RELACIONADAS CON EL PROGRAMA AMPLIADO DE INMUNIZACIONES DE CONFORMIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA E.S.E. HOSPITAL LOCAL DE MARIA LA BAJA.",
+    "Abarca desde la recepción y verificación de los insumos y vacunas asignadas, el control estricto y diario de la cadena de frío, la preparación del material de asepsia, hasta la aplicación segura del biológico siguiendo las técnicas de inmunización vigentes.",
+    "Comprende el registro nominal e inmediato en el sistema PAIWEB (o la plataforma que haga sus veces), el diligenciamiento físico de los carnés de vacunación, los libros de diario y la consolidación de datos para la generación de los informes estadísticos requeridos por la supervisión.",
+    "Incluye la identificación oportuna, abordaje inicial y reporte inmediato a los canales institucionales de cualquier Evento Supuestamente Atribuido a la Vacunación o Inmunización (ESAVI)."
+   ],
+   "necesidad": [
+    "El Programa Ampliado de Inmunizaciones (PAI) constituye una de las estrategias prioritarias de salud pública de mayor impacto a nivel global y nacional, cuyo objetivo primordial es disminuir las tasas de morbilidad y mortalidad causadas por enfermedades inmunoprevenibles (como tuberculosis, hepatitis B, difteria, tos ferina, tétanos, polio, sarampión, rubéola, parotiditis, entre otras), mediante la aplicación de biológicos a la población objeto (menores de 5 años, mujeres en edad fértil, gestantes, adultos mayores y grupos de riesgo).",
+    "La E.S.E. Hospital Local María La Baja, como institución prestadora de servicios de salud de primer nivel de complejidad en el municipio de María La Baja, Bolívar, tiene la responsabilidad legal e institucional de garantizar el acceso equitativo, oportuno y con calidad al esquema nacional de vacunación de toda la población de su jurisdicción, tanto en el área urbana como en las zonas rurales, dispersas y corregimientos.",
+    "Para alcanzar las coberturas útiles de vacunación exigidas por el Ministerio de Salud y Protección Social y la Secretaría de Salud Departamental, la institución debe ejecutar permanentemente estrategias de atención intramural y extramural (jornadas de vacunación, microprogramación, vacunación casa a casa, búsqueda activa de población con esquemas incompletos y control estricto de la cadena de frío). Estas actividades demandan un talento humano técnico operativo que se dedique de forma exclusiva y continua a la manipulación, registro y aplicación de los biológicos.",
+    "Actualmente, la planta de personal administrativo y asistencial de la E.S.E. Hospital Local María La Baja es insuficiente para asumir la alta carga operativa y de cobertura geográfica que exige la ejecución del PAI en todo el municipio, sin que se afecten o descuiden otras áreas misionales de la institución. La escasez de personal auxiliar de enfermería de planta para cubrir la demanda del servicio de inmunización hace técnicamente indispensable la contratación de servicios de apoyo a la gestión a través de terceros bajo la modalidad de prestación de servicios."
+   ],
+   "conveniencia": [],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área, que coadyuven a la labor de los profesionales que dentro del mismo se encuentran."
+   ],
+   "rubro": "AC.2.4.5.02.09.03",
+   "rubroNombre": "Remuneración servicios técnicos",
+   "idoneidad": "",
+   "mesesSug": 3,
+   "vigTexto": "",
+   "valorSug": 7500000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "PAOLA ANDREA MORALES RUIZ",
+    "ndoc": "1047912345",
+    "sexo": "f",
+    "cdp": "2026.CEN.01.000898",
+    "rp": "2026.CEN.01.000898",
+    "consec": 101,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Vacunador(a)",
+   "variante": "Apoyo administrativo al PAI"
   },
   {
    "id": "vigilantes-seguridad",
@@ -3142,6 +3202,8 @@
   "C-HLMLB-20260901-08",
   "C-HLMLB-20260901-09",
   "C-HLMLB-20260901-10",
+  "C-HLMLB-20260901-100",
+  "C-HLMLB-20260901-101",
   "C-HLMLB-20260901-102",
   "C-HLMLB-20260901-103",
   "C-HLMLB-20260901-105",
@@ -3207,10 +3269,15 @@
   "C-HLMLB-20260916-03",
   "C-HLMLB-20260916-04",
   "C-HLMLB-20260916-05",
+  "C-HLMLB-20260916-06",
+  "C-HLMLB-20260916-07",
   "C-HLMLB-20260916-08",
+  "C-HLMLB-20260916-09",
   "C-HLMLB-20260916-10",
+  "C-HLMLB-20260916-11",
   "C-HLMLB-20260916-12",
   "C-HLMLB-20260921-01",
+  "C-HLMLB-20260928-01",
   "C-HLMLB-20261001-01",
   "C-HLMLB-20261001-02",
   "C-HLMLB-20261001-05"
@@ -3293,7 +3360,8 @@
    "ESTATIDISTICAS": "ESTADÍSTICAS",
    "NORTMATIVIDAD": "NORMATIVIDAD",
    "FACTURACIÓN. DE CONFORMIDAD": "FACTURACIÓN, DE CONFORMIDAD",
-   "RETIRO NUEVOY": "RETIRO NUEVO Y"
+   "RETIRO NUEVOY": "RETIRO NUEVO Y",
+   "DE CONFORMIDAD VIGENTE": "DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE"
   },
   "rubros": {
    "AC.2.1.2.02.02.009.01": "Honorarios profesionales",

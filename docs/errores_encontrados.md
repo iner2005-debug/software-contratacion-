@@ -35,3 +35,5 @@ Detectadas al construir el catálogo. El software evita la mayoría porque cada 
 | Servicios generales (manejo de residuos, -57) | En los estudios previos el objeto repite "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR DE SERVICIOS GENERALES" dos veces. |
 | Servicios generales (San Pablo, -102) | El objeto dice "ESE HOSPITAL" en los estudios y "ESE HOSPITA" en el acta. |
 | Vacunadora (C-HLMLB-20260916-10) | Estudios previos: "DOS (02) MESES Y QUINCE (15) DÍAS"; cláusula cuarta del contrato: "tres (03) Meses". La forma de pago se escribe de cuatro maneras distintas en los cinco contratos y a una le falta el paréntesis de cierre. |
+| Vacunadoras (Katlen, C-HLMLB-20260928-01) | Estudios: "TRES (03) MESES Y TRES (3) DÍAS"; contrato: "tres (03) Meses y Dos (2) días". |
+| Vacunadoras (Oliva -101 y Osiris -100) | El objeto dice "DE CONFORMIDAD VIGENTE" (le falta "CON LA NORMATIVIDAD"). En Osiris el acta dice "APOYO A LA GESTION VACUNADORA" (falta "COMO") y los estudios traen pegado "3.3. OBLIGACIONES GENERALES". |
