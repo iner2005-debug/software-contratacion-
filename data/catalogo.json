@@ -315,8 +315,76 @@
    "variante": "Asistente administrativa de Gerencia"
   },
   {
+   "id": "medico-general-urgencias",
+   "nombre": "Médico – Urgencias – médico general",
+   "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO MÉDICO GENERAL PARA LA ATENCIÓN INTEGRAL DE LOS USUARIOS DEL SERVICIO DE URGENCIAS, GARANTIZANDO LA PRESTACIÓN DE LOS SERVICIOS DE SALUD DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE Y LOS PROTOCOLOS INSTITUCIONALES, PARA LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+   "tipo": "SERVICIOS PROFESIONALES",
+   "obligaciones": [
+    "Escuchar el motivo de consulta del paciente, indagar sobre sus síntomas actuales, antecedentes médicos familiares y personales, hábitos de vida y alergias.",
+    "Supervisar o realizar la priorización de pacientes según la gravedad de sus síntomas (triaje), identificando rápidamente quiénes necesitan intervención inmediata (por ejemplo, paros cardíacos, accidentes cerebrovasculares o politraumatismos).",
+    "Recabar el historial clínico de forma precisa y enfocada en el evento agudo, identificando alergias, medicamentos en uso y antecedentes relevantes.",
+    "Ejecutar maniobras de reanimación cardiopulmonar (RCP) avanzada, manejo de la vía aérea (intubación endotraqueal), control de hemorragias masivas y manejo del shock.",
+    "Ordenar análisis de laboratorio de emergencia, gasometrías, electrocardiogramas y estudios de imagen.",
+    "Determinar el origen de síntomas críticos como dolor torácico, dificultad respiratoria, alteración del estado mental o dolor abdominal agudo.",
+    "Reducción e inmovilización de fracturas y luxaciones, sutura de laceraciones complejas y drenaje de abscesos.",
+    "Colocación de accesos venosos centrales, tubos de tórax (toracotomía), punciones lumbares.",
+    "Administrar analgesia oportuna y realizar sedación consciente para procedimientos dolorosos.",
+    "Toma de decisiones de destino: Determinar si el paciente debe: *Ingresar a hospitalización (piso general o Unidad de Cuidados Intensivos); * Ir a cirugía de urgencia en coordinación con el cirujano de guardia o ; *Ser remitido a otro centro si se requiere mayor complejidad tecnológica o especialidad; * Dar alta médica con tratamiento ambulatorio e indicaciones claras.",
+    "Registrar de manera detallada las intervenciones, medicamentos administrados y la evolución temporal del paciente.",
+    "Diligenciar partes médicos en casos de agresiones, accidentes de tránsito, sospecha de violencia, intoxicaciones o muertes bajo investigación.",
+    "Establecer un diagnóstico presuntivo o definitivo basándose en la evidencia clínica.",
+    "Prescribir medicamentos (indicando dosis, horarios y duración), terapias o cambios en el estilo de vida.",
+    "Ordenar exámenes de laboratorio, imágenes diagnósticas (radiografías, ecografías, resonancias) u otras pruebas complementarias, y analizarlos en las consultas de control.",
+    "Detectar patologías que requieran el manejo de un especialista de mayor complejidad y realizar la debida referencia (por ejemplo, remitir a cardiología, dermatología, etc.).",
+    "Identificar \"signos de alarma\" durante la consulta que pongan en riesgo la vida del paciente y activar el protocolo para su traslado inmediato al servicio de urgencias del hospital.",
+    "Explicar de forma clara al paciente y a sus familiares su diagnóstico, la importancia de la adherencia al tratamiento y los posibles efectos secundarios de los medicamentos.",
+    "Registrar de forma obligatoria, cronológica y detallada toda la información del paciente en el sistema del hospital. Este es un documento privado sometido a reserva legal.",
+    "Emitir certificados de salud, incapacidades médicas justificadas, órdenes de medicamentos de control especial y actas de referencia.",
+    "Reportar a las autoridades de salud pública los casos de enfermedades de notificación obligatoria (como dengue, tuberculosis, virus emergentes, etc.).",
+    "Prestar con eficiencia, calidad eficacia el servicio contratado.. Realizar el acompañamiento a traslados o remisiones cuando sea necesario o por la necesidad del servicio se requiera."
+   ],
+   "supervisor": "cie",
+   "alcances": [
+    "La contratación tiene como limites satisfacer la necesidad presentada, para prestación de servicios de apoyo a la gestión para desarrollar actividades orientadas a la seguridad y el orden institucional, el control de acceso, la custodia de las instalaciones, el reporte de novedades y el apoyo al funcionamiento de la ese hospital local maría la baja, de conformidad con los lineamientos institucionales y las necesidades del servicio.",
+    "Conllevara a la buena marcha del área de urgencias, garantizando la satisfacción de las necesidades de la comunidad en general.",
+    "La satisfacción de la necesidad repercutirá en la buena marcha de la gestión administrativa y cumplimiento contractual."
+   ],
+   "necesidad": [
+    "La EMPRESA SOCIAL DEL ESTADO HOSPITAL LOCAL MARIA LA BAJA, no posee el personal suficiente para el desarrollo de las actividades de la PRESTACIÓN DE SERVICIOS PROFESIONALES COMO MEDICO GENERAL PARA LA ATENCIÓN INTEGRAL DE LOS USUARIOS DEL SERVICIO DE URGENCIAS, GARANTIZANDO LA PRESTACIÓN DE LOS SERVICIOS DE SALUD DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE Y LOS PROTOCOLOS INSTITUCIONALES, PARA LA ESE HOSPITAL LOCAL MARÍA LA BAJA, se requiere la contratación de las actividades de las dimensiones antes descritas. La necesidad descrita repercutirá en la buena marcha operacional reflejado en el área de urgencias, impartiendo las gestiones para alcanzar los objetivos y metas establecidas por la actual administración dentro de sus rutas de trabajo."
+   ],
+   "conveniencia": [],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área hospitalaria que coadyuven a la labor de seguridad y protección de los elementos físicos, materiales y talento humano."
+   ],
+   "rubro": "AC.2.4.5.02.09.01",
+   "rubroNombre": "Honorarios profesionales",
+   "idoneidad": "",
+   "vigTexto": "",
+   "mesesSug": 2,
+   "valorSug": 11260000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "NATALIA ISABEL GÓMEZ HERRERA",
+    "ndoc": "1050321456",
+    "sexo": "f",
+    "cdp": "2026.CEN.01.000791",
+    "rp": "2026.CEN.01.000791",
+    "consec": 3,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "vigSug": {
+    "vmodo": "fechas",
+    "vini": "2026-09-01",
+    "vfin": "2026-10-31"
+   },
+   "grupo": "Médico",
+   "variante": "Urgencias – médico general"
+  },
+  {
    "id": "medicos-urgencias",
-   "nombre": "Apoyo asistencial al médico – urgencias",
+   "nombre": "Médico – Urgencias – apoyo asistencial al médico",
    "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN ASISTENCIAL PARA EL ACOMPAÑAMIENTO Y APOYO OPERATIVO AL MÉDICO DEL SERVICIO DE URGENCIAS, DE CONFORMIDAD CON LOS PROTOCOLOS INSTITUCIONALES, EL PERFIL Y LAS COMPETENCIAS AUTORIZADAS, PARA LA E.S.E. HOSPITAL LOCAL MARÍA LA BAJA.",
    "tipo": "APOYO A LA GESTIÓN",
    "obligaciones": [
@@ -372,7 +440,9 @@
      1876667,
      5630000
     ]
-   }
+   },
+   "grupo": "Médico",
+   "variante": "Urgencias – apoyo asistencial al médico"
   },
   {
    "id": "aux-enfermeria-cons-externa",
@@ -2576,9 +2646,12 @@
   }
  ],
  "usados": [
+  "C-HLMLB-20260701-05",
   "C-HLMLB-20260701-99",
   "C-HLMLB-20260814-01",
   "C-HLMLB-20260901-01",
+  "C-HLMLB-20260901-03",
+  "C-HLMLB-20260901-06",
   "C-HLMLB-20260901-07",
   "C-HLMLB-20260901-08",
   "C-HLMLB-20260901-09",

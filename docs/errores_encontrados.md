@@ -24,3 +24,9 @@ Detectadas al construir el catálogo. El software evita la mayoría porque cada 
 | Mantenimiento | "EMPRESA SOCAL", "ENCERES". |
 | Varios | El nombre de la Subgerente Científica aparece como Alisnei / Alisney / Alisnei del Carmen Teherán Zúñiga. |
 | Médicos consulta externa | Se recibieron dos archivos idénticos. |
+| Abogado (contratación) y Médico general de urgencias | Los dos contratos tienen el mismo número **C-HLMLB-20260901-01**. |
+| Médicos de urgencias | Un contrato está fechado en julio (C-HLMLB-20260701-05) aunque su vigencia es septiembre–octubre. |
+| Médicos de consulta externa | En las actas de inicio el objeto dice "CE CONFORMIDAD" en vez de "DE CONFORMIDAD". |
+| Facturador (coordinador) | Código del rubro escrito "AC2.1.2.02.02.009.01" (falta el punto). |
+| Enfermera(o) consulta externa | El CDP de un contrato nombra el rubro …09.01 como "Remuneración Vigilancia y Aseo"; la cláusula tercera de los tres dice "Remuneración Servicios Técnicos". |
+| Administrativo (contratación, SECOP) | La cláusula sexta del contrato trae las obligaciones de otro contrato (radicación y archivo). |
