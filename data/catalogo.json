@@ -2285,7 +2285,7 @@
   },
   {
    "id": "discapacidad",
-   "nombre": "Médico – certificación de discapacidad",
+   "nombre": "Médico – Certificación de discapacidad",
    "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES EN EL APOYO A LA GESTIÓN COMO MÉDICO EN LA CERTIFICACIÓN A LA POBLACIÓN DE DISCAPACIDAD DEL MUNICIPIO DE MARIA LA BAJA Y SUS CORREGIMIENTOS A 99 PACIENTES EN CUMPLIMIENTO A LO DISPUESTO EN LA RESOLUCIÓN 0112 DE 2020 PARA E.S.E. HOSPITAL LOCAL MARIA LA BAJA.",
    "tipo": "SERVICIOS PROFESIONALES",
    "obligaciones": [
@@ -2342,11 +2342,13 @@
    },
    "pagoSug": {
     "pmodo": "unico"
-   }
+   },
+   "grupo": "Médico",
+   "variante": "Certificación de discapacidad"
   },
   {
    "id": "medicos-cons-externa",
-   "nombre": "Médico – consulta externa",
+   "nombre": "Médico – Consulta externa",
    "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO MÉDICO EN EL ÁREA DE CONSULTA EXTERNA, GARANTIZANDO LA ATENCIÓN INTEGRAL DE LOS USUARIOS DE CONFORMIDAD CON LOS PROTOCOLOS INSTITUCIONALES, LOS ESTÁNDARES DE CALIDAD Y NORMATIVIDAD VIGENTE PARA LA ESE HOSPITAL LOCAL MARIA LA BAJA.",
    "tipo": "SERVICIOS PROFESIONALES",
    "obligaciones": [
@@ -2400,7 +2402,9 @@
     "vmodo": "fechas",
     "vini": "2026-09-01",
     "vfin": "2026-10-31"
-   }
+   },
+   "grupo": "Médico",
+   "variante": "Consulta externa"
   },
   {
    "id": "nutricionistas",
@@ -2573,10 +2577,13 @@
  ],
  "usados": [
   "C-HLMLB-20260701-99",
+  "C-HLMLB-20260814-01",
   "C-HLMLB-20260901-01",
+  "C-HLMLB-20260901-07",
   "C-HLMLB-20260901-08",
   "C-HLMLB-20260901-09",
   "C-HLMLB-20260901-105",
+  "C-HLMLB-20260901-11",
   "C-HLMLB-20260901-12",
   "C-HLMLB-20260901-13",
   "C-HLMLB-20260901-14",
