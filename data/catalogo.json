@@ -973,7 +973,7 @@
   },
   {
    "id": "gestion-documental",
-   "nombre": "Gestión documental",
+   "nombre": "Gestión documental – Archivo y documentación institucional",
    "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN, BRINDANDO APOYO A LOS PROCESOS DE GESTIÓN DOCUMENTAL, ORGANIZACIÓN, CLASIFICACIÓN, ARCHIVO, CONSERVACIÓN, DIGITALIZACIÓN Y ADMINISTRACIÓN DE LA DOCUMENTACIÓN INSTITUCIONAL, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
    "tipo": "APOYO A LA GESTIÓN",
    "obligaciones": [
@@ -1022,7 +1022,70 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Gestión documental",
+   "variante": "Archivo y documentación institucional"
+  },
+  {
+   "id": "gestion-informacion-plataformas",
+   "nombre": "Gestión documental – Información en plataformas, estadísticas vitales y facturación",
+   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA BRINDAR APOYO A LOS PROCESOS DE VALIDACIÓN Y REPORTE DE LA INFORMACIÓN EN LAS PLATAFORMAS Y SISTEMA DE INFORMACIÓN DEL SECTOR SALUD, ESTADÍSTICAS VITALES Y DEMÁS ACTIVIDADES RELACIONADAS CON EL MANEJO DE LA INFORMACIÓN Y APOYO A LOS PROCESOS DE FACTURACIÓN, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA EMPRESA SOCIAL DEL ESTADO HOSPITAL LOCAL DE MARIA LA BAJA.",
+   "tipo": "APOYO A LA GESTIÓN",
+   "obligaciones": [
+    "Apoyar los procesos de digitación, validación, depuración y consolidación de la información generada en los diferentes servicios asistenciales, garantizando su consistencia y calidad antes de ser reportada.",
+    "Realizar el cargue, validación y reporte oportuno de la información en las plataformas oficiales del sector salud y sistemas de información requeridos (tales como RIPS, PISIS, entre otros), cumpliendo con los lineamientos del Ministerio de Salud y Protección Social.",
+    "Verificar y corregir las inconsistencias, errores o rechazos generados en las validaciones de las plataformas tecnológicas del sector salud para asegurar reportes exitosos y sin atajos normativos.",
+    "Brindar apoyo en el registro, validación y flujo de la información correspondiente a las estadísticas vitales (nacimientos, defunciones, etc.) de acuerdo con los protocolos y normatividad vigente.",
+    "Apoyar la elaboración de informes estadísticos periódicos requeridos por la gerencia, la oficina de estadística y los entes de control externos.",
+    "Apoyar los procesos de facturación de los servicios de salud prestados por la institución, verificando soportes, tarifas, autorizaciones y pertinencia médica conforme al manual tarifario y los convenios vigentes.",
+    "Coadyuvar en la revisión, codificación y radicación de las cuentas médicas ante las Entidades Promotoras de Salud (EPS) y demás pagadores, asegurando el cumplimiento de los requisitos exigidos para evitar glosas y devoluciones.",
+    "Apoyar la gestión y respuesta oportuna a las glosas y objeciones formuladas por los pagadores, colaborando en la depuración de cartera y el saneamiento de los procesos de facturación.",
+    "Participar en los comités, reuniones y capacitaciones programadas por la E.S.E. Hospital Local de María La Baja relacionados con el manejo de la información, calidad de datos y procesos de facturación.",
+    "Mantener la confidencialidad, reserva y manejo ético de la información institucional, historias clínicas y datos sensibles a los que tenga acceso en el ejercicio de sus funciones, de acuerdo con la normatividad de protección de datos (Habeas Data).",
+    "Presentar los informes de ejecución de actividades y demás soportes requeridos por el supervisor del contrato para el trámite de los pagos correspondientes.",
+    "Cumplir con los lineamientos institucionales, el Sistema de Gestión de la Seguridad y Salud en el Trabajo (SGSST) y las demás directrices que la E.S.E. le asigne afines a la naturaleza de su objeto contractual.",
+    "Apoyo en la respuesta a requerimientos técnicos formulados por las direcciones territoriales de salud."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Abarca la validación, depuración, consolidación y cargue de los datos generados por los diferentes servicios de la institución en las plataformas oficiales y sistemas de información requeridos (tales como RIPS, PISIS y demás aplicativos del orden nacional o territorial), asegurando la calidad, consistencia y oportunidad de los reportes conforme a la normatividad vigente.",
+    "Incluye el apoyo en el registro, verificación y flujo de la información correspondiente a estadísticas vitales (nacimientos, defunciones, entre otros) y la elaboración de informes estadísticos e institucionales solicitados por la gerencia o los entes de control.",
+    "Comprende la asistencia en la revisión de soportes, tarifas, pertinencia y autorizaciones de los servicios prestados, así como el apoyo en la codificación, radicación y gestión de cuentas médicas ante las Entidades Promotoras de Salud (EPS) y pagadores, contribuyendo a la mitigación de glosas y al fortalecimiento financiero de la E.S.E.",
+    "Se extiende a la participación en las actividades, comités y directrices asignadas por la administración del hospital, garantizando en todo momento la confidencialidad de la información (Habeas Data), la observancia de los lineamientos internos y la presentación de los informes de gestión requeridos para la supervisión y correcta ejecución contractual."
+   ],
+   "necesidad": [
+    "La Empresa Social del Estado (E.S.E.) Hospital Local de María La Baja tiene como misión garantizar la prestación de servicios de salud con calidad, oportunidad y accesibilidad a su población asignada. Para lograr este objetivo de manera eficiente y dar cumplimiento a las disposiciones normativas del orden nacional, es indispensable contar con una gestión de la información oportuna, confiable y transparente, que sirva como insumo para la toma de decisiones gerenciales, asistenciales y financieras.",
+    "En la actualidad, la institución enfrenta un alto volumen de operaciones relacionadas con la atención en salud, las cuales deben ser registradas, validadas y reportadas de manera sistemática en las diferentes plataformas y sistemas de información oficiales del sector salud (tales como RIPS, PISIS, sistemas de estadísticas vitales, entre otros). Asimismo, la sostenibilidad financiera de la E.S.E. depende en gran medida de la correcta, oportuna y rigurosa gestión de los procesos de facturación, radicación y auditoría de cuentas médicas ante las Entidades Promotoras de Salud (EPS) y demás pagadores.",
+    "La insuficiencia de talento humano dedicado exclusivamente a estas labores genera un riesgo operativo significativo, que puede traducirse en retrasos en los reportes obligatorios a los entes de control, inconsistencias en las bases de datos estadísticas, glosas por oportunidad o calidad en la facturación, y afectaciones en el flujo de caja de la entidad.",
+    "Por lo anterior, se hace imperativa la contratación de un prestador de servicios de apoyo a la gestión que coadyuve en los procesos de validación, depuración y reporte de la información en los sistemas del sector salud y estadísticas vitales, así como en el fortalecimiento de las actividades de facturación. Esto permitirá garantizar el cumplimiento de la normatividad vigente, optimizar los lineamientos institucionales y asegurar la eficiencia administrativa y financiera del Hospital Local de María La Baja."
+   ],
+   "conveniencia": [
+    "La contratación resulta conveniente para la Empresa Social del Estado Hospital Local de María La Baja porque permite mitigar los riesgos operativos y administrativos derivados del déficit de personal especializado para atender la alta demanda de validación, reporte de información en plataformas del sector salud y el manejo de estadísticas vitales y procesos de facturación. Contar con un apoyo externo en estas áreas estratégicas garantiza no solo la optimización de los flujos de trabajo y la reducción de glosas financieras, sino también el cumplimiento estricto de las directrices normativas e institucionales, blindando a la entidad ante posibles sanciones de los entes de control y asegurando la veracidad de los datos que soportan la toma de decisiones gerenciales.",
+    "Asimismo, la contratación es oportuna dado que la institución requiere dar cumplimiento perentorio a los cronogramas y plazos establecidos por el Ministerio de Salud y demás autoridades competentes para el reporte de información y estadísticas vitales, cuya extemporaneidad o deficiencia impacta negativamente la asignación de recursos y la reputación institucional. En este sentido, la incorporación inmediata de este servicio de apoyo responde a una necesidad actual y apremiante para estabilizar los procesos de facturación y radicación de cuentas, dinamizando el recaudo y garantizando la sostenibilidad financiera y la prestación continua del servicio de salud en la región."
+   ],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área hospitalaria que coadyuven a la labor de seguridad y protección de los elementos físicos, materiales y talento humano."
+   ],
+   "rubro": "AC.2.1.2.02.02.009.03",
+   "rubroNombre": "Remuneración servicios técnicos",
+   "idoneidad": "",
+   "mesesSug": 3,
+   "vigTexto": "",
+   "valorSug": 6900000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "SANDRA LILIANA CASTRO PÉREZ",
+    "ndoc": "1048123987",
+    "sexo": "f",
+    "cdp": "2026.CEN.01.000886",
+    "rp": "2026.CEN.01.000886",
+    "consec": 89,
+    "fnec": "2026-08-31",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Gestión documental",
+   "variante": "Información en plataformas, estadísticas vitales y facturación"
   },
   {
    "id": "higienista",
@@ -2554,8 +2617,10 @@
   "C-HLMLB-20260901-83",
   "C-HLMLB-20260901-85",
   "C-HLMLB-20260901-88",
+  "C-HLMLB-20260901-89",
   "C-HLMLB-20260901-91",
   "C-HLMLB-20260901-92",
+  "C-HLMLB-20260901-93",
   "C-HLMLB-20260901-95",
   "C-HLMLB-20260901-96",
   "C-HLMLB-20260901-99",
@@ -2622,7 +2687,9 @@
    "CLINICO": "CLÍNICO",
    "CLINICA": "CLÍNICA",
    "PUBLICA": "PÚBLICA",
-   "ATENCIONES": "ATENCIONES"
+   "ATENCIONES": "ATENCIONES",
+   "ESTADISTICAS": "ESTADÍSTICAS",
+   "VALIDACION": "VALIDACIÓN"
   },
   "frases": {
    "PRESTACIÓN DE SERVICIO DE APOYO": "PRESTACIÓN DE SERVICIOS DE APOYO",
@@ -2635,7 +2702,10 @@
    "INSTITUCIONALE ": "INSTITUCIONALES ",
    "PRESTACIÓN DE SERVICIOS PRESTACIÓN DE SERVICIOS": "PRESTACIÓN DE SERVICIOS",
    "EJERCIENDO LA PRESENTACIÓN JUDICIAL": "EJERCIENDO LA REPRESENTACIÓN JUDICIAL",
-   "PARA ESE HOSPITAL": "PARA LA ESE HOSPITAL"
+   "PARA ESE HOSPITAL": "PARA LA ESE HOSPITAL",
+   "ESTATIDISTICAS": "ESTADÍSTICAS",
+   "NORTMATIVIDAD": "NORMATIVIDAD",
+   "FACTURACIÓN. DE CONFORMIDAD": "FACTURACIÓN, DE CONFORMIDAD"
   },
   "rubros": {
    "AC.2.1.2.02.02.009.01": "Honorarios profesionales",
