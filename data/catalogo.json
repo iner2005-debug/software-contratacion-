@@ -981,7 +981,7 @@
   },
   {
    "id": "abogado",
-   "nombre": "Abogado – defensa judicial y extrajudicial",
+   "nombre": "Abogado – Defensa judicial y extrajudicial",
    "tipo": "SERVICIOS PROFESIONALES",
    "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA BRINDAR ASESORÍA Y APOYO JURÍDICO A LA ESE HOSPITAL LOCAL MARÍA LA BAJA, EJERCIENDO LA REPRESENTACIÓN JUDICIAL Y EXTRAJUDICIAL DE LA ENTIDAD EN LOS PROCESOS Y ACTUACIONES QUE LE SEAN ENCOMENDADOS, LA DEFENSA DE LOS INTERESES INSTITUCIONALES, LA EMISIÓN DE CONCEPTOS JURÍDICOS, EL ACOMPAÑAMIENTO EN ASUNTOS DE NATURALEZA LEGAL Y ADMINISTRATIVA, Y LAS DEMÁS ACTIVIDADES PROPIAS DE SU PERFIL PROFESIONAL, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ENTIDAD.",
    "rubro": "AC.2.1.2.02.02.009.01",
@@ -1037,11 +1037,13 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Abogado",
+   "variante": "Defensa judicial y extrajudicial"
   },
   {
    "id": "abogado-defensa",
-   "nombre": "Abogado – defensa en procesos jurídicos",
+   "nombre": "Abogado – Defensa en procesos jurídicos",
    "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO ASESOR JURIDICO EN LA DEFENSA EN LOS PROCESOS JURIDICOS PARA LA EMPRESA SOCIAL DEL ESTADO HOSPITAL LOCAL MARIA LA BAJA - BOLIVAR.",
    "tipo": "SERVICIOS PROFESIONALES",
    "obligaciones": [
@@ -1096,11 +1098,13 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Abogado",
+   "variante": "Defensa en procesos jurídicos"
   },
   {
    "id": "abogado-externo",
-   "nombre": "Abogado externo – asesoría legal, administrativa y contractual",
+   "nombre": "Abogado – Externo – asesoría legal, administrativa y contractual",
    "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA BRINDAR ASESORÍA Y APOYO JURÍDICO EXTERNO A LA ESE HOSPITAL LOCAL MARÍA LA BAJA, MEDIANTE EL ACOMPAÑAMIENTO A LOS DIFERENTES PROCESOS Y ACTUACIONES DE CARÁCTER LEGAL, ADMINISTRATIVO Y CONTRACTUAL QUE LE SEAN ASIGNADOS, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ENTIDAD.",
    "tipo": "SERVICIOS PROFESIONALES",
    "obligaciones": [
@@ -1144,11 +1148,13 @@
     "fnec": "2026-08-28",
     "fcdp": "",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Abogado",
+   "variante": "Externo – asesoría legal, administrativa y contractual"
   },
   {
    "id": "abogado-externo-contratacion",
-   "nombre": "Abogado externo – contratación y actos administrativos",
+   "nombre": "Abogado – Externo – contratación y actos administrativos",
    "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA BRINDAR ASESORIA Y APOYO JURIDICO EXTERNO A LA E.S.E. HOSPITAL LOCAL MARIA LA BAJA, MEDIANTE EL ACOMPAÑAMIENTO A LOS DIFERENTES PROCESOS Y ACTUACIONES DE CARÁCTER LEGAL, ADMINISTRATIVO Y CONTRACTUAL QUE LE SEAN ASIGNADOS DE CONFORMIDAD CON LA NORMATIVA VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ENTIDAD. CONTRATANTE: 1) Realizar todas las acciones tendientes al cumplimiento del contrato. 2) Ejercer la vigilancia en debida forma por intermedio del supervisor o del funcionario delegado para tal fin. 3) Suministrar toda la información requerida en cumplimiento del objeto contractual. 4) Pagar el contrato según la periocidad pactada. 5) Expedir el respectivo registró presupuestal. 6) Verificar los aportes efectuados de seguridad social en favor del contratista. Las demás que se requieran para el cumplimiento y desarrollo del objeto contractual. CONTRATISTA: 1) Garantizar el cumplimiento del objeto contractual y de las obligaciones pactadas. 2) Obrar con seriedad y diligencia en el servicio contratado. 3) Reportar en caso de cualquier novedad o anomalía de manera inmediata la situación al funcionario encargado de la Supervisión del contrato. 4) Acatar las directrices que durante el desarrollo del contrato le imparta la E.S.E. a través de la Supervisión o de la Gerencia. 5) Apoyar la elaboración y realizar la revisión jurídica de estudios previos, pliegos de condiciones, términos de referencia, solicitudes de oferta y documentos de selección. 6) Proyectar y revisar las minutas de contratos, convenios, otrosíes, adiciones, prórrogas, suspensiones, modificaciones y actas de liquidación que requiera la E.S.E. 7) Asesorar y validar legalmente el cumplimiento de las pólizas y garantías presentadas por los contratistas y proveedores de la entidad. 8) Proyectar las respuestas a las observaciones presentadas por los interesados dentro de los procesos de selección precontractual. 9) Elaborar, revisar y fundamentar jurídicamente las resoluciones, acuerdos, directivas y demás actos administrativos encomendados por la Gerencia o las áreas competentes. 10) Proyectar las respuestas técnicas y jurídicas a los requerimientos, informes de auditoría, hallazgos y solicitudes formuladas por la Contraloría, Procuraduría, Personería y Superintendencia Nacional de Salud, entre otros. 11) Apoyar en la proyección de contestación de demandas, acciones de tutela, incidentes de desacato, medios de control administrativos y solicitudes de conciliación extrajudicial en las que esté vinculada la E.S.E. 12) Brindar asesoría preventiva y permanente a la Gerencia y a los comités institucionales en la adopción de decisiones que impliquen impacto legal o financiero para el Hospital. 13) Asistir, participar y conceptuar en las sesiones de los Comités de Contratación, Conciliación o demás instancias institucionales cuando sea requerido por la entidad. 14) Guardar estricta reserva y confidencialidad sobre la información, datos personales, expedientes administrativos y documentos institucionales a los que tenga acceso en desarrollo del contrato, garantizando la observancia de la Ley 1581 de 2012 15) Guardar la debida y completa reserva y confidencialidad sobre la información y los documentos de que tenga conocimiento o a los que tenga acceso en virtud del contrato. 16) Realizarse el examen médico ocupacional de que trata el artículo 18 del decreto 0723 de abril 15 de 2013 y entregar el resultado a la E.S.E. dentro del término establecido para el efecto. 17) Asumir de manera total y exclusiva, la responsabilidad derivada de la calidad e idoneidad de las actividades objeto del contrato, así como de los actos u omisiones. En consecuencia, se compromete a mantener libre a la E.S.E. de cualquier responsabilidad por este aspecto y a salir siempre en defensa de la entidad contratante frente a reclamaciones judiciales o extrajudiciales, acciones de tutela, acciones de cumplimiento que le instaure personas afectadas en razón del desarrollo del objeto contractual y a reconocerle a la E.S.E. Contratante, cualquier suma que esta entidad deba pagar por tal concepto. 18) Realizar aquellas actividades y obligaciones que se den en la ejecución para la satisfacción del objeto contractual. 19) Presentar Cuenta de Cobro e informe de Gestión anexando planilla de seguridad social debidamente pagada, para el pago de la gestión realizada, previa certificado de cumplimiento del supervisor de la entidad.",
    "tipo": "SERVICIOS PROFESIONALES",
    "obligaciones": [
@@ -1202,11 +1208,13 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Abogado",
+   "variante": "Externo – contratación y actos administrativos"
   },
   {
    "id": "abogado-contratacion",
-   "nombre": "Abogado – contratación (apoyo a la Gerencia)",
+   "nombre": "Abogado – Contratación – apoyo a la Gerencia",
    "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA BRINDAR ASESORIA Y APOYO JURIDICO A LA GERENCIA Y A LA ESE HOSPITAL LOCAL MARIA LA BAJA EN LOS PROCESOS DE CONTRATACIÓN, MEDIANTE EL ACOMPAÑAMIENTO, REVISIÓN Y FORTALECIMIENTO DE LA GESTIÓN CONTRACTUAL DE LA ENTIDAD, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS Y NECESIDADES INSTITUCIONALES. 3.3. OBLIGACIONES GENERALES.",
    "tipo": "SERVICIOS PROFESIONALES",
    "obligaciones": [
@@ -1261,7 +1269,9 @@
     "fnec": "2026-08-31",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Abogado",
+   "variante": "Contratación – apoyo a la Gerencia"
   },
   {
    "id": "auditoria-calidad",

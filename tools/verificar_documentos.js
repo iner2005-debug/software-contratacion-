@@ -10,7 +10,7 @@ const r=await p.evaluate(()=>{const {D,read,set,compute,bloques,aHTML,DOCLIST,su
  const txt=bl=>JSON.stringify(bl);
  const plano=k=>{const c=compute();return aHTML(bloques(k,c)).replace(/<[^>]+>/g,' ').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&[a-z#0-9]+;/g,' ').replace(/\s+/g,' ')};
  for(const pf of D.perfiles){
-  document.getElementById('perfil').value=pf.id;read();
+  __app.ponerPerfil(pf.id);read();
   set({...sugPerfil(pf),nombre:'ZULEMA PRUEBA QUINTERO',ndoc:'1047123456',tdoc:'C.C.',sexo:'f',cdp:'2026.CEN.01.000777',rp:'2026.CEN.01.000888',consec:'55',fnec:'2026-09-10',fcdp:'2026-09-12',fsus:'2026-09-15'});
   const c=compute(),T={};DOCLIST.forEach(([k])=>T[k]=plano(k));
   const pill=document.getElementById('pill').textContent;
@@ -52,7 +52,7 @@ let tot=0;for(const[id,pill,num,f] of r.perfiles){tot+=f.length;if(f.length||!/L
 console.log('Perfiles revisados:',r.perfiles.length,'| fallas:',tot);
 // Word y PDF reales del primero y de vacunadoras
 for(const id of ['abogado','vacunadoras']){
- const files=await p.evaluate(async id=>{const {D,read,set,compute,bloques,DOCLIST,sugPerfil,hacerWord,hacerPDF}=__app;document.getElementById('perfil').value=id;read();const pf=D.perfiles.find(x=>x.id===id);
+ const files=await p.evaluate(async id=>{const {D,read,set,compute,bloques,DOCLIST,sugPerfil,hacerWord,hacerPDF}=__app;__app.ponerPerfil(id);read();const pf=D.perfiles.find(x=>x.id===id);
   set({...sugPerfil(pf),nombre:'ZULEMA PRUEBA QUINTERO',ndoc:'1047123456',sexo:'f',cdp:'2026.CEN.01.000777',rp:'2026.CEN.01.000888',consec:'55',fnec:'2026-09-10',fcdp:'2026-09-12',fsus:'2026-09-15'});
   const c=compute(),bl=DOCLIST.map(([k])=>bloques(k,c));const toB64=async bb=>{const a=new Uint8Array(await bb.arrayBuffer());let s='';for(let i=0;i<a.length;i+=32768)s+=String.fromCharCode(...a.subarray(i,i+32768));return btoa(s)};
   return{w:await toB64(await hacerWord(bl,'x')),p:await toB64(await hacerPDF(bl,'x')),num:c.num,pago:c.pagoTxt,vig:c.plazoL}},id);

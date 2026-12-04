@@ -79,26 +79,41 @@ function calcBox(c){
  <div><span>Vigencia</span><b>${esc(c.plazoL||'—')}</b></div>
  <div><span>Rubro</span><b>${esc(c.p.rubro)}</b></div>
  <div><span>Supervisa</span><b>${esc(c.sup.c)}</b></div>`;
+ $('objprev').textContent=c.p.objeto||'(este objeto todavía no tiene texto: complételo en el Catálogo)';
  $('perfinfo').textContent=`${c.p.tipo} · ${c.p.obligaciones.length} obligaciones específicas · ${c.p.alcances.length} alcances · rubro ${c.p.rubroNombre}`;
 }
 
 function renderTabs(){$('doctabs').innerHTML=DOCLIST.map(([k,n])=>`<button type="button" role="tab" aria-selected="${k===doc}" data-d="${k}">${n}</button>`).join('')}
 function render(){const c=compute();calcBox(c);checks(c);$('paper').innerHTML=aHTML(bloques(doc,c))}
 function read(){F.forEach(k=>S[k]=$(k).value)}
-function set(o){Object.entries(o).forEach(([k,x])=>{if($(k))$(k).value=x??''});read();render();guardar()}
+function set(o){if(o.perfil)ponerPerfil(o.perfil);Object.entries(o).forEach(([k,x])=>{if($(k))$(k).value=x??''});read();render();guardar()}
 function sugerir(p){set(sugPerfil(p))}
 
+/* Perfil (cargo) y objeto del contrato: un perfil puede tener varios objetos.
+   Cada objeto es un registro de D.perfiles con grupo (perfil) y variante (objeto). */
+const grupoDe=p=>(p.grupo||p.nombre||'').trim();
+const varianteDe=p=>(p.variante||'').trim()||(p.grupo?p.nombre:'Único');
+const variantesDe=g=>D.perfiles.filter(p=>grupoDe(p)===g);
+function grupos(){const m=new Map();D.perfiles.forEach(p=>{const g=grupoDe(p);if(!m.has(g))m.set(g,p.tipo)});return[...m]}
+function llenarVariantes(g,id){const L=variantesDe(g);
+ $('perfil').innerHTML=L.map(p=>`<option value="${esc(p.id)}">${esc(varianteDe(p))}</option>`).join('');
+ $('perfil').value=L.some(p=>p.id===id)?id:(L[0]||{}).id||'';
+ $('varbox').hidden=L.length<2;$('nvar').textContent=L.length}
+/* elige un objeto (id) mostrando su perfil */
+function ponerPerfil(id){const p=D.perfiles.find(x=>x.id===id)||D.perfiles[0];if(!p)return;$('grupoSel').value=grupoDe(p);llenarVariantes(grupoDe(p),p.id)}
 function renderPerfilSel(){
- const g={};D.perfiles.forEach(p=>(g[p.tipo]=g[p.tipo]||[]).push(p));
- const cur=$('perfil').value;
- $('perfil').innerHTML=Object.entries(g).map(([t,L])=>`<optgroup label="${esc(t==='SERVICIOS PROFESIONALES'?'Servicios profesionales':'Apoyo a la gestión')}">${L.map(p=>`<option value="${esc(p.id)}">${esc(p.nombre)}</option>`).join('')}</optgroup>`).join('');
- if(cur&&D.perfiles.some(p=>p.id===cur))$('perfil').value=cur;
- $('nperf').textContent=D.perfiles.length;
- $('catsel').innerHTML=D.perfiles.map((p,i)=>`<option value="${i}">${esc(p.nombre)}</option>`).join('');$('catsel').value=catI;
+ const cur=$('perfil').value,tipos={};grupos().forEach(([g,t])=>(tipos[t]=tipos[t]||[]).push(g));
+ $('grupoSel').innerHTML=Object.entries(tipos).map(([t,L])=>`<optgroup label="${esc(t==='SERVICIOS PROFESIONALES'?'Servicios profesionales':'Apoyo a la gestión')}">${L.sort((a,b)=>a.localeCompare(b,'es')).map(g=>{const n=variantesDe(g).length;return`<option value="${esc(g)}">${esc(g)}${n>1?` (${n} objetos)`:''}</option>`}).join('')}</optgroup>`).join('');
+ ponerPerfil(D.perfiles.some(p=>p.id===cur)?cur:(D.perfiles[0]||{}).id);
+ $('nperf').textContent=grupos().length;
+ const orden=D.perfiles.map((p,i)=>[p,i]).sort((a,b)=>grupoDe(a[0]).localeCompare(grupoDe(b[0]),'es')||varianteDe(a[0]).localeCompare(varianteDe(b[0]),'es'));
+ const og={};orden.forEach(([p,i])=>(og[grupoDe(p)]=og[grupoDe(p)]||[]).push([p,i]));
+ $('catsel').innerHTML=Object.entries(og).map(([g,L])=>L.length>1?`<optgroup label="${esc(g)}">${L.map(([p,i])=>`<option value="${i}">${esc(varianteDe(p))}</option>`).join('')}</optgroup>`:`<option value="${L[0][1]}">${esc(g)}</option>`).join('');$('catsel').value=catI;
 }
 
 $('f').addEventListener('input',e=>{if(e.target.id==='perfil')return;read();if(e.target.id==='ndoc')buscarCedula();render();guardar()});
 $('perfil').addEventListener('change',()=>{read();sugerir(PA())});
+$('grupoSel').addEventListener('change',()=>{llenarVariantes($('grupoSel').value);read();sugerir(PA())});
 $('ejload').onclick=()=>{const p=PA(),e=p.ejemplo||{};set({...e,consec:nextConsec(),...sugPerfil(p)});buscarCedula()};
 $('vaciar').onclick=()=>{set({nombre:'',ndoc:'',sexo:'',exped:'',tel:'',correo:'',dir:'',cdp:'',rp:'',consec:nextConsec(),fnec:'',fcdp:'',fsus:''});buscarCedula()};
 $('doctabs').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;doc=b.dataset.d;renderTabs();render()});
@@ -157,7 +172,9 @@ $('aj').addEventListener('input',e=>{const k=e.target.dataset.k;if(!k)return;AJ[
 const TA=(i,k,lbl,h)=>{const p=D.perfiles[i],arr=Array.isArray(p[k]);return`<label for="c-${k}">${lbl}</label><textarea id="c-${k}" data-k="${k}" ${arr?'data-l="1"':''} style="min-height:${h}px">${esc(arr?p[k].join('\n'):p[k])}</textarea>`};
 function renderCat(){const i=catI,p=D.perfiles[i];$('cat').innerHTML=`<div class="card">
  <h3 style="margin:0 0 4px" id="catEd">Editando: ${esc(p.nombre)}</h3><p class="hint" style="margin:0 0 6px">Los cambios se guardan solos y se ven de inmediato en Nuevo contrato.</p>
- <label for="c-nombre">Nombre del perfil</label><input id="c-nombre" data-k="nombre" value="${esc(p.nombre)}">
+ <div class="row"><div><label for="c-grupo">Perfil (cargo)</label><input id="c-grupo" data-k="grupo" list="dl-grupos" value="${esc(grupoDe(p))}"><datalist id="dl-grupos">${grupos().map(([g])=>`<option value="${esc(g)}">`).join('')}</datalist></div>
+ <div><label for="c-variante">Objeto del contrato (nombre corto)</label><input id="c-variante" data-k="variante" value="${esc(p.variante||'')}" placeholder="Solo si el perfil tiene varios objetos"></div></div>
+ <p class="hint" style="margin:4px 0 0">Para pasar este objeto a otro perfil, escriba aquí el nombre de ese perfil. Los objetos con el mismo perfil se muestran juntos en «Nuevo contrato».</p>
  <div class="row"><div><label for="c-tipo">Tipo</label><select id="c-tipo" data-k="tipo"><option${p.tipo==='SERVICIOS PROFESIONALES'?' selected':''}>SERVICIOS PROFESIONALES</option><option${p.tipo!=='SERVICIOS PROFESIONALES'?' selected':''}>APOYO A LA GESTIÓN</option></select></div>
  <div><label for="c-supervisor">Supervisa</label><select id="c-supervisor" data-k="supervisor"><option value="adm"${p.supervisor==='adm'?' selected':''}>Subgerente administrativa</option><option value="cie"${p.supervisor==='cie'?' selected':''}>Subgerente científica</option></select></div></div>
  ${TA(i,'objeto','Objeto',90)}
@@ -174,14 +191,15 @@ function renderCat(){const i=catI,p=D.perfiles[i];$('cat').innerHTML=`<div class
  ${TA(i,'consideraciones','Consideraciones específicas (una por línea)',90)}
  <label for="c-idoneidad">Requisito adicional de idoneidad</label><input id="c-idoneidad" data-k="idoneidad" value="${esc(p.idoneidad)}" placeholder="Ej.: y título profesional en Derecho"></div>`;
  renderPtab()}
-function renderPtab(){$('ptab').innerHTML=`<thead><tr><th>Perfil</th><th>Supervisa</th><th>Oblig.</th><th>Valor sugerido</th></tr></thead><tbody>${D.perfiles.map((p,i)=>`<tr data-i="${i}"${i===catI?' class="sel"':''}><td data-l="Perfil"><b>${esc(p.nombre)}</b><br><span class="note">${p.tipo==='SERVICIOS PROFESIONALES'?'Profesional':'Apoyo a la gestión'} · ${esc(p.rubro)}</span></td><td data-l="Supervisa">${p.supervisor==='cie'?'Científica':'Administrativa'}</td><td class="n" data-l="Oblig.">${p.obligaciones.length}</td><td class="n" data-l="Valor">${esc(money(p.valorSug||0))}${p.vigTexto||p.pagoTexto||p.vigSug||p.pagoSug?' *':` / ${p.mesesSug} m`}</td></tr>`).join('')}</tbody>`}
+function renderPtab(){$('ptab').innerHTML=`<thead><tr><th>Perfil</th><th>Supervisa</th><th>Oblig.</th><th>Valor sugerido</th></tr></thead><tbody>${D.perfiles.map((p,i)=>[p,i]).sort((a,b)=>grupoDe(a[0]).localeCompare(grupoDe(b[0]),'es')||varianteDe(a[0]).localeCompare(varianteDe(b[0]),'es')).map(([p,i])=>`<tr data-i="${i}"${i===catI?' class="sel"':''}><td data-l="Perfil"><b>${esc(grupoDe(p))}</b>${variantesDe(grupoDe(p)).length>1?`<br>↳ ${esc(varianteDe(p))}`:''}<br><span class="note">${p.tipo==='SERVICIOS PROFESIONALES'?'Profesional':'Apoyo a la gestión'} · ${esc(p.rubro)}</span></td><td data-l="Supervisa">${p.supervisor==='cie'?'Científica':'Administrativa'}</td><td class="n" data-l="Oblig.">${p.obligaciones.length}</td><td class="n" data-l="Valor">${esc(money(p.valorSug||0))}${p.vigTexto||p.pagoTexto||p.vigSug||p.pagoSug?' *':` / ${p.mesesSug} m`}</td></tr>`).join('')}</tbody>`}
 $('ptab').addEventListener('click',e=>{const r=e.target.closest('tr[data-i]');if(!r)return;catI=+r.dataset.i;$('catsel').value=catI;renderCat();if(innerWidth<900)$('cat').scrollIntoView({block:'start'})});
 $('catsel').onchange=()=>{catI=+$('catsel').value;renderCat()};
 $('cat').addEventListener('input',e=>{const t=e.target,k=t.dataset.k;if(!k)return;const p=D.perfiles[catI];
  p[k]=t.dataset.l?t.value.split('\n').map(s=>s.trim()).filter(Boolean):t.dataset.n?Number(t.value.replace(/\D/g,''))||0:t.value;
- if(k==='nombre'||k==='tipo'){renderPerfilSel();$('catEd').textContent='Editando: '+p.nombre}renderPtab();render();guardar()});
+ if(k==='grupo'||k==='variante'){p.grupo=String(p.grupo||'').trim();p.variante=String(p.variante||'').trim();p.nombre=p.variante?`${p.grupo} – ${p.variante}`:p.grupo}
+ if(k==='nombre'||k==='tipo'||k==='grupo'||k==='variante'){renderPerfilSel();$('catEd').textContent='Editando: '+p.nombre}renderPtab();render();guardar()});
 $('cat').addEventListener('change',e=>{if(e.target.tagName==='SELECT')e.target.dispatchEvent(new Event('input',{bubbles:true}))});
-const addPerfil=base=>{const id='perfil-'+Date.now();D.perfiles.push({...JSON.parse(JSON.stringify(base)),id,nombre:base.nombre?base.nombre+' (copia)':'Nuevo perfil'});catI=D.perfiles.length-1;renderPerfilSel();renderCat();guardar()};
+const addPerfil=base=>{const id='perfil-'+Date.now(),g=base.nombre?grupoDe(base):'Nuevo perfil',v=base.nombre?varianteDe(base)+' (copia)':'';D.perfiles.push({...JSON.parse(JSON.stringify(base)),id,grupo:g,variante:v,nombre:v?`${g} – ${v}`:g});catI=D.perfiles.length-1;renderPerfilSel();renderCat();guardar()};
 $('catnew').onclick=()=>addPerfil({nombre:'',tipo:'APOYO A LA GESTIÓN',supervisor:'adm',objeto:'',rubro:'',rubroNombre:'',idoneidad:'',necesidad:[],conveniencia:[],consideraciones:[],obligaciones:[],alcances:[],valorSug:0,mesesSug:2,vigTexto:'',pagoTexto:'',ejemplo:{}});
 $('catdup').onclick=()=>addPerfil(D.perfiles[catI]);
 /* sugerencia de vigencia y pago del perfil: se calcula sola o se toma del formulario */
@@ -198,7 +216,7 @@ $('cat').addEventListener('click',e=>{if(e.target.id!=='c-sugusar')return;const 
 
 $('catdel').onclick=()=>{if(D.perfiles.length<2)return alert('Debe quedar al menos un perfil.');const p=D.perfiles[catI];
  if(!confirm(`¿Eliminar el perfil "${p.nombre}"? Esta acción no se puede deshacer (salvo con "Volver al original" o cargando una copia).`))return;
- D.perfiles.splice(catI,1);catI=Math.max(0,catI-1);renderPerfilSel();renderCat();if(!D.perfiles.some(x=>x.id===S.perfil)){$('perfil').value=D.perfiles[0].id;read();sugerir(PA())}render();guardar()};
+ D.perfiles.splice(catI,1);catI=Math.max(0,catI-1);renderPerfilSel();renderCat();if(!D.perfiles.some(x=>x.id===S.perfil)){ponerPerfil(D.perfiles[0].id);read();sugerir(PA())}render();guardar()};
 
 /* ---- guardado en el navegador, copia de seguridad y restauración ---- */
 const KEY='contratacion-hlmlb-v1';
@@ -227,7 +245,7 @@ function cargarArchivo(file){const r=new FileReader();r.onload=()=>{let o;try{o=
  const nct=o.contratistas?Object.keys(o.contratistas).length:0;
  if(!confirm(`Se cargarán ${o.perfiles.length} perfiles${Array.isArray(o.usados)?', '+o.usados.length+' números de contrato usados':''}${o.ajustes?' y los ajustes de la entidad':''}. Reemplaza el catálogo y los ajustes que hay ahora en este navegador.${nct?`\n\nTambién trae ${nct} contratistas: se suman a los que ya hay (no se borra ninguno).`:''}\n\n¿Continuar?`))return;
  aplicar(o);if(nct)fusionarReg(o.contratistas);gViejo=false;refrescar();renderCt();buscarCedula(true);guardar()};r.readAsText(file,'utf-8')}
-function refrescar(){renderAj();renderPerfilSel();renderCat();if(!D.perfiles.some(x=>x.id===S.perfil)){$('perfil').value=D.perfiles[0].id;read()}render()}
+function refrescar(){renderAj();renderPerfilSel();renderCat();if(!D.perfiles.some(x=>x.id===S.perfil)){ponerPerfil(D.perfiles[0].id);read()}render()}
 function restaurar(){if(!confirm('Se borrarán de este navegador los cambios del catálogo y los ajustes, y se volverá al catálogo original del programa. Los contratistas registrados NO se borran. Si quiere conservar los cambios, primero use "Descargar copia". ¿Continuar?'))return;
  cargando=true;clearTimeout(gT);try{localStorage.removeItem(KEY)}catch(e){}location.reload()}
 function renderSave(){const st=gErr?`<b class="bad">✕ Este navegador no permite guardar.</b> Use "Descargar copia" para no perder los cambios.`

@@ -104,6 +104,8 @@ input.bad{border-color:var(--red);background:var(--redbg)}
 .btn.peligro{border-color:var(--red);color:var(--red)}.btn.peligro:hover{background:var(--redbg)}
 @media(max-width:900px){.acciones{grid-template-columns:minmax(0,1fr)}}
 .dlg .box.ancho{max-width:920px}
+.objprev{margin:8px 0 0;padding:8px 10px;border-left:3px solid var(--y);background:var(--panel);border-radius:6px;font-size:13px;line-height:1.45;max-height:150px;overflow:auto}
+#varbox[hidden]{display:none}
 .card.imp.apagada{opacity:.6}
 .opcion{display:block;width:100%;text-align:left;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);padding:12px 14px;margin:0 0 8px;cursor:pointer;font:15px Manrope,sans-serif}
 .opcion:hover,.opcion:focus-visible{border-color:var(--ink);background:var(--panel)}.opcion small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
@@ -184,8 +186,13 @@ details.mas{margin:12px 0 0}details.mas summary{cursor:pointer;font-weight:600;f
   <form class="form" id="f" autocomplete="off">
    <fieldset><legend><span>1</span>Tipo de contrato</legend>
     <p class="hint">Al elegir el perfil se cargan el objeto, las obligaciones, los alcances, el rubro, el supervisor y el valor y plazo sugeridos.</p>
-    <label for="perfil">Perfil (<span id="nperf"></span> en el catálogo)</label><select id="perfil"></select>
+    <label for="grupoSel">Perfil (<span id="nperf"></span> en el catálogo)</label><select id="grupoSel"></select>
+    <div id="varbox"><label for="perfil">Objeto del contrato (<span id="nvar"></span> opciones)</label><select id="perfil"></select></div>
+    <p class="objprev" id="objprev"></p>
     <p class="note" id="perfinfo" style="margin:6px 0 0"></p>
+    <div class="presets" style="margin:8px 0 0">
+     <button type="button" class="btn sm" id="nuevoObj">➕ Nuevo objeto para este perfil</button>
+     <button type="button" class="btn sm" id="nuevoPerf">➕ Nuevo perfil</button></div>
     <div class="presets" style="margin:10px 0 0">
      <button type="button" class="btn sm" id="ejload">Cargar ejemplo de este perfil</button>
      <button type="button" class="btn sm" id="vaciar">Vaciar datos</button></div>
@@ -334,6 +341,20 @@ details.mas{margin:12px 0 0}details.mas summary{cursor:pointer;font-weight:600;f
 <input type="file" id="impfile" accept=".json,application/json" hidden>
 <input type="file" id="wordfile" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden>
 <input type="file" id="partefile" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden>
+<div class="dlg" id="nuevoDlg" role="dialog" aria-modal="true" aria-labelledby="nuevot"><div class="box">
+ <h2 id="nuevot" style="margin:0 0 4px;font-size:22px"></h2>
+ <p class="note" id="nuevosub"></p>
+ <div id="nuevoPerfCampos"><label for="nGrupo">Nombre del perfil (cargo)</label><input id="nGrupo" placeholder="Ej.: Contador, Trabajador(a) social">
+  <label for="nTipo">Tipo</label><select id="nTipo"><option>SERVICIOS PROFESIONALES</option><option>APOYO A LA GESTIÓN</option></select></div>
+ <label for="nVar">Nombre corto del objeto del contrato</label><input id="nVar" placeholder="Ej.: Cobro de cartera, Revisión de cuentas">
+ <p class="hint" id="nVarHint" style="margin:4px 0 0"></p>
+ <p class="q" style="margin:14px 0 6px">¿Cómo quiere empezar?</p>
+ <label class="opt" id="nOptCopia"><input type="radio" name="nDesde" value="copia"><span><b>Copia del objeto elegido</b><small>Trae obligaciones, alcances, rubro y valor; usted cambia lo necesario</small></span></label>
+ <label class="opt"><input type="radio" name="nDesde" value="blanco"><span><b>En blanco</b><small>Llena todo en el Catálogo</small></span></label>
+ <label class="opt"><input type="radio" name="nDesde" value="word"><span><b>Desde un expediente en Word</b><small>El programa saca el objeto, las obligaciones y lo demás del documento</small></span></label>
+ <p class="gmsg bad" id="nMsg"></p>
+ <div class="dlgbtn"><button class="btn" id="nCancel" type="button">Cancelar</button><button class="btn main" id="nOk" type="button">Crear</button></div>
+</div></div>
 <div class="dlg" id="alcance" role="dialog" aria-modal="true" aria-labelledby="alct"><div class="box">
  <h2 id="alct" style="margin:0 0 4px;font-size:22px">Actualizar perfiles desde Word</h2>
  <p class="q" style="margin:10px 0 8px">¿Qué quiere actualizar?</p>

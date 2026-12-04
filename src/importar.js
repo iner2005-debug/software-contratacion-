@@ -131,7 +131,7 @@ async function importarPartes(partes,modo){const L=[],leidos=[],errores=[];
   try{L.push(...await leerWord(await f.arrayBuffer()));leidos.push(n)}catch(e){errores.push(`${n}: ${e.message||e}`)}}
  if(!leidos.length){alert('No se pudo leer ningún documento.\n'+errores.join('\n'));return}
  const base=(partes.est||partes.con||partes.nec||Object.values(partes).find(Boolean)).name;
- const r=extraerPerfil(L,base);r.p.nombre='';r.pedirNombre=true;
+ const r=extraerPerfil(L,base);r.p.nombre=grupoPendiente?(grupoPendiente.variante?`${grupoPendiente.grupo} – ${grupoPendiente.variante}`:grupoPendiente.grupo):'';r.pedirNombre=!grupoPendiente;
  const faltan=DOCLIST.filter(([k])=>!partes[k]).map(([,n])=>n);
  if(!partes.est)r.avisos.unshift('Sin los Estudios previos no se pueden leer la necesidad, la conveniencia ni las consideraciones; lo demás se tomó de los otros documentos.');
  errores.forEach(e=>r.avisos.unshift(e));
@@ -197,7 +197,9 @@ function aplicarImp(){const{modo,res}=impEstado;let nuevos=0,act=0;const marcar=
    if(n)act++;catI=r.dest}
   else{const nombre=(document.querySelector(`[data-nombre="${ri}"]`)?.value||p.nombre).trim()||'Nuevo perfil';
    const base=sinTildes(nombre).replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'')||'perfil';let id=base,n=2;while(D.perfiles.some(x=>x.id===id))id=base+'-'+n++;
-   D.perfiles.push({...p,id,nombre});catI=D.perfiles.length-1;nuevos++}});
+   const extra=grupoPendiente?{grupo:grupoPendiente.grupo,variante:grupoPendiente.variante||(grupoPendiente.grupo!==nombre?nombre:''),nombre:grupoPendiente.variante?`${grupoPendiente.grupo} – ${grupoPendiente.variante}`:nombre,...(grupoPendiente.tipo?{tipo:grupoPendiente.tipo}:{})}:{nombre};
+   D.perfiles.push({...p,id,...extra});catI=D.perfiles.length-1;nuevos++}});
+ grupoPendiente=null;
  if(marcar.length)AJ.usados=[...new Set(usados().concat(marcar))].join(', ');
  $('imp').classList.remove('on');impEstado=null;renderAj();renderPerfilSel();renderCat();render();guardar();
  const msg=[act?`${act} perfil${act===1?'':'es'} actualizado${act===1?'':'s'}`:'',nuevos?`${nuevos} perfil${nuevos===1?'':'es'} creado${nuevos===1?'':'s'}`:''].filter(Boolean).join(' y ')||'No se cambió nada';
@@ -228,5 +230,39 @@ $('orileer').onclick=()=>{$('origen').classList.remove('on');importarPartes(part
 $('oric').onclick=()=>$('origen').classList.remove('on');
 $('origen').addEventListener('keydown',e=>{if(e.key==='Escape')$('origen').classList.remove('on')});
 $('wordfile').onchange=e=>{const fs=[...e.target.files];e.target.value='';if(fs.length)importarWord(fs,e.target.dataset.modo)};
-$('impok').onclick=aplicarImp;$('impc').onclick=()=>{$('imp').classList.remove('on');impEstado=null};
+$('impok').onclick=aplicarImp;$('impc').onclick=()=>{$('imp').classList.remove('on');impEstado=null;grupoPendiente=null};
 $('imp').addEventListener('keydown',e=>{if(e.key==='Escape')$('imp').classList.remove('on')});
+
+/* ---------- crear un objeto nuevo para el perfil, o un perfil nuevo ---------- */
+let nuevoModo='obj',grupoPendiente=null;
+function abrirNuevo(modo){nuevoModo=modo;const g=$('grupoSel').value;
+ $('nuevot').textContent=modo==='obj'?`Nuevo objeto para «${g}»`:'Nuevo perfil';
+ $('nuevosub').textContent=modo==='obj'?`Quedará en la lista «Objeto del contrato» del perfil ${g}, junto a los ${variantesDe(g).length} que ya tiene.`:'Para un cargo que todavía no está en el catálogo. Después podrá agregarle más objetos.';
+ $('nuevoPerfCampos').hidden=modo==='obj';$('nOptCopia').hidden=modo!=='obj';
+ $('nGrupo').value='';$('nVar').value='';$('nMsg').textContent='';
+ $('nVarHint').textContent=modo==='obj'?'Así aparecerá en la lista de objetos de este perfil.':'Opcional. Si el perfil va a tener un solo objeto, déjelo vacío.';
+ document.querySelectorAll('[name=nDesde]').forEach(r=>r.checked=r.value===(modo==='obj'?'copia':'blanco'));
+ $('nuevoDlg').classList.add('on');(modo==='obj'?$('nVar'):$('nGrupo')).focus()}
+$('nuevoObj').onclick=()=>abrirNuevo('obj');$('nuevoPerf').onclick=()=>abrirNuevo('perf');
+$('nCancel').onclick=()=>$('nuevoDlg').classList.remove('on');
+$('nuevoDlg').addEventListener('keydown',e=>{if(e.key==='Escape')$('nuevoDlg').classList.remove('on');if(e.key==='Enter'&&e.target.tagName==='INPUT'&&e.target.type!=='radio')$('nOk').click()});
+$('nOk').onclick=()=>{
+ const g=nuevoModo==='obj'?$('grupoSel').value:$('nGrupo').value.trim(),v=$('nVar').value.trim(),desde=document.querySelector('[name=nDesde]:checked').value;
+ if(!g)return $('nMsg').textContent='Escriba el nombre del perfil.',$('nGrupo').focus();
+ if(nuevoModo==='obj'&&!v)return $('nMsg').textContent='Escriba un nombre corto para el objeto.',$('nVar').focus();
+ const yaG=grupos().find(([x])=>sinTildes(x)===sinTildes(g));if(nuevoModo==='perf'&&yaG)return $('nMsg').textContent=`Ya existe el perfil «${yaG[0]}». Elíjalo en la lista y use «Nuevo objeto para este perfil».`;
+ if(nuevoModo==='obj'&&variantesDe(g).some(p=>sinTildes(varianteDe(p))===sinTildes(v)))return $('nMsg').textContent=`El perfil ${g} ya tiene un objeto llamado «${v}».`;
+ $('nuevoDlg').classList.remove('on');
+ /* si el perfil tenía un solo objeto sin nombre, se le pone nombre para distinguirlo */
+ if(nuevoModo==='obj'){const L=variantesDe(g);if(L.length===1&&!L[0].variante){L[0].grupo=g;L[0].variante='General';L[0].nombre=`${g} – General`}}
+ if(desde==='word'){grupoPendiente={grupo:g,variante:v,tipo:nuevoModo==='perf'?$('nTipo').value:null};abrirOrigen('crear');return}
+ const base=desde==='copia'?JSON.parse(JSON.stringify(PA())):{tipo:$('nTipo').value,supervisor:'adm',objeto:'',rubro:'',rubroNombre:'',idoneidad:'',necesidad:[],conveniencia:[],consideraciones:[],obligaciones:[],alcances:[],valorSug:0,mesesSug:2,vigTexto:'',pagoTexto:'',ejemplo:{}};
+ crearVariante(base,g,v,desde!=='copia');
+};
+function crearVariante(base,g,v,abrirObjeto){
+ const idb=sinTildes(g+(v?'-'+v:'')).replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'')||'perfil';let id=idb,n=2;while(D.perfiles.some(x=>x.id===id))id=idb+'-'+n++;
+ const p={...base,id,grupo:g,variante:v,nombre:v?`${g} – ${v}`:g};D.perfiles.push(p);catI=D.perfiles.length-1;
+ renderPerfilSel();ponerPerfil(id);read();sugerir(p);renderCat();guardar();
+ irA('catalogo');$('catmsg').textContent=`✓ Se creó «${p.nombre}». ${abrirObjeto?'Escriba el objeto y lo demás':'Cambie el objeto y lo que haga falta'}: se guarda solo y ya aparece en Nuevo contrato.`;$('catmsg').hidden=false;setTimeout(()=>$('catmsg').hidden=true,10000);
+ const el=$('c-objeto');if(el){el.scrollIntoView({block:'center'});el.focus();if(!abrirObjeto)el.select()}
+}

@@ -54,7 +54,7 @@ function buscarCedula(forzar){
    ${u?`<button type="button" class="btn sm" id="repetir" title="Usa el mismo perfil, valor, plazo y forma de pago del último contrato">Repetir último contrato</button>`:''}</div>
    ${datosPersona(p)}${tablaContratos(p,'form')}`;
   if(u)$('repetir').onclick=()=>{if(!D.perfiles.some(z=>z.id===u.perfil))return alert('El perfil de ese contrato ya no existe en el catálogo.');
-   $('perfil').value=u.perfil;read();const o={cdp:'',rp:'',consec:nextConsec(),fnec:'',fcdp:'',fsus:''};['valor','vmodo','meses','vdias','vini','vfin','vigt','pmodo','ncuotas','pagos','pagot'].forEach(k=>o[k]=u[k]??'');set(o);
+   ponerPerfil(u.perfil);read();const o={cdp:'',rp:'',consec:nextConsec(),fnec:'',fcdp:'',fsus:''};['valor','vmodo','meses','vdias','vini','vfin','vigt','pmodo','ncuotas','pagos','pagot'].forEach(k=>o[k]=u[k]??'');set(o);
    $('cdp').focus()};
   render();
  }
@@ -62,7 +62,7 @@ function buscarCedula(forzar){
 function abrirContrato(k,num){const p=REG[k],z=p&&p.contratos.find(y=>y.num===num);if(!z)return;
  if(!D.perfiles.some(y=>y.id===z.perfil))return alert('El perfil de ese contrato ya no existe en el catálogo; no se puede abrir.');
  const o={ndoc:p.ndoc};PERS.forEach(f=>o[f]=p[f]??'');CONTR.forEach(f=>o[f]=z[f]??'');
- $('perfil').value=z.perfil;fichaK='';set(o);buscarCedula(true);
+ ponerPerfil(z.perfil);fichaK='';set(o);buscarCedula(true);
  irA('nuevo');window.scrollTo({top:0,behavior:'smooth'});
 }
 document.addEventListener('click',e=>{const t=e.target.closest('[data-cargar]');if(!t)return;const[k,num]=t.dataset.cargar.split('|');abrirContrato(k,num)});

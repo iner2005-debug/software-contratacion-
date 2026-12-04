@@ -23,7 +23,9 @@ python3 build.py          # arma dist/index.html
 
 Abra `dist/index.html` en Chrome o Edge. En **Nuevo contrato**:
 
-1. Elija el perfil.
+1. Elija el **perfil** (el cargo). Si ese perfil tiene varios **objetos de contrato**, como Abogado, aparece una segunda lista para escoger el objeto, y debajo se ve el texto completo.
+   - **➕ Nuevo objeto para este perfil:** crea otro objeto dentro del mismo perfil, como copia del elegido, en blanco o desde un Word.
+   - **➕ Nuevo perfil:** para un cargo que no existe.
 2. Digite la cédula. Si la persona ya está registrada, el resto de sus datos se llena solo.
 3. Escriba el valor y elija con los botones:
    - **¿Cuánto dura?** Meses · Meses y días · Entre dos fechas · Otro texto.
