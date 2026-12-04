@@ -774,7 +774,7 @@
   },
   {
    "id": "facturadores",
-   "nombre": "Facturador – urgencias",
+   "nombre": "Facturador – Urgencias",
    "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA DESARROLLAR LOS PROCESOS DE FACTURACIÓN DEL SERVICIO DE URGENCIAS, LA GESTIÓN DOCUMENTAL DE LAS CUENTAS, LA ORIENTACIÓN AL USUARIO Y EL SEGUIMIENTO A LOS PROCESOS REQUERIDOS PARA LA CORRECTA CONFORMACIÓN Y RADICACIÓN DE LAS CUENTAS, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
    "tipo": "APOYO A LA GESTIÓN",
    "obligaciones": [
@@ -839,7 +839,137 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Facturador",
+   "variante": "Urgencias"
+  },
+  {
+   "id": "facturador-consulta-externa",
+   "nombre": "Facturador – Consulta externa, citas y atención al usuario",
+   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA DESARROLLAR LOS PROCESOS DE FACTURACIÓN CONSULTA EXTERNA, ASIGNACIÓN DE CITAS, ORIENTACIÓN Y ATENCIÓN AL USUARIO, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+   "tipo": "APOYO A LA GESTIÓN",
+   "obligaciones": [
+    "Ejecutar de manera oportuna, eficiente y con calidad las actividades inherentes a los procesos de facturación de consulta externa, asignación de citas, orientación y atención al usuario, de acuerdo con los lineamientos institucionales y la normatividad vigente del sector salud.",
+    "Custodiar y mantener bajo estricta reserva y confidencialidad toda la información institucional, médica y de los usuarios a la que tenga acceso en el ejercicio de sus funciones, dando estricto cumplimiento a la Ley Estatutaria 1581 de 2012 (Habeas Data) y demás normas que regulen el manejo de historias clínicas.",
+    "Conocer, acatar y aplicar los manuales de procesos, procedimientos, protocolos de servicio al cliente y guías institucionales adoptadas por la E.S.E. Hospital Local María La Baja para las áreas de su competencia.",
+    "Desarrollar las actividades contratadas cumpliendo con los horarios y turnos concertados con el supervisor del contrato, garantizando la continuidad en la prestación del servicio y la cobertura de las necesidades del hospital.",
+    "Velar por el buen uso, conservación y custodia de los bienes, equipos informáticos, software de facturación/citas, y suministros asignados por la institución para el desarrollo de sus actividades, reportando inmediatamente cualquier anomalía o daño.",
+    "Brindar a los usuarios, familiares y comunidad en general una atención basada en el respeto, la calidez, la empatía y la oportunidad, aplicando los enfoques de humanización de la salud establecidos por el Ministerio de Salud y la institución.",
+    "Asistir y participar activamente en las jornadas de inducción, reinducción, capacitaciones y comités institucionales a los que sea convocado por la E.S.E., especialmente las relacionadas con el Sistema Obligatorio de Garantía de Calidad en Salud (SOGCS) y actualización en facturación (CUPS, RIPS, etc.).12) Cumplir con las normas, reglamentos e instrucciones del Sistema de Gestión de la Seguridad y Salud en el Trabajo de la E.S.E., utilizar los elementos de protección personal si aplica, e informar sobre condiciones o actos inseguros en su entorno laboral.",
+    "Mantener una comunicación asertiva, constante y coordinada con el supervisor del contrato, los jefes de área y demás colaboradores de la institución, con el fin de optimizar los flujos de información y resolver los cuellos de botella en la atención.",
+    "Adherirse rigurosamente a los manuales de procesos, procedimientos, guías de atención al usuario y políticas de seguridad de la información adoptadas por la E.S.E., asegurando la confidencialidad absoluta de los datos personales e historias clínicas de los pacientes (Ley de Habeas Data).",
+    "Informar de manera inmediata y formal a la supervisión del contrato sobre cualquier anomalía, inconsistencia sistémica, falta de soportes por parte del personal asistencial o contingencia que afecte los tiempos normativos para la correcta conformación y radicación de las cuentas médicas.",
+    "Custodiar y mantener bajo estricta reserva toda la información de carácter clínico, asistencial, administrativo y financiero de los usuarios y de la E.S.E. Hospital Local María La Baja a la que tenga acceso en el desarrollo de sus funciones, en estricto cumplimiento de la Ley 1581 de 2012 (Habeas Data) y la reserva de la Historia Clínica.",
+    "Presentar un informe mensual detallado y consolidado a la supervisión del contrato, que refleje cuantitativa y cualitativamente las actividades ejecutadas: número de cuentas facturadas, volumen de soportes gestionados, radicaciones efectuadas, estado de trámites de usuarios atendidos y los indicadores de oportunidad definidos para el servicio."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Realizar la liquidación y expedición de las facturas correspondientes a las atenciones de consulta externa, de acuerdo con los manuales tarifarios vigentes (SOAT, ISS) y los acuerdos de voluntades (contratos) con las diferentes EAPB (EPS).",
+    "Efectuar el cobro, recaudo y registro de copagos, cuotas moderadoras o cuotas de recuperación que correspondan según el régimen del usuario (contributivo, subsidiado o particular), expidiendo los respectivos recibos de caja.",
+    "Realizar el cuadre y cierre diario de caja de los dineros recaudados por concepto de la atención, garantizando su entrega al área financiera o tesorería de la ESE según el protocolo institucional.",
+    "Verificar que los RIPS (Registro Individual de Prestación de Servicios de Salud) y demás soportes obligatorios de la atención queden correctamente cargados y vinculados a la factura generada.",
+    "Asignar, cancelar, reprogramar y confirmar las citas médicas (general y especializada), odontológicas y de programas de promoción y mantenimiento de la salud, a través de los canales presenciales, telefónicos o virtuales dispuestos por la ESE.",
+    "Monitorear y gestionar la disponibilidad de las agendas de los profesionales de la salud para maximizar la oportunidad en la asignación de citas y disminuir los índices de inasistencia.",
+    "Verificar el estado del usuario en el sistema de información de la ESE y realizar la apertura o actualización de datos demográficos en la historia clínica digital antes de la atención.",
+    "Consultar activamente las bases de datos oficiales (ADRES, bases de datos de las EPS) para verificar la afiliación y vigencia de los derechos en salud de los usuarios que solicitan la atención.",
+    "Acoger, orientar y guiar de manera humanizada a los usuarios y sus familias a su llegada a la ESE, informándoles sobre los servicios disponibles, requisitos de acceso y ubicación de las áreas.",
+    "Aplicar los protocolos de humanización de la atención en salud adoptados por la ESE Hospital Local María La Baja, garantizando un trato digno, empático y respetuoso."
+   ],
+   "necesidad": [
+    "La E.S.E. HOSPITAL LOCAL MARÍA LA BAJA, en cumplimiento de su misión institucional y constitucional, tiene la obligación de garantizar de manera continua, eficiente y oportuna la prestación de los servicios de salud de baja complejidad a toda la población del municipio y sus áreas de influencia.",
+    "El macroproceso de Atención al Usuario y la gestión operativa de los servicios de Consulta Externa constituyen la principal puerta de entrada de la comunidad al sistema de salud. Estos componentes no solo impactan la percepción de la calidad del servicio, sino que son determinantes para la sostenibilidad financiera de la institución a través de una correcta captación de recursos. Factores Clave que Originan la Necesidad:",
+    "• Optimización del Recaudo y Sostenibilidad Financiera: El proceso de facturación en el área de Consulta Externa requiere un flujo de información ágil, exacto y depurado. Errores o demoras en la facturación de los servicios prestados impactan directamente el flujo de caja, el recaudo y la radicación oportuna ante las diferentes Entidades Responsables de Pago (ERP).",
+    "• Garantía de Accesibilidad (Asignación de Citas): El agendamiento eficiente de citas médicas y odontológicas es crítico para dar cumplimiento a los indicadores de oportunidad establecidos por la Superintendencia Nacional de Salud, evitando el represamiento de agendas y las barreras de acceso para la población vulnerable.",
+    "• Humanización del Servicio y SIAU: La orientación y la atención directa al usuario (SIAU) son ejes transversales indispensables para canalizar las peticiones, quejas, reclamos y sugerencias (PQRS), garantizando un enfoque de atención humanizado, con enfoque diferencial y con pertinencia cultural conforme a la normatividad vigente.",
+    "• Insuficiencia de Personal de Planta: Actualmente, la planta de personal permanente de la E.S.E. Hospital Local María La Baja es insuficiente en términos numéricos y operativos para absorber la alta demanda diaria de usuarios que ingresan al área administrativa y asistencial de consulta externa. Sobrecargar las funciones del personal existente generaría un detrimento en la oportunidad del servicio y posibles fallas en los procesos de facturación.",
+    "Por consiguiente, y con el fin de no interrumpir la operación administrativa y asistencial, se hace imperativo contratar la prestación de servicios de apoyo a la gestión. Esto permitirá contar con el talento humano idóneo para desarrollar las actividades de facturación, asignación de citas, orientación y atención al usuario, alineando la operación a las metas del Plan de Desarrollo Institucional, los lineamientos del Ministerio de Salud y Protección Social, y los manuales de procesos internos de la E.S.E."
+   ],
+   "conveniencia": [
+    "La conveniencia de esta contratación radica en la necesidad imperiosa de la E.S.E. Hospital Local María La Baja de optimizar el flujo de caja y elevar la calidad percibida en la atención. Al contar con personal técnico de apoyo a la gestión en facturación de consulta externa, se mitiga el riesgo de glosas y subfacturación, asegurando la sostenibilidad financiera de la entidad; asimismo, las actividades de asignación de citas y atención al usuario (SIAU) garantizan la humanización del servicio y eliminan las barreras de acceso para la población. Debido a que la planta de personal actual de la institución es insuficiente para absorber esta carga operativa sin descuidar la labor asistencial misional, este modelo contractual resulta la alternativa administrativa y técnica más viable para cumplir con los estándares normativos exigidos.",
+    "Por su parte, la oportunidad se fundamenta en la urgencia de garantizar la continuidad ininterrumpida de los servicios públicos de salud y alinearse en tiempo real con las directrices nacionales de facturación electrónica e interoperabilidad. La contratación es oportuna porque responde a la demanda diaria actual de los usuarios del municipio y sus corregimientos, evitando el colapso de las agendas médicas y las líneas de atención. Adicionalmente, se ejecuta de manera sincronizada con el Plan de Acción e Indicadores de Gestión de la presente vigencia, lo que permite al hospital ejecutar el gasto público de forma planificada, eficiente y bajo el estricto cumplimiento de los tiempos de espera normativos fijados por la Superintendencia Nacional de Salud."
+   ],
+   "consideraciones": [],
+   "rubro": "AC.2.1.2.02.02.009.03",
+   "rubroNombre": "Remuneración servicios técnicos",
+   "idoneidad": "",
+   "mesesSug": 3,
+   "vigTexto": "",
+   "valorSug": 6000000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "ANDRÉS FELIPE TORRES ACOSTA",
+    "ndoc": "1046789123",
+    "sexo": "m",
+    "cdp": "2026.CEN.01.000880",
+    "rp": "2026.CEN.01.000880",
+    "consec": 83,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Facturador",
+   "variante": "Consulta externa, citas y atención al usuario"
+  },
+  {
+   "id": "coordinador-facturacion",
+   "nombre": "Facturador – Coordinador de facturación",
+   "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO COORDINADOR DE FACTURACIÓN, DESARROLLANDO LAS ACTIVIDADES PROPIAS DE SU PERFIL, CON EL FIN DE GARANTIZAR LA FACTURACIÓN, RADICACIÓN, CONTINUIDAD, OPORTUNIDAD, CALIDAD Y SEGURIDAD EN EL PROCESAMIENTO DE LA INFORMACIÓN NECESARIA Y DEMÁS PROCEDIMIENTOS INHERENTES, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS PROTOCOLOS INSTITUCIONALES, LOS ESTÁNDARES DE CALIDAD Y LAS NECESIDADES DEL SERVICIO DE FACTURACIÓN, PARA LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+   "tipo": "SERVICIOS PROFESIONALES",
+   "obligaciones": [
+    "Coordinar, supervisar y controlar las actividades operativas y técnicas del equipo de facturación, asegurando el registro oportuno, veraz y completo de los servicios asistenciales prestados en las diferentes áreas de la E.S.E.",
+    "Velar por la correcta aplicación de los manuales tarifarios vigentes, tarifas pactadas en los acuerdos de voluntades con las EPS y demás pagadores, y las normas técnicas del Sistema General de Seguridad Social en Salud (SGSSS).",
+    "Garantizar la radicación oportuna, completa y en los plazos legales y contractuales de las facturas y cuentas médicas ante las entidades responsables del pago, minimizando el riesgo de extemporaneidad.",
+    "Realizar el seguimiento continuo a la gestión de radicación y al estado de las cuentas presentadas.",
+    "Coordinar y ejecutar las estrategias de análisis, respuesta, justificación y sustentación de glosas y devoluciones formuladas por los pagadores, con el fin de asegurar la recuperación efectiva de la cartera y evitar la pérdida de recursos.",
+    "Implementar planes de mejora continua orientados a corregir las causales de glosa identificadas en los procesos de admisión, historia clínica y facturación.",
+    "Garantizar la seguridad, confidencialidad, trazabilidad y calidad en el procesamiento de la información generada en el servicio de facturación, articulando los datos con los sistemas de información de la E.S.E.",
+    "Velar por el cumplimiento de los protocolos institucionales, manuales de procesos y procedimientos, y los estándares de calidad exigidos por el Sistema Único de Habilitación y demás normatividad aplicable.",
+    "Presentar informes periódicos (mensuales o según los requerimientos de la supervisión) sobre el estado de la facturación, radicación, facturación acumulada, comportamiento de glosas y gestión general del área.",
+    "Participar en los comités, reuniones y espacios de articulación convocados por la gerencia o la supervisión del contrato, y atender de manera inmediata las directrices orientadas a optimizar el servicio.",
+    "Manejar el software o sistema de información institucional con estricto apego a las políticas de seguridad de la información y protección de datos personales (Ley 1581 de.",
+    "Custodiar la información administrativa y los datos de salud de los pacientes, guardando la debida reserva y confidencialidad.",
+    "Responder por el buen uso, custodia y conservación de los equipos de cómputo, mobiliario y herramientas tecnológicas puestos a su disposición para el desarrollo de sus actividades."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Coordinar las actividades del personal adscrito al área de facturación, asegurando el registro diligente, estandarizado y oportuno de todos los actos médicos, quirúrgicos, de urgencias, hospitalización y consulta externa prestados a los usuarios.",
+    "Verificar la correcta aplicación de los manuales tarifarios vigentes (SOAT, tarifas institucionales) y de los acuerdos de voluntades suscritos con las diferentes Entidades Promotoras de Salud (EPS) y pagadores.",
+    "Ejecutar y supervisar el proceso de radicación formal de la facturación ante las entidades responsables de pago dentro de los plazos legales y contractuales establecidos, previniendo la extemporaneidad y asegurando la fluidez del ciclo financiero institucional.",
+    "Liderar el análisis, justificación, respuesta y trámite de las glosas y devoluciones presentadas por los pagadores, implementando correctivos operativos en la fuente para mitigar su reincidencia y optimizar la recuperación de la cartera.",
+    "Garantizar la calidad, consistencia, trazabilidad, seguridad y confidencialidad en el procesamiento de la información generada, alineándola con las normatividades técnicas del Sistema General de Seguridad Social en Salud (SGSSS) y los protocolos institucionales de calidad de la E.S.E.",
+    "Presentar informes periódicos de ejecución, indicadores de facturación, comportamiento de radicación y estado de cartera a la supervisión del contrato, participando activamente en la toma de decisiones gerenciales orientadas a la eficiencia administrativa del hospital."
+   ],
+   "necesidad": [
+    "La E.S.E. Hospital Local María La Baja requiere la contratación de un profesional con perfil jurídico o administrativo idóneo para la prestación de servicios profesionales como Coordinador de Facturación, con el fin de asegurar la gestión integral, eficiente y oportuna de los procesos de facturación, radicación y procesamiento de la información asistencial y financiera de la institución. La necesidad de esta contratación se fundamenta en los siguientes componentes operativos y normativos:",
+    "Respecto a la garantía del Ciclo de Ingresos y Sostenibilidad Financiera, es indispensable un perfil especializado que supervise y ejecute de manera rigurosa las actividades inherentes al ciclo de facturación y radicación de cuentas médicas ante las Entidades Promotoras de Salud (EPS) y demás pagadores. Esto es indispensable para evitar glosas, devoluciones masivas, demoras en el flujo de caja y asegurar los recursos económicos corrientes necesarios para el normal funcionamiento de la E.S.E.",
+    "Dentro del cumplimiento normativo y estandarización de procesos, la gestión exige un estricto apego a la normatividad vigente del Sistema General de Seguridad Social en Salud (SGSSS) en materia tarifaria, de codificación, de manuales de acuerdos de voluntades y de los protocolos institucionales de calidad. El coordinador debe velar por la oportunidad, veracidad, trazabilidad y seguridad en el procesamiento de la información generada en los diferentes servicios asistenciales.",
+    "Es relevante también la contratación, por la optimización operativa y mitigación de riesgos administrativos, ya que la alta rotación o la ausencia de una coordinación técnica centralizada en el área de facturación genera cuellos de botella operativos, retrasos en la generación de facturas y pérdida de términos legales de radicación. Por lo tanto, contar con este rol profesional permite mitigar riesgos financieros, estandarizar las auditorías concurrentes o retrospectivas y responder de manera ágil a las necesidades del servicio de facturación del Hospital Local María La Baja."
+   ],
+   "conveniencia": [
+    "La contratación de un coordinador de facturación resulta altamente conveniente para la E.S.E. Hospital Local María La Baja, ya que permite optimizar el ciclo de ingresos y asegurar la sostenibilidad financiera de la institución. Al contar con un profesional dedicado a supervisar y estandarizar la facturación, la radicación y el procesamiento de la información, el hospital mitiga de manera efectiva el riesgo de glosas, devoluciones y retrasos en el flujo de caja, garantizando el cumplimiento estricto de la normatividad vigente y de los acuerdos de voluntades con los pagadores del sector salud.",
+    "Desde el punto de vista de la oportunidad, disponer de este perfil directivo y operativo de forma inmediata es indispensable para evitar cuellos de botella en el área administrativa y asegurar que las cuentas médicas se presenten dentro de los plazos legales establecidos por la ley. Esto previene la pérdida de recursos corrientes, dinamiza la capacidad de respuesta institucional y garantiza la continuidad y calidad en la gestión del servicio de facturación ante la alta demanda asistencial del municipio."
+   ],
+   "consideraciones": [],
+   "rubro": "AC.2.1.2.02.02.009.01",
+   "rubroNombre": "Honorarios profesionales",
+   "idoneidad": "",
+   "mesesSug": 4,
+   "vigTexto": "",
+   "valorSug": 16500000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "JULIO CÉSAR MENDOZA PALACIO",
+    "ndoc": "73156789",
+    "sexo": "m",
+    "cdp": "2026.CEN.01.000873",
+    "rp": "2026.CEN.01.000873",
+    "consec": 76,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Facturador",
+   "variante": "Coordinador de facturación"
   },
   {
    "id": "gestion-documental",
@@ -2419,12 +2549,16 @@
   "C-HLMLB-20260901-72",
   "C-HLMLB-20260901-74",
   "C-HLMLB-20260901-75",
+  "C-HLMLB-20260901-76",
   "C-HLMLB-20260901-78",
+  "C-HLMLB-20260901-83",
+  "C-HLMLB-20260901-85",
   "C-HLMLB-20260901-88",
   "C-HLMLB-20260901-91",
   "C-HLMLB-20260901-92",
   "C-HLMLB-20260901-95",
   "C-HLMLB-20260901-96",
+  "C-HLMLB-20260901-99",
   "C-HLMLB-20260916-04",
   "C-HLMLB-20260921-01",
   "C-HLMLB-20261001-01",
