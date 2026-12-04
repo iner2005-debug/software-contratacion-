@@ -19,4 +19,4 @@ cargando=false;
 
 
 /* Entrada para pruebas automáticas: solo con #prueba en la dirección. */
-if(location.hash==='#prueba')window.__app={D,get S(){return S},read,set,compute,bloques,aHTML,DOCLIST,sugPerfil,pesos,hacerWord,hacerPDF,leerWord,extraerPerfil,ponerPerfil};
+if(location.hash==='#prueba')window.__app={D,get S(){return S},read,set,compute,bloques,aHTML,DOCLIST,sugPerfil,pesos,hacerWord,hacerPDF,leerWord,extraerPerfil,ponerPerfil,estandarizarObjeto,rubroOficial};

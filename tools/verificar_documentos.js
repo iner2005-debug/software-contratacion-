@@ -45,6 +45,10 @@ const r=await p.evaluate(()=>{const {D,read,set,compute,bloques,aHTML,DOCLIST,su
   DOCLIST.forEach(([k])=>{const m=T[k].match(/falta:|undefined|NaN|\[object|null\b|\$0\b/g);if(m)fallas.push(k+': '+[...new Set(m)].join(','))});
   // el masculino no debe colarse
   DOCLIST.forEach(([k])=>{if(/el señor ZULEMA|identificado con|el \(la\) señor/.test(T[k]))fallas.push(k+': género mal')});
+  /* estandarización del catálogo */
+  if(__app.estandarizarObjeto(pf.objeto)!==pf.objeto)fallas.push('objeto sin estandarizar (entidad, tildes o texto sobrante)');
+  const ro=__app.rubroOficial(pf.rubro);if(ro&&ro!==pf.rubroNombre)fallas.push(`rubro «${pf.rubroNombre}» debería ser «${ro}»`);
+  if(pf.vigTexto||pf.pagoTexto)fallas.push('vigencia o pago escritos a mano en el catálogo');
   out.perfiles.push([pf.id,pill,c.num,fallas]);
  }
  return out});

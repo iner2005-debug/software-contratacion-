@@ -199,6 +199,10 @@ $('cat').addEventListener('input',e=>{const t=e.target,k=t.dataset.k;if(!k)retur
  if(k==='grupo'||k==='variante'){p.grupo=String(p.grupo||'').trim();p.variante=String(p.variante||'').trim();p.nombre=p.variante?`${p.grupo} – ${p.variante}`:p.grupo}
  if(k==='nombre'||k==='tipo'||k==='grupo'||k==='variante'){renderPerfilSel();$('catEd').textContent='Editando: '+p.nombre}renderPtab();render();guardar()});
 $('cat').addEventListener('change',e=>{if(e.target.tagName==='SELECT')e.target.dispatchEvent(new Event('input',{bubbles:true}))});
+/* estandarización en el Catálogo: nombre oficial del rubro y objeto con la forma estándar */
+$('cat').addEventListener('change',e=>{const k=e.target.dataset.k,p=D.perfiles[catI];if(!p)return;
+ if(k==='rubro'){const r=rubroOficial(p.rubro);if(r&&r!==p.rubroNombre){p.rubroNombre=r;$('c-rubroNombre').value=r;render();guardar()}}
+ if(k==='objeto'){const o=estandarizarObjeto(p.objeto);if(o!==p.objeto){p.objeto=o;e.target.value=o;render();guardar();$('catmsg').textContent='✓ Objeto estandarizado (nombre de la entidad y tildes).';$('catmsg').hidden=false;setTimeout(()=>$('catmsg').hidden=true,5000)}}});
 const addPerfil=base=>{const id='perfil-'+Date.now(),g=base.nombre?grupoDe(base):'Nuevo perfil',v=base.nombre?varianteDe(base)+' (copia)':'';D.perfiles.push({...JSON.parse(JSON.stringify(base)),id,grupo:g,variante:v,nombre:v?`${g} – ${v}`:g});catI=D.perfiles.length-1;renderPerfilSel();renderCat();guardar()};
 $('catnew').onclick=()=>addPerfil({nombre:'',tipo:'APOYO A LA GESTIÓN',supervisor:'adm',objeto:'',rubro:'',rubroNombre:'',idoneidad:'',necesidad:[],conveniencia:[],consideraciones:[],obligaciones:[],alcances:[],valorSug:0,mesesSug:2,vigTexto:'',pagoTexto:'',ejemplo:{}});
 $('catdup').onclick=()=>addPerfil(D.perfiles[catI]);

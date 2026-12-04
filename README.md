@@ -42,6 +42,16 @@ Mientras llena el formulario, el documento de la derecha salta solo a la hoja do
 
 Al generar, la persona y el contrato quedan guardados en **Contratistas**. Desde ahí se puede abrir un contrato anterior para reimprimirlo, o empezar uno nuevo con los datos de esa persona.
 
+## Textos estandarizados
+
+Todos los contratos salen con la misma redacción:
+- La entidad siempre como **"ESE HOSPITAL LOCAL MARÍA LA BAJA"** dentro de los objetos.
+- Tildes corregidas.
+- Un solo nombre por rubro.
+- Vigencia, forma de pago, valores y fechas redactados siempre por el programa.
+
+Al importar un Word, el programa corrige estas diferencias solo y avisa qué cambió. Las reglas están en `data/catalogo.json` (sección `estandar`), y `tools/estandarizar.py` las aplica a todo el catálogo.
+
 ## Dónde quedan los datos
 
 Todo se guarda **en el navegador del computador** donde se usa: catálogo, ajustes y contratistas. No hay una base de datos central.

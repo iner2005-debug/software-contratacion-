@@ -112,6 +112,7 @@ function extraerPerfil(L,archivo){
  if(buscarL(L,/^\d?\.?\d*\.?\s*SUPERVISOR[AE]?\s*:|^3\.4/i)<0&&supTxt.includes('cientific'))p.supervisor='cie';
  ['objeto','obligaciones','alcances'].forEach(c=>{if(!p[c]||!p[c].length)avisos.push(`No se encontró: ${c}.`)});
  if(!p.objeto&&!p.obligaciones.length)avisos.unshift('No parece un expediente de contratación de la ESE (no tiene objeto ni obligaciones).');
+ const est=estandarizarPerfil(p);if(est.length)avisos.push('Se estandarizó automáticamente: '+est.join('; ')+'.');
  return{p,numero,avisos};
 }
 
@@ -266,3 +267,18 @@ function crearVariante(base,g,v,abrirObjeto){
  irA('catalogo');$('catmsg').textContent=`✓ Se creó «${p.nombre}». ${abrirObjeto?'Escriba el objeto y lo demás':'Cambie el objeto y lo que haga falta'}: se guarda solo y ya aparece en Nuevo contrato.`;$('catmsg').hidden=false;setTimeout(()=>$('catmsg').hidden=true,10000);
  const el=$('c-objeto');if(el){el.scrollIntoView({block:'center'});el.focus();if(!abrirObjeto)el.select()}
 }
+
+/* ---------- estandarización (mismas reglas que tools/estandarizar.py) ---------- */
+const ENT_RE=/(?:E\.?\s?S\.?\s?E\.?|EMPRESA SOCI?AL DEL ESTADO)\s+HOSPITA?L?\s+LOCAL\s+(?:DE\s+)?MAR[IÍ]A\s+LA\s+BAJA(?:\s*[-–]\s*BOL[IÍ]VAR)?/g;
+const CORTE_RE=/\s+(?:\d+\.\d+\.?\s*OBLIGACIONES GENERALES[\s\S]*|CONTRATANTE:\s*1\)[\s\S]*)$/;
+function estandarizarObjeto(txt){const E=D.estandar;if(!E||!txt)return txt;
+ let t=String(txt).replace(CORTE_RE,'').replace(ENT_RE,E.entidad);
+ for(const[mal,bien] of Object.entries(E.tildes||{}))t=t.replace(new RegExp(`(?<![A-ZÁÉÍÓÚÑ])${mal}(?![A-ZÁÉÍÓÚÑ])`,'g'),bien);
+ for(const[mal,bien] of Object.entries(E.frases||{}))t=t.split(mal).join(bien);
+ return t.replace(/\s+/g,' ').trim()}
+const rubroOficial=codigo=>(D.estandar&&D.estandar.rubros||{})[String(codigo||'').trim()];
+/* aplica las reglas a un perfil y devuelve qué cambió */
+function estandarizarPerfil(p){const c=[];
+ const o=estandarizarObjeto(p.objeto);if(o!==p.objeto){c.push('objeto (nombre de la entidad, tildes o texto sobrante)');p.objeto=o}
+ const r=rubroOficial(p.rubro);if(r&&r!==p.rubroNombre){c.push(`nombre del rubro: «${p.rubroNombre||'—'}» → «${r}»`);p.rubroNombre=r}
+ return c}
