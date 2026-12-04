@@ -1839,7 +1839,7 @@
   },
   {
    "id": "enfermeras",
-   "nombre": "Enfermera(o) – urgencias",
+   "nombre": "Enfermera(o) – Urgencias",
    "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO ENFERMERA PARA LA ATENCIÓN INTEGRAL DE LOS USUARIOS DEL SERVICIO DE URGENCIAS, DESARROLLANDO LAS ACTIVIDADES ASISTENCIALES PROPIAS DE SU PROFESIÓN, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS PROTOCOLOS INSTITUCIONALES, LOS ESTÁNDARES DE CALIDAD Y LAS NECESIDADES DEL SERVICIO, PARA LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
    "tipo": "SERVICIOS PROFESIONALES",
    "obligaciones": [
@@ -1900,7 +1900,75 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Enfermera(o)",
+   "variante": "Urgencias"
+  },
+  {
+   "id": "enfermera-consulta-externa",
+   "nombre": "Enfermera(o) – Consulta externa",
+   "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO ENFERMERA PARA BRINDAR ATENCIÓN INTEGRAL A LOS USUARIOS EN EL SERVICIO DE CONSULTA EXTERNA, MEDIANTE LA EJECUCIÓN DE ACTIVIDADES PROPIAS DE ENFERMERÍA, PROMOCIÓN DE LA SALUD, PREVENCIÓN DE LA ENFERMEDAD, PROTECCIÓN ESPECÍFICA, DETECCIÓN TEMPRANA, SEGUIMIENTO, EDUCACIÓN EN SALUD Y DEMÁS ACCIONES INHERENTES A SU PERFIL PROFESIONAL, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS PROTOCOLOS INSTITUCIONALES Y LOS ESTÁNDARES DE CALIDAD, PARA LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+   "tipo": "SERVICIOS PROFESIONALES",
+   "obligaciones": [
+    "Ejecutar la atención integral de enfermería a los usuarios que demanden el servicio de consulta externa, aplicando el Proceso de Atención de Enfermería (PAE) según los protocolos institucionales de la E.S.E.",
+    "Realizar los procedimientos de enfermería propios del servicio de consulta externa (curaciones, toma de muestras, administración de medicamentos/biológicos, retiro de puntos, toma de signos vitales, entre otros), garantizando la seguridad del paciente.",
+    "Apoyar y coordinar la atención en los consultorios de medicina general y especialidades, facilitando la fluidez en la demanda de servicios.",
+    "Ejecutar las intervenciones de Protección Específica y Detección Temprana contempladas en la normatividad vigente (Resolución 3280 de 2018 / Rutas Integrales de Atención en Salud - RIAS), tales como: -) Planificación familiar y salud sexual/reproductiva. -) Control del desarrollo y crecimiento / Atención integral a la infancia y adolescencia. -) Control prenatal de bajo riesgo y posparto. -) Detección temprana de cáncer de cuello uterino (toma de citologías) y mama. -) Atención al adulto mayor y gestión de riesgo en enfermedades crónicas (hipertensión, diabetes).",
+    "Desarrollar actividades de educación en salud individual y grupal a los usuarios y sus familias sobre hábitos de vida saludable, adherencia a tratamientos y autocuidado.",
+    "Realizar el seguimiento y búsqueda activa de usuarios inasistentes a los programas de prevención y control, con el fin de garantizar la continuidad de la atención.",
+    "Diligenciar de manera oportuna, clara, completa y veraz la historia clínica e instrumentos de registro institucional (físicos o digitales), conforme a la Resolución 1995 de 1999 y normatividad complementaria.",
+    "Garantizar la calidad del dato para la consolidación de los RIPS (Registros Individuales de Prestación de Servicios de Salud) y reportes de metas físicas/indicadores del servicio.",
+    "Cumplir con los estándares del Sistema Obligatorio de Garantía de Calidad en Salud (SOGCS) y las metas de seguridad del paciente adoptadas por la E.S.E. Hospital Local María La Baja.",
+    "Notificar de manera inmediata las fallas de atención, eventos adversos e incidentes detectados durante la prestación del servicio, participando en sus comités de análisis cuando sea requerido."
+   ],
+   "supervisor": "cie",
+   "alcances": [
+    "Ejecución de procedimientos y actividades directas del perfil profesional de enfermería.",
+    "Acciones orientadas al fomento de estilos de vida saludables.",
+    "Aplicación de las intervenciones normadas en Colombia (Rutas Integrales de Atención en Salud - RIAS / Resolución 3280 de 2018 y demas normas vigentes).",
+    "Capacitación e información individual y grupal a usuarios y familias sobre el cuidado de su salud, adherencia a tratamientos y prevención de riesgos.",
+    "Monitoreo y control de pacientes que requieren continuidad en sus planes de cuidado.",
+    "Valoración, cuidado y gestión integral del paciente dentro de la consulta ambulatoria."
+   ],
+   "necesidad": [
+    "La E.S.E. Hospital Local María La Baja, en cumplimiento de su misión institucional y como garante de la prestación de servicios de salud en el municipio, tiene la responsabilidad de asegurar la atención integral, oportuna, continua y con altos estándares de calidad a toda la población usuaria en el servicio de Consulta Externa.",
+    "De acuerdo con el modelo de atención primaria en salud y los lineamientos del Ministerio de Salud y Protección Social (RPS / RIAS y normatividad vigente), la atención integral en consulta externa no solo abarca el diagnóstico y tratamiento médico, sino que exige una fuerte presencia de actividades de:",
+    "• Promoción de la Salud y Prevención de la Enfermedad (PyP)",
+    "• Protección Específica y Detección Temprana",
+    "• Educación para la Salud y Seguimiento Paciente a Paciente",
+    "Actualmente, el volumen de demanda de usuarios que acuden a la sede hospitalaria para la gestión de su salud individual, familiar y comunitaria supera la capacidad operativa de la planta de personal existente (o la disponibilidad permanente del talento humano en salud disponible). La ausencia o insuficiencia de personal profesional de enfermería en esta área genera riesgos en:",
+    "1.  La oportunidad y oportunidad de la atención: Retrasos en el cumplimiento de las metas de programas de PyP, control de desarrollo, salud sexual y reproductiva, riesgo cardiovascular, entre otros.",
+    "2.  La calidad y seguridad del paciente: Riesgo de fallas en el seguimiento de protocolos institucionales, adherencia a tratamientos y educación oportuna para la automanutención de la salud.",
+    "3.  El cumplimiento normativo y habilitación: Incumplimiento de los estándares del Sistema Obligatorio de Garantía de Calidad en Salud (SOGCS) al no contar con el talento humano idóneo exigido para la operación del servicio de Consulta Externa.",
+    "Por lo tanto, se hace indispensable y de carácter prioritario contratar mediante la modalidad de Prestación de Servicios Profesionales a un(a) Enfermero(a) que asuma la ejecución de las actividades inherentes a su perfil profesional, garantizando la continuidad del servicio, la humanización de la atención y el cumplimiento de las metas institucionales de la E.S.E. Hospital Local María La Baja."
+   ],
+   "conveniencia": [
+    "La vinculación de una profesional en enfermería resulta altamente conveniente para la E.S.E. Hospital Local María La Baja, en razón a la necesidad prioritaria de garantizar la continuidad, integralidad y calidad en la prestación de los servicios de salud de consulta externa. La presencia de personal capacitado en esta área es fundamental para el desarrollo oportuno de actividades de promoción de la salud, prevención de la enfermedad, protección específica y detección temprana, asegurando así el cumplimiento de las metas institucionales, las rutas integrales de atención en salud (RIAS) y los estándares exigidos por el Sistema Obligatorio de Garantía de Calidad en Salud.",
+    "Asimismo, la contratación es de carácter oportuno, toda vez que permite responder de manera inmediata a la demanda de atención en el servicio de consulta externa y descongestionar los procesos asistenciales de la institución, protegiendo el bienestar de los usuarios y dando estricto cumplimiento a la normatividad sanitaria vigente. Al no contar la entidad con la capacidad operativa técnica o la planta de personal suficiente para cubrir de forma permanente la totalidad de la carga asistencial requerida, este mecanismo de contratación directa de servicios profesionales se consolida como la alternativa idónea para asegurar la atención continua y eficiente de la comunidad."
+   ],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área hospitalaria que coadyuven a la labor de seguridad y protección de los elementos físicos, materiales y talento humano."
+   ],
+   "rubro": "AC.2.4.5.02.09.01",
+   "rubroNombre": "Honorarios profesionales",
+   "idoneidad": "",
+   "mesesSug": 2,
+   "vigTexto": "",
+   "valorSug": 6000000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "DIANA MARCELA HERRERA ROJAS",
+    "ndoc": "1047654987",
+    "sexo": "f",
+    "cdp": "2026.CEN.01.000800",
+    "rp": "2026.CEN.01.000800",
+    "consec": 12,
+    "fnec": "2026-08-30",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Enfermera(o)",
+   "variante": "Consulta externa"
   },
   {
    "id": "fisioterapeuta",
@@ -2316,7 +2384,11 @@
   "C-HLMLB-20260901-08",
   "C-HLMLB-20260901-09",
   "C-HLMLB-20260901-105",
+  "C-HLMLB-20260901-12",
+  "C-HLMLB-20260901-13",
+  "C-HLMLB-20260901-14",
   "C-HLMLB-20260901-15",
+  "C-HLMLB-20260901-16",
   "C-HLMLB-20260901-18",
   "C-HLMLB-20260901-19",
   "C-HLMLB-20260901-20",
