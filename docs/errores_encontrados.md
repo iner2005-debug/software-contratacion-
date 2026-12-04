@@ -34,3 +34,4 @@ Detectadas al construir el catálogo. El software evita la mayoría porque cada 
 | Promotoras | Los estudios dicen "CORREGIMIENTO DE LOS BELLOS / DE PUEBLO NUEVO…" y el contrato y el acta "CORREGIMIENTO LOS BELLOS / PUEBLO NUEVO…" (sin "DE"). En Retiro Nuevo: "NUEVOY". El modelo de El Níspero está numerado C-HLMLB-20260701-71 (julio). |
 | Servicios generales (manejo de residuos, -57) | En los estudios previos el objeto repite "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR DE SERVICIOS GENERALES" dos veces. |
 | Servicios generales (San Pablo, -102) | El objeto dice "ESE HOSPITAL" en los estudios y "ESE HOSPITA" en el acta. |
+| Vacunadora (C-HLMLB-20260916-10) | Estudios previos: "DOS (02) MESES Y QUINCE (15) DÍAS"; cláusula cuarta del contrato: "tres (03) Meses". La forma de pago se escribe de cuatro maneras distintas en los cinco contratos y a una le falta el paréntesis de cierre. |
