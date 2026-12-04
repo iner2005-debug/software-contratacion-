@@ -30,3 +30,4 @@ Detectadas al construir el catálogo. El software evita la mayoría porque cada 
 | Facturador (coordinador) | Código del rubro escrito "AC2.1.2.02.02.009.01" (falta el punto). |
 | Enfermera(o) consulta externa | El CDP de un contrato nombra el rubro …09.01 como "Remuneración Vigilancia y Aseo"; la cláusula tercera de los tres dice "Remuneración Servicios Técnicos". |
 | Administrativo (contratación, SECOP) | La cláusula sexta del contrato trae las obligaciones de otro contrato (radicación y archivo). |
+| Médico general de urgencias (C-HLMLB-20260916-01) | Tercer pago: en letras "tres millones quinientos sesenta y cinco mil seis cincuenta y cuatro" y en números $3.565.667. |
