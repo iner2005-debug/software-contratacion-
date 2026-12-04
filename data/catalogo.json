@@ -471,7 +471,7 @@
   },
   {
    "id": "auxiliares-de-farmacia",
-   "nombre": "Auxiliar de farmacia",
+   "nombre": "Auxiliar de farmacia – Farmacia y apoyo a urgencias",
    "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR DE FARMACIA Y APOYO A LA URGENCIA PARA DESARROLLAR LAS ACTIVIDADES INHERENTES A SU PERFIL, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS PROTOCOLOS INSTITUCIONALES, LOS ESTÁNDARES DE CALIDAD Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
    "tipo": "APOYO A LA GESTIÓN",
    "obligaciones": [
@@ -526,7 +526,70 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Auxiliar de farmacia",
+   "variante": "Farmacia y apoyo a urgencias"
+  },
+  {
+   "id": "auxiliar-farmacia",
+   "nombre": "Auxiliar de farmacia – Farmacia",
+   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR DE FARMACIA PARA DESARROLLAR LAS ACTIVIDADES INHERENTES A SU PERFIL, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS PROTOCOLOS INSTITUCIONALES, LOS ESTÁNDARES DE CALIDAD Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+   "tipo": "APOYO A LA GESTIÓN",
+   "obligaciones": [
+    "Desarrollar la recepción técnica y administrativa de medicamentos, dispositivos médicos e insumos que ingresen al servicio farmacéutico de la E.S.E., verificando cantidades, fechas de vencimiento, lotes y registro sanitario INVIMA, de acuerdo con los protocolos institucionales.",
+    "Apoyar la adecuada ubicación y almacenamiento de medicamentos y dispositivos médicos según la semaforización, clasificación farmacológica, orden alfabético y condiciones de temperatura y humedad requeridas por el fabricante.",
+    "Realizar el seguimiento periódico a las fechas de vencimiento y existencias de los productos farmacéuticos, aplicando la semaforización de alertas tempranas e informando oportunamente las novedades al responsable del servicio farmacéutico.",
+    "Efectuar la entrega y dispensación de medicamentos y dispositivos médicos solicitados por los diferentes servicios asistenciales o a los usuarios, previa verificación de la orden médica o fórmula autorizada y cumpliendo con la correcta identificación del paciente.",
+    "Apoyar el registro y custodia de los medicamentos sometidos a fiscalización o de control especial, observando estrictamente los protocolos legales y el diligenciamiento de los libros/formatos correspondientes.",
+    "Registrar diariamente las variables ambientales (temperatura y humedad relativa) y la temperatura de los equipos de refrigeración/congelación del servicio farmacéutico, reportando inmediatamente cualquier desviación de las especificaciones técnicas.",
+    "Apoyar la reposición, verificación de fechas de vencimiento y semaforización del stock de los carros de paro y botiquines de los diferentes servicios de la E.S.E.",
+    "Participar en la segregación y disposición final de los residuos farmacéuticos, empaques y productos vencidos o deteriorados, en cumplimiento del Plan de Gestión Integral de Residuos Hospitalarios y Similares (PGIRHS)."
+   ],
+   "supervisor": "cie",
+   "alcances": [
+    "Recepción técnica y administrativa de medicamentos y dispositivos médicos, control de temperatura, humedad y ubicación en estantería.",
+    "Entrega informada de medicamentos y dispositivos a usuarios internos (servicios de urgencias, hospitalización) y externos (consulta externa) según prescripción médica.",
+    "Apoyo en el control de existencias, semaforización por fechas de vencimiento (control de alertas) y registro de entradas y salidas en el software institucional.",
+    "Apoyo en los procesos de farmacovigilancia y tecnovigilancia (reporte de incidentes o eventos adversos vinculados a medicamentos o insumos)."
+   ],
+   "necesidad": [
+    "La E.S.E. Hospital Local María La Baja, como institución prestadora de servicios de salud de primer nivel de atención, tiene como objetivo fundamental garantizar la prestación de servicios asistenciales de forma oportuna, eficiente, continua, con calidad y calidez, salvaguardando el derecho fundamental a la salud de la población usuaria de su área de influencia, de conformidad con lo establecido en el Artículo 49 de la Constitución Política de Colombia y la Ley Estatutaria 1751 de 2015.",
+    "Para dar cumplimiento a este mandato constitucional e institucional, la prestación del servicio farmacéutico constituye un eje transversal y crítico dentro de la cadena asistencial. De acuerdo con el Decreto 780 de 2016 y la Resolución 1403 de 2007 del Ministerio de Salud y Protección Social, la gestión del servicio farmacéutico comprende los procesos de selección, adquisición, recepción, almacenamiento, distribución, dispensación y control de medicamentos y dispositivos médicos, garantizando la seguridad del paciente y el uso adecuado de los mismos.",
+    "Actualmente, el volumen de demanda de atención médica en las áreas de consulta externa, urgencias y hospitalización de la entidad requiere mantener un flujo operativo e ininterrumpido en las farmacias/puntos de dispensación del hospital. La adecuada ejecución de los procesos técnicos y administrativos propios de la farmacia exige un soporte técnico-operativo constante que garantice:",
+    "1.  La recepción técnica y física, el almacenamiento correcto y la custodia de los insumos asistenciales y medicamentos conforme a los estándares de almacenamiento y buenas prácticas.",
+    "2.  La dispensación oportuna y segura de medicamentos y dispositivos médicos a los usuarios y a los diferentes servicios asistenciales de la E.S.E., verificando la correcta formulación médica y previniendo errores de medicación.",
+    "3.  El control de inventarios, semaforización de vencimientos, registro de condiciones ambientales (temperatura y humedad) y apoyo en los reportes del sistema de farmacovigilancia y tecnovigilancia.",
+    "4.  El cumplimiento de los protocolos institucionales de bioseguridad, calidad y auditoría aplicables al servicio farmacéutico.",
+    "Considerando que la E.S.E. Hospital Local María La Baja no cuenta con personal de planta suficiente dentro de su estructura organizacional para cubrir la totalidad de la operatividad requerida en los turnos y puntos de atención del servicio farmacéutico, se hace estrictamente necesario contratar la prestación de servicios de apoyo a la gestión de un AUXILIAR DE FARMACIA.",
+    "Esta vinculación permitirá garantizar la continuidad de la operación asistencial, fortalecer la capacidad de respuesta institucional, mitigar riesgos en la administración de medicamentos y dar cumplimiento a los estándares del Sistema Obligatorio de Garantía de Calidad en Salud (SOGCS)."
+   ],
+   "conveniencia": [
+    "La contratación de un Auxiliar de Farmacia resulta indispensable para la E.S.E. Hospital Local María La Baja, en tanto fortalece la capacidad operativa del servicio farmacéutico y asegura el estricto cumplimiento de la normatividad sanitaria vigente (Decreto 780 de 2016 y Resolución 1403 de 2007) y del Sistema Obligatorio de Garantía de Calidad en Salud. Contar con un perfil idóneo garantiza la correcta ejecución de los procesos de recepción, almacenamiento, conservación de cadena de frío, control de inventarios, semaforización y dispensación segura de medicamentos y dispositivos médicos, minimizando los riesgos de eventos adversos, pérdidas por vencimiento y fallas en la atención, lo cual impacta directamente en la seguridad del paciente y en la estabilidad administrativa de la institución.",
+    "Esta contratación se requiere de manera inmediata para responder al flujo continuo de usuarios en los servicios de urgencias, hospitalización y consulta externa, asegurando la entrega oportuna de los tratamientos prescritos sin generar interrupciones en la prestación del servicio de salud. La vinculación en este momento permite mantener una distribución ágil y continua de los insumos asistenciales, optimizar la rotación de existencias para evitar el desabastecimiento operativo y mitigar el sobrecargo de trabajo en el área farmacéutica, garantizando así la continuidad, efectividad y calidad en la atención de la comunidad del municipio."
+   ],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área hospitalaria que coadyuven a la labor de seguridad y protección de los elementos físicos, materiales y talento humano."
+   ],
+   "rubro": "AC.2.4.5.02.09.03",
+   "rubroNombre": "Remuneración servicios técnicos",
+   "idoneidad": "",
+   "mesesSug": 2,
+   "vigTexto": "",
+   "valorSug": 4000000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "KAREN JOHANA RAMOS ORTIZ",
+    "ndoc": "1049876321",
+    "sexo": "f",
+    "cdp": "2026.CEN.01.000810",
+    "rp": "2026.CEN.01.000810",
+    "consec": 22,
+    "fnec": "2026-08-28",
+    "fcdp": "",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Auxiliar de farmacia",
+   "variante": "Farmacia"
   },
   {
    "id": "auxiliar-de-laboratorio",
@@ -2117,6 +2180,8 @@
   "C-HLMLB-20260901-19",
   "C-HLMLB-20260901-20",
   "C-HLMLB-20260901-21",
+  "C-HLMLB-20260901-22",
+  "C-HLMLB-20260901-23",
   "C-HLMLB-20260901-24",
   "C-HLMLB-20260901-25",
   "C-HLMLB-20260901-26",
