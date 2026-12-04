@@ -3,7 +3,7 @@ const ASSETS=__ASSETS__;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-const AJ={entidad:'EMPRESA SOCIAL DEL ESTADO HOSPITAL LOCAL MARIA LA BAJA',nit:'806.010.788-1',municipio:'María La Baja',depto:'Bolívar',direccion:'Barrio Chumbún, Calle 20 # 8-78',
+const AJ={entidad:'EMPRESA SOCIAL DEL ESTADO HOSPITAL LOCAL MARÍA LA BAJA',nit:'806.010.788-1',municipio:'María La Baja',depto:'Bolívar',direccion:'Barrio Chumbún, Calle 20 # 8-78',
  gerente:'LUDIS ELENA CHAVEZ BARRIOS',gerCc:'43.186.139',gerExp:'Itagüí – Antioquia',gerDecreto:'Decreto N° 045 del 21 de marzo de 2024',gerActa:'Acta de Posesión No. 68 del 01 de abril de 2024',
  supAdm:'MARIA ELISA CUETO ISAZA',supAdmCargo:'SUBGERENTE ADMINISTRATIVA',supCie:'ALISNEI DEL CARMEN TEHERAN ZUÑIGA',supCieCargo:'SUBGERENTE CIENTÍFICA',
  manual:'Acuerdo No. G02-003-2025',manualFecha:'03 de marzo de 2025',proyecto:'Asesor jurídico',prefijo:'C-HLMLB',smmlv:1750905,usados:D.usados.join(', ')};
