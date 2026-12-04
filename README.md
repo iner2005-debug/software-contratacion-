@@ -45,7 +45,7 @@ Al generar, la persona y el contrato quedan guardados en **Contratistas**. Desde
 ## Textos estandarizados
 
 Todos los contratos salen con la misma redacción:
-- La entidad siempre como **"ESE HOSPITAL LOCAL MARÍA LA BAJA"** dentro de los objetos.
+- La entidad siempre como **"ESE HOSPITAL LOCAL DE MARÍA LA BAJA"**, en todos los documentos.
 - Tildes corregidas.
 - Un solo nombre por rubro.
 - Vigencia, forma de pago, valores y fechas redactados siempre por el programa.

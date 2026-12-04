@@ -32,7 +32,7 @@ GENERALES = ['garantizar el cumplimiento del objeto contractual', 'obrar con ser
              'asumir de manera total', 'realizar aquellas actividades', 'presentar cuenta de cobro']
 # Consideraciones (sección 2) que son iguales en todos los contratos.
 CONSID_GENERALES = ['realizar la prest', 'realizar prest', 'realizar el objeto',
-                    'la empresa social del estado hospital local maria la baja no posee',
+                    'la empresa social del estado hospital local maria la baja no posee', 'la ese hospital local de maria la baja no posee',
                     'no posee el personal', 'la contratacion repercutira', 'adoptar procedimientos',
                     'es necesario entonces', 'el cubrimiento de esta necesidad']
 MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto',

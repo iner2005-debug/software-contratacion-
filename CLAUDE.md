@@ -31,7 +31,7 @@ Generador de expedientes de contratación directa (prestación de servicios) par
 - Perfiles: `vigTexto`/`pagoTexto` (texto libre sugerido) o `vigSug`/`pagoSug` (sugerencia estructurada, p. ej. `{"pmodo":"varios","pagos":[1000000,2000000]}`). En el Catálogo no se escriben a mano: se muestran calculadas y el botón «Tomar las del formulario» las copia de Nuevo contrato.
 
 ## Estandarización (el software debe salir siempre igual)
-- Reglas en `data/catalogo.json` → `estandar`: `entidad` (forma única dentro de los objetos: "ESE HOSPITAL LOCAL MARÍA LA BAJA"), `tildes` (palabras en mayúscula), `frases` (errores conocidos de los originales) y `rubros` (un nombre oficial por código).
+- Reglas en `data/catalogo.json` → `estandar`: `entidad` (forma única en objetos, obligaciones, alcances, necesidad y conveniencia: "ESE HOSPITAL LOCAL DE MARÍA LA BAJA"; es también AJ.entidad, la que usan los textos fijos de los documentos), `tildes` (palabras en mayúscula), `frases` (errores conocidos de los originales) y `rubros` (un nombre oficial por código).
 - `tools/estandarizar.py` las aplica al catálogo; `estandarizarObjeto`/`estandarizarPerfil` (importar.js) las aplican al importar un Word (con aviso) y en el Catálogo al editar el objeto o el código del rubro. También cortan el objeto si el Word traía pegada la sección siguiente («3.3. OBLIGACIONES GENERALES», «CONTRATANTE: 1)»).
 - `tools/verificar_documentos.js` falla si un objeto no está estandarizado, si un rubro no tiene su nombre oficial o si hay vigencia/pago escritos a mano en el catálogo.
 - Vigencia, pago, valores y fechas en letras los redacta siempre el programa (vigencia.js); no se copian de los documentos.

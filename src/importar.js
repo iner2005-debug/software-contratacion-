@@ -7,7 +7,7 @@
    ============================================================ */
 const sinTildes=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const GENERALES_OBL=['garantizar el cumplimiento del objeto contractual','obrar con seriedad','reportar en caso de cualquier novedad','acatar las directrices','guardar estricta reserva','guardar la debida','realizarse el examen','asumir de manera total','realizar aquellas actividades','presentar cuenta de cobro'];
-const GENERALES_CONS=['realizar la prest','realizar prest','realizar el objeto','la empresa social del estado hospital local maria la baja no posee','no posee el personal','la contratacion repercutira','adoptar procedimientos','es necesario entonces','el cubrimiento de esta necesidad'];
+const GENERALES_CONS=['realizar la prest','realizar prest','realizar el objeto','la empresa social del estado hospital local maria la baja no posee','la ese hospital local de maria la baja no posee','la ese hospital local maria la baja no posee','no posee el personal','la contratacion repercutira','adoptar procedimientos','es necesario entonces','el cubrimiento de esta necesidad'];
 
 /* párrafos del Word, en orden (incluye los de las tablas) */
 async function leerWord(buf){
@@ -280,5 +280,6 @@ const rubroOficial=codigo=>(D.estandar&&D.estandar.rubros||{})[String(codigo||''
 /* aplica las reglas a un perfil y devuelve qué cambió */
 function estandarizarPerfil(p){const c=[];
  const o=estandarizarObjeto(p.objeto);if(o!==p.objeto){c.push('objeto (nombre de la entidad, tildes o texto sobrante)');p.objeto=o}
+ const ENT_I=new RegExp(ENT_RE.source,'gi');['obligaciones','alcances','necesidad','conveniencia','consideraciones'].forEach(k=>{if(!Array.isArray(p[k]))return;const n=p[k].map(x=>x.replace(ENT_I,D.estandar.entidad));if(JSON.stringify(n)!==JSON.stringify(p[k])){c.push('nombre de la entidad en '+k);p[k]=n}});
  const r=rubroOficial(p.rubro);if(r&&r!==p.rubroNombre){c.push(`nombre del rubro: «${p.rubroNombre||'—'}» → «${r}»`);p.rubroNombre=r}
  return c}
