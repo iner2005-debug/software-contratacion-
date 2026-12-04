@@ -884,7 +884,7 @@
   {
    "id": "mantenimiento",
    "nombre": "Mantenimiento",
-   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA LAS ADECUACIONES Y REPARACIONES MENORES EN LA INFRAESTRUCTURA, MUEBLES Y ENSERES DE LA EMPRESA SOCIAL DEL ESTADO HOSPITAL LOCAL MARIA LA BAJA.",
+   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA LAS ADECUACIONES Y REPARACIONES MENORES EN LA INFRAESTRUCTURA, MUEBLES Y ENSERES DE LA EMPRESA SOCAL DEL ESTADO HOSPITAL LOCAL MARIA LA BAJA.",
    "tipo": "APOYO A LA GESTIÓN",
    "obligaciones": [
     "Realizar labores de albañilería, resane, pañete, pintura de áreas internas/externas, sellado de grietas e impermeabilización puntual de cubiertas, bajantes y canales en las sedes de la E.S.E.",
@@ -985,7 +985,7 @@
   {
    "id": "servicios-generales",
    "nombre": "Servicios generales",
-   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR EN LA ORGANIZACIÓN Y LIMPIEZA DE LAS INSTALACIONES DE LA ENTIDAD Y SERVICIOS GENERALES POR CUENTA DE LA ESE HOSPITAL LOCAL MARIA LA BAJA.",
+   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR EN LA ORGANIZACIÓN Y LIMPIEZA DE LAS INSTALACIONES DE LA ENTIDAD Y SERVICIOS GENERALES POR CUENTA DE LA ESE HOSPITA LOCAL MARIA LA BAJA.",
    "tipo": "APOYO A LA GESTIÓN",
    "obligaciones": [
     "Realizar el aseo, orden, limpieza y desinfección diaria de las oficinas, salas de juntas, archivos y demás dependencias del área administrativa de la E.S.E., garantizando un entorno óptimo para las labores del personal.",
@@ -2219,8 +2219,6 @@
    "INSTITUCIONALE ": "INSTITUCIONALES ",
    "PRESTACIÓN DE SERVICIOS PRESTACIÓN DE SERVICIOS": "PRESTACIÓN DE SERVICIOS",
    "EJERCIENDO LA PRESENTACIÓN JUDICIAL": "EJERCIENDO LA REPRESENTACIÓN JUDICIAL",
-   "HOSPITA LOCAL": "HOSPITAL LOCAL",
-   "EMPRESA SOCAL": "EMPRESA SOCIAL",
    "PARA ESE HOSPITAL": "PARA LA ESE HOSPITAL"
   },
   "rubros": {
