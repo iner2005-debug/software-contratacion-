@@ -652,7 +652,7 @@
   },
   {
    "id": "conductores",
-   "nombre": "Conductor",
+   "nombre": "Conductor – Conducción de ambulancias y vehículos",
    "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO CONDUCTOR PARA DESARROLLAR LAS ACTIVIDADES INHERENTES A SU PERFIL, GARANTIZANDO LA CONDUCCIÓN DE AMBULANCIAS Y DEMÁS VEHÍCULOS INSTITUCIONALES, EL TRASLADO OPORTUNO Y SEGURO DE PACIENTES, PERSONAL, INSUMOS O EQUIPOS CUANDO SE REQUIERA, ASÍ COMO EL APOYO LOGÍSTICO RELACIONADO CON SU FUNCIÓN, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
    "tipo": "APOYO A LA GESTIÓN",
    "obligaciones": [
@@ -707,7 +707,70 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Conductor",
+   "variante": "Conducción de ambulancias y vehículos"
+  },
+  {
+   "id": "conductor-apoyo-operativo",
+   "nombre": "Conductor – Conductor y apoyo operativo",
+   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO CONDUCTOR Y APOYO OPERATIVO PARA DESARROLLAR LAS ACTIVIDADES INHERENTES A SU PERFIL, GARANTIZANDO LA CONDUCCIÓN DE AMBULANCIAS Y DEMÁS VEHÍCULOS INSTITUCIONALES, EL TRASLADO OPORTUNO Y SEGURO DE PACIENTES, PERSONAL, INSUMOS O EQUIPOS CUANDO SE REQUIERA, ASÍ COMO EL APOYO LOGÍSTICO RELACIONADO CON SU FUNCIÓN, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+   "tipo": "APOYO A LA GESTIÓN",
+   "obligaciones": [
+    "Manejar la ambulancia y demás vehículos asignados por la entidad cumpliendo estrictamente con el Código Nacional de Tránsito, normas de seguridad vial y lineamientos institucionales.",
+    "Garantizar el traslado oportuno, seguro y humanizado de pacientes, así como el transporte de personal médico, insumos, medicamentos o equipos requeridos según las necesidades del servicio.",
+    "Acatar los turnos, horarios y esquemas de disponibilidad programados por la E.S.E. para garantizar la continuidad del servicio de transporte asistencial.",
+    "Diligenciar diariamente la bitácora o formato preoperacional del vehículo (estado de frenos, luces, llantas, niveles de aceite, agua, combustible, kit de carretera, etc.) antes de iniciar cada jornada.",
+    "Mantener el vehículo (especialmente la cabina de atención en caso de ambulancias) en óptimas condiciones de aseo, higiene y bioseguridad, según los protocolos de habilitación del sector salud.",
+    "Informar de manera inmediata a la supervisión del contrato o área encargada sobre cualquier falla mecánica, eléctrica o daño que presente el vehículo para gestionar su mantenimiento preventivo o correctivo.",
+    "Portar siempre la documentación personal y del vehículo vigente (licencia de conducción con la categoría requerida, SOAT, revisión técnico-mecánica y tarjeta de propiedad).",
+    "Cumplir con los estándares de habilitación aplicables al Transporte Asistencial de Pacientes (médico o básico) vigentes en Colombia.",
+    "Hacer uso obligatorio de los Elementos de Protección Personal (EPP) y acatar el Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST) de la E.S.E.",
+    "Diligenciar de manera clara, veraz y oportuna las planillas de viaje, órdenes de comparendo/combustible, registros de kilometraje y bitácoras de traslado de pacientes o suministros.",
+    "Brindar apoyo logístico en el cargue y descargue seguro de equipos médicos, insumos o medicamentos cuando el servicio lo requiera.",
+    "Velar por la integridad y buena conservación del vehículo y los equipos/dotación asignados a este."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Manejo de vehículos de transporte asistencial bajo condiciones de urgencia/emergencia o traslados programados.",
+    "Operación de vehículos administrativos u operacionales pertenecientes o al servicio de la E.S.E. (camionetas, automóviles, busetas, etc.).",
+    "Desplazamiento seguro y oportuno de usuarios hacia o desde la sede del hospital, puestos de salud o centros de mayor complejidad en la red de referencia.",
+    "Transporte de talento humano (médicos, enfermeros, administrativos) para brigadas, comisiones, reuniones o coberturas de servicio.",
+    "Movilización de medicamentos, material médico-quirúrgico, muestras de laboratorio, equipos biomédicos y documentación institucional.",
+    "Ejecución de tareas operativas y logísticas directamente conectadas con la conducción (como inspección de la unidad, revisión de niveles, apoyo en el cargue/descargue de equipos o insumos y reporte de novedades del vehículo).",
+    "Operación sujeta a las dinámicas operativas y requerimientos puntuales que demande la entidad hospitalaria."
+   ],
+   "necesidad": [
+    "La E.S.E. Hospital Local María La Baja, en cumplimiento de sus funciones constitucionales y legales orientadas a garantizar la prestación integral, continua e ininterrumpida de los servicios de salud a la comunidad, requiere contar de manera permanente con la capacidad operativa necesaria para movilizar su parque automotor institucional.",
+    "Dentro de la dinámica asistencial y administrativa de la institución, el servicio de transporte resulta de vital importancia para el funcionamiento del hospital. Específicamente, se requiere garantizar el traslado oportuno, eficiente y seguro de pacientes en los servicios de urgencias y remisiones asistenciales, la movilización de personal médico y asistencial para la ejecución de jornadas extramurales, así como el transporte de insumos, medicamentos, muestras biológicas y equipos indispensables para la atención de la población.",
+    "Dado que la planta de personal actual de la E.S.E. resulta insuficiente para cubrir la totalidad de turnos y la demanda de operaciones de conducción y apoyo logístico requerida por la flota vehicular (ambulancias y vehículos institucionales), se genera la necesidad imperiosa de contratar, bajo la modalidad de Prestación de Servicios de Apoyo a la Gestión, a una persona natural con el perfil, idoneidad, experiencia y licencias legalmente exigidas.",
+    "A través de esta contratación, la E.S.E. Hospital Local María La Baja busca asegurar el desarrollo de las actividades inherentes al perfil de conductor, garantizando la operación continua de ambulancias y demás vehículos, la oportuna respuesta ante emergencias y traslados, y el soporte logístico complementario, de conformidad con la normatividad vigente en materia de transporte asistencial y los lineamientos institucionales."
+   ],
+   "conveniencia": [
+    "La conveniencia de la presente contratación radica en la necesidad imperiosa de la E.S.E. Hospital Local María La Baja de garantizar la operatividad continua, eficiente y segura de su flota vehicular institucional y de las unidades de transporte asistencial básico (ambulancias). Contar con un apoyo a la gestión en el rol de conductor permite optimizar la respuesta logística de la entidad ante el traslado oportuno e intrahospitalario de pacientes, la movilidad del talento humano en salud hacia zonas urbanas y rurales en misiones médicas, y la correcta distribución de insumos y equipos indispensable para la prestación ininterrumpida del servicio público de salud, mitigando riesgos operativos y asegurando el cumplimiento de los estándares de habilitación normativa vigentes.",
+    "La oportunidad de la contratación se sustenta en la urgencia de cubrir de manera inmediata y permanente las demandas de transporte y movilización técnica que exige la operación diaria del hospital, las cuales desbordan la capacidad de la planta de personal actual. Celebrar este contrato en el momento presente resulta coyuntural para no interrumpir la atención de urgencias y remisiones asistenciales, garantizando la disponibilidad inmediata de personal idóneo que atienda de forma ágil los requerimientos del servicio, salvaguarde la vida de los usuarios mediante traslados oportunos y brinde el soporte logístico necesario bajo los lineamientos institucionales y los requerimientos de la E.S.E."
+   ],
+   "consideraciones": [],
+   "rubro": "AC.2.4.5.02.09.03",
+   "rubroNombre": "Remuneración servicios técnicos",
+   "idoneidad": "",
+   "mesesSug": 2,
+   "vigTexto": "",
+   "valorSug": 4400000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "RICARDO JOSÉ SUÁREZ GÓMEZ",
+    "ndoc": "73198456",
+    "sexo": "m",
+    "cdp": "2026.CEN.01.000857",
+    "rp": "2026.CEN.01.000857",
+    "consec": 62,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Conductor",
+   "variante": "Conductor y apoyo operativo"
   },
   {
    "id": "facturadores",
@@ -2272,7 +2335,11 @@
   "C-HLMLB-20260901-45",
   "C-HLMLB-20260901-46",
   "C-HLMLB-20260901-54",
+  "C-HLMLB-20260901-58",
+  "C-HLMLB-20260901-59",
+  "C-HLMLB-20260901-60",
   "C-HLMLB-20260901-61",
+  "C-HLMLB-20260901-62",
   "C-HLMLB-20260901-63",
   "C-HLMLB-20260901-69",
   "C-HLMLB-20260901-70",
