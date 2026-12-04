@@ -27,9 +27,9 @@
  "perfiles": [
   {
    "id": "admin",
-   "nombre": "Apoyo administrativo – contratación",
+   "nombre": "Administrativo – Apoyo a contratación – elaboración y control documental",
    "tipo": "APOYO A LA GESTIÓN",
-   "objeto": "PRESTACION DE SERVICIO DE APOYO A LA GESTION BRINDANDO APOYO A LOS PROCESOS ADMINISTRATIVOS DEL AREA DE CONTRATACION, MEDIANTE LA ELABORACION, REVISION, ORGANIZACIÓN, VERIFICACION Y CONTROL DOCUMENTAL DE LOS PROCESOS CONTRACTUALES, ASI COMO LAS DEMAS ACTIVIDADES NECESARIAS PARA EL ADECUADO DESARROLLO DE LA GESTION CONTRACTUAL, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARIA LA BAJA.",
+   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTION BRINDANDO APOYO A LOS PROCESOS ADMINISTRATIVOS DEL AREA DE CONTRATACION, MEDIANTE LA ELABORACION, REVISION, ORGANIZACIÓN, VERIFICACION Y CONTROL DOCUMENTAL DE LOS PROCESOS CONTRACTUALES, ASI COMO LAS DEMAS ACTIVIDADES NECESARIAS PARA EL ADECUADO DESARROLLO DE LA GESTION CONTRACTUAL, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARIA LA BAJA.",
    "rubro": "AC.2.1.2.02.02.009.03",
    "rubroNombre": "Remuneración servicios técnicos",
    "idoneidad": "y titulación en derecho, contaduría o carreras afines",
@@ -82,7 +82,237 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
-   }
+   },
+   "grupo": "Administrativo",
+   "variante": "Apoyo a contratación – elaboración y control documental"
+  },
+  {
+   "id": "administrativo-contratacion-archivo",
+   "nombre": "Administrativo – Apoyo a contratación – radicación, archivo y secretaría",
+   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTION BRINDANDO APOYO A LOS PROCESOS ADMINISTRATIVOS DEL AREA DE CONTRATACION, MEDIANTE LA ELABORACION, REVISION, ORGANIZACION, VERIFICACION Y CONTROL DOCUMENTAL DE LOS PROCESOS CONTRACTUALES, ASI COMO LAS DEMAS ACTIVIDADES NECESARIAS PARA EL ADECUADO DESARROLLO DE LA GESTION CONTRACTUAL, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA E.S.E. HOSPITAL LOCAL MARIA LA BAJA.",
+   "tipo": "APOYO A LA GESTIÓN",
+   "obligaciones": [
+    "Asistir a la Subgerencia Administrativa en la recepción, radicación, trámite, archivo y custodia de los documentos, peticiones, solicitudes y correspondencia asociados a las áreas administrativas y misionales.",
+    "Colaborar en la consolidación, organización y verificación de la información requerida para el seguimiento de los indicadores de gestión, planes de acción y planes de mejoramiento de la Subgerencia Administrativa.",
+    "Brindar apoyo en el seguimiento documental de las compras, suministros, inventarios de la E.S.E. y el trámite de facturas o cuentas de cobro de proveedores, según los requerimientos de la subgerencia.",
+    "Apoyar en la compilación de reportes de información exigidos por los entes de control y vigilancia (Superintendencia Nacional de Salud, Secretaría de Salud, etc.) e información del Sistema Obligatorio de Garantía de Calidad en Salud (SOGCS).",
+    "Aplicar las tablas de retención documental (TRD) institucionales para el correcto archivo de los expedientes administrativos y clínicos/asistenciales cuando corresponda.",
+    "Brindar apoyo logístico y de secretaría técnica en elaboración de actas, contratos, documentos y seguimiento de compromisos en las reuniones o comités institucionales que determine la Subgerencia Administrativa.",
+    "Apoyar en todo lo ordenado a la subgerencia administrativa en el área contractual, proyección de documentos entre otros."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Colaboración en el trámite de documentos contables, facturación, cuentas por pagar o verificación de soportes para pagos.",
+    "Elaboración o revisión de minutas, recopilación de carpetas contractuales y seguimiento a la etapa previa, contractual y postcontractual.",
+    "Apoyo en el control de planillas, novedades de personal, historias laborales y trámites administrativos de los colaboradores.",
+    "Control, registro e inspección física de insumos, equipos e infraestructura del hospital.",
+    "Apoyo en la liquidación de servicios asistenciales (consultas, urgencias, hospitalización, laboratorio) y validación de usuarios en las plataformas de aseguramiento."
+   ],
+   "necesidad": [
+    "La Empresa Social del Estado (E.S.E.) Hospital Local María La Baja tiene como función constitucional y legal la prestación de servicios de salud de baja complejidad a la comunidad de su área de influencia, garantizando oportunidad, continuidad, oportunidad, calidad y eficiencia en la atención.",
+    "Para dar cumplimiento a sus metas institucionales, su plan de gestión y la normatividad vigente del Sistema General de Seguridad Social en Salud (SGSSS), la E.S.E. requiere llevar a cabo una serie de procesos misionales, asistenciales y administrativos de manera continua. Sin embargo, la estructura organizacional y la planta de personal administrativo permanente de la entidad resulta insuficiente para cubrir el volumen operativo, las exigencias del servicio y la demanda de trámites requeridos en la Subgerencia Administrativa.",
+    "Esta limitación en la capacidad instalada del talento humano genera un riesgo directo en el normal funcionamiento de las áreas de apoyo operativo, la gestión documental, el archivo, la atención al usuario, el reporte de información a organismos de control y el soporte a la gestión médica y asistencial.",
+    "En consecuencia, surge la necesidad apremiante de contratar la prestación de servicios de apoyo a la gestión a la Subgerencia Administrativa, con el fin de fortalecer los procesos misionales y administrativos de la entidad. Con esta contratación se busca garantizar la continuidad operativa, descongestionar las cargas de trabajo del área, optimizar el uso de los recursos institucionales y asegurar el cumplimiento de las funciones propias del Hospital Local María La Baja en beneficio de los usuarios."
+   ],
+   "conveniencia": [
+    "La contratación de servicios de apoyo a la gestión para la Subgerencia Administrativa resulta plenamente conveniente para la E.S.E. Hospital Local María La Baja, en tanto fortalece la capacidad operativa y optimiza la eficiencia en el desarrollo de los procesos misionales y administrativos de la entidad. De conformidad con los principios de economía, eficacia y celeridad que rigen la contratación estatal (Ley 80 de 1993 y Decreto 1082 de 2015), contar con talento humano idóneo y capacitado permite descongestionar los flujos de trabajo internos, asegurar el cumplimiento oportuno de las obligaciones institucionales y brindar un soporte técnico riguroso a la gestión hospitalaria, garantizando así la calidad e integralidad en la atención a la comunidad.",
+    "En términos de oportunidad, la vinculación de este apoyo responde de manera inmediata y prioritaria a las demandas operativas actuales del hospital, donde la dinámica del sector salud exige la ejecución fluida, continua y sin interrupciones de las actuaciones administrativas que respaldan la prestación del servicio público de salud. Posponer la vinculación de este personal técnico repercutiría negativamente en la trazabilidad documental, la agilidad en los trámites asistenciales e institucionales y el cumplimiento de las metas contempladas en el plan de gestión, por lo que la ejecución contractual resulta imperativa en la presente vigencia."
+   ],
+   "consideraciones": [],
+   "rubro": "AC.2.1.2.02.02.009.03",
+   "rubroNombre": "Remuneración servicios técnicos",
+   "idoneidad": "",
+   "mesesSug": 3,
+   "vigTexto": "",
+   "valorSug": 10500000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "MIGUEL ÁNGEL HERRERA CASTRO",
+    "ndoc": "1043219876",
+    "sexo": "m",
+    "cdp": "2026.CEN.01.000892",
+    "rp": "2026.CEN.01.000892",
+    "consec": 95,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Administrativo",
+   "variante": "Apoyo a contratación – radicación, archivo y secretaría"
+  },
+  {
+   "id": "administrativo-gerencia-plataformas",
+   "nombre": "Administrativo – Profesional – apoyo a la Gerencia y reportes a plataformas",
+   "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES BRINDANDO APOYO Y ASESORÍA A LA GERENCIA EN LOS PROCESOS ADMINISTRATIVOS Y TÉCNICOS DE LA ENTIDAD, ASÍ COMO EN LA GESTIÓN, VALIDACIÓN Y REPORTE DE INFORMACIÓN EN LAS PLATAFORMAS DEL MINISTERIO DE SALUD Y PROTECCIÓN SOCIAL, SUPERSALUD, LA SECRETARÍA DE SALUD DEPARTAMENTAL Y DEMÁS ENTIDADES COMPETENTES, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+   "tipo": "SERVICIOS PROFESIONALES",
+   "obligaciones": [
+    "Brindar acompañamiento, soporte técnico y conceptual a la Gerencia en la Toma de Decisiones relativas a la gestión administrativa, técnica y asistencial de la E.S.E.",
+    "Apoyar la revisión, diseño, estructuración y mejora continua de los procesos administrativos y técnicos institucionales, garantizando su alineación con los planes de desarrollo institucional.",
+    "Elaborar conceptos técnicos, informes ejecutivos, memorandos y propuestas requeridas por la Gerencia para el fortalecimiento institucional.",
+    "Asistir y participar activamente en las reuniones, comités institucionales o mesas de trabajo en las que la Gerencia requiera su acompañamiento técnico.",
+    "Realizar la consolidación, depuración y validación técnica de la información requerida por los entes de control, asegurando la consistencia y veracidad de los datos.",
+    "Gestionar y apoyar el reporte oportuno y riguroso de la información requerida en las plataformas del MSPS (PISIS, SISPRO, RIPS, normatividad de oportunidad, entre otros reportes aplicables).",
+    "Asesorar, apoyar, Coordinar, validar y transmitir las circulares reglamentarias (Circular Única, archivos de tipo financiero, técnico o administrativo) exigidas por la Supersalud en los plazos legales establecidos.",
+    "Velar por la aplicación de la normatividad vigente expedida por el Gobierno Nacional y las autoridades de salud, informando a la Gerencia sobre cambios regulatorios que impacten la operación del hospital. Apoyar la formulación y seguimiento a los planes de mejoramiento institucionales derivados de auditorías o hallazgos de los entes de control."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Acompañamiento en la planeación, organización, ejecución y control de los procesos clave de la entidad hospitalaria.",
+    "Asesoramiento en temas operativos, de calidad y de salud pública o asistencial aplicables a la gestión hospitalaria.",
+    "Formulación de conceptos, recomendaciones y análisis de datos para orientar las decisiones de la Gerencia.",
+    "Reportes en plataformas como PISCO, SISPRO, RIPS, entre otros sistemas obligatorios del sector.",
+    "Cargue y validación de archivos de información financiera, administrativa y asistencial (ej. FT001, FT003, etc.).",
+    "Reportes territoriales de vigilancia, calidad, planes de intervenciones colectivas o indicadores institucionales.",
+    "Reportes requeridos por organismos de control (Contraloría, Procuraduría) o de hacienda cuando aplique."
+   ],
+   "necesidad": [
+    "La Empresa Social del Estado (E.S.E.) Hospital Local María La Baja, como entidad prestadora de servicios de salud en el nivel primario de atención, tiene el compromiso institucional y legal de garantizar la prestación eficiente, oportuna y de calidad de los servicios de salud a la población de su área de influencia, en estricto cumplimiento del marco legal y normativo del Sistema General de Seguridad Social en Salud (SGSSS) en Colombia.",
+    "Para el cumplimiento de su misión y el logro de sus objetivos institucionales, la entidad enfrenta de manera continua una alta exigencia en la gestión operativa, técnica y administrativa. Esta complejidad requiere un constante seguimiento, control y asesoría estratégica a la Gerencia en la toma de decisiones, así como el diseño e implementación de estrategias que optimicen los procesos asistenciales y administrativos.",
+    "Adicionalmente, el sector salud en Colombia exige el cumplimiento riguroso de múltiples obligaciones de reporte, consolidación, validación y cargue de información técnica, financiera y epidemiológica en plataformas e sistemas de información regulados por las autoridades de inspección, vigilancia y control, tales como:",
+    "• Ministerio de Salud y Protección Social (SISPRO, RIPS, cuotas de recuperación, capacidad instalada, entre otros).",
+    "• Superintendencia Nacional de Salud (Supersalud) (reportes de la Circular Única, indicadores de gestión, normatividad de inspección y vigilancia).",
+    "• Secretaría de Salud Departamental de Bolívar (planes de intervención, vigilancia en salud pública, habilitación y programas prioritarios).",
+    "• Demás entes de control y regulación competentes.",
+    "El reporte extemporáneo, inconsistente o incompleto de esta información genera el riesgo de sanciones administrativas y financieras para la E.S.E., afectando la categorización del riesgo fiscal y financiero del hospital, así como la asignación de recursos y la toma de decisiones operativas internas.",
+    "Actualmente, la planta de personal vinculada a la E.S.E. Hospital Local María La Baja resulta insuficiente en términos de capacidad operativa especializada para asumir de forma exclusiva la asesoría técnica continua a la Gerencia y la gestión integral de estos flujos de información técnica y normativa ante los entes de control, sin descuidar las labores asistenciales y operativas del día a día.",
+    "Por lo tanto, se hace indispensable y conveniente contratar, bajo la modalidad de prestación de servicios profesionales, el apoyo y la asesoría técnica a la Gerencia en la gestión de los procesos administrativos y técnicos, así como en la validación, articulación y reporte de la información institucional en las plataformas exigidas por el Ministerio de Salud y Protección Social, la Supersalud, la Secretaría de Salud Departamental y demás entidades competentes, garantizando así la sostenibilidad, la transparencia y el cumplimiento normativo de la institución."
+   ],
+   "conveniencia": [
+    "La conveniencia de esta contratación radica en la necesidad imperiosa de la E.S.E. Hospital Local María La Baja de contar con un soporte técnico y profesional calificado que acompañe a la Gerencia en la toma de decisiones estratégicas, la optimización de sus procesos administrativos y el estricto cumplimiento de los requerimientos normativos vigentes. Al ser el sector salud altamente regulado, la gestión veraz, validación y reporte técnico de información ante los entes fiscalizadores y rectores —tales como el Ministerio de Salud y Protección Social, la Supersalud y la Secretaría de Salud Departamental— resulta indispensable para asegurar la viabilidad legal, financiera y operativa de la entidad, salvaguardándola de eventuales investigaciones, sanciones o afectaciones en la categorización del riesgo institucional, y supliendo la insuficiencia de personal de planta con dedicación exclusiva para estas labores.",
+    "La oportunidad de la contratación se fundamenta en la perentoriedad y periodicidad con que la E.S.E. debe atender los calendarios oficiales de reporte en las distintas plataformas gubernamentales, los cuales no admiten postergación sin incurrir en extemporaneidad o mora institucional. Contar de manera inmediata e ininterrumpida con esta asesoría profesional garantiza el monitoreo en tiempo real de la gestión hospitalaria, la respuesta oportuna a los requerimientos de los organismos de control y la continuidad del flujo de información estratégica, convirtiendo este proceso en un instrumento administrativo eficaz, legítimo y urgente para mantener la eficiencia y transparencia en la gestión pública de la institución."
+   ],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área hospitalaria que coadyuven a la labor de seguridad y protección de los elementos físicos, materiales y talento humano."
+   ],
+   "rubro": "AC.2.1.2.02.02.009.01",
+   "rubroNombre": "Honorarios profesionales",
+   "idoneidad": "",
+   "mesesSug": 4,
+   "vigTexto": "",
+   "valorSug": 10400000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "JOSÉ LUIS PALACIO ROJAS",
+    "ndoc": "73214589",
+    "sexo": "m",
+    "cdp": "2026.CEN.01.000866",
+    "rp": "2026.CEN.01.000866",
+    "consec": 69,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Administrativo",
+   "variante": "Profesional – apoyo a la Gerencia y reportes a plataformas"
+  },
+  {
+   "id": "administrativo-contratacion-secop",
+   "nombre": "Administrativo – Profesional – contratación, SECOP II y SIA Observa",
+   "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA LOS PROCESOS ADMINISTRATIVOS DEL ÁREA DE CONTRATACIÓN, INCLUYENDO LA GESTIÓN Y REPORTE DE INFORMACIÓN EN LAS PLATAFORMAS SECOP II, SIA OBSERVA Y DEMÁS SISTEMAS DE INFORMACIÓN RELACIONADOS, LA ELABORACIÓN Y ORGANIZACIÓN DE DOCUMENTOS Y EXPEDIENTES CONTRACTUALES, ASÍ COMO LAS DEMÁS ACTIVIDADES REQUERIDAS PARA EL ADECUADO DESARROLLO DE LA GESTIÓN CONTRACTUAL, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+   "tipo": "SERVICIOS PROFESIONALES",
+   "obligaciones": [
+    "Elaborar y proyectar los documentos técnicos y administrativos requeridos en las etapas precontractual, contractual y postcontractual (estudios previos, minutas de contratos, modificaciones, adiciones, suspensiones, actas de reinicio, actas de recibo a satisfacción y actas de liquidación), con estricto apego al marco legal e institucional de la E.S.E.",
+    "Gestionar, cargar, actualizar y realizar la trazabilidad de la información institucional en la plataforma SECOP II, garantizando la publicación oportuna de la modalidad de selección, actos administrativos, ofertas, contratos y expedientes electrónicos dentro de los términos legales establecidos.",
+    "Gestionar y rendir la información contractual en la plataforma SIA OBSERVA de la Contraloría General de la República (o del departamento) y en los demás sistemas de información que requiera la Entidad, cumpliendo rigurosamente con los cronogramas y requerimientos exigidos por los órganos de control.",
+    "Organizar, foliar y mantener actualizados los expedientes contractuales (tanto en formato físico como electrónico), aplicando las normas de gestión documental del Archivo General de la Nación (AGN) y las políticas internas de la entidad.",
+    "Proyectar las respuestas a las observaciones presentadas por los oferentes durante los procesos de selección, así como contestar las solicitudes de información, derechos de petición o auditorías formuladas por los entes de control o de la propia entidad respecto al área de contratación.10) Brindar apoyo técnico y administrativo continuo al área de contratación de la E.S.E. Hospital Local María La Baja en las actividades operativas inherentes a la gestión contractual diaria para el adecuado funcionamiento del servicio.",
+    "Atender con prontitud los requerimientos, observaciones e instrucciones formuladas por el supervisor designado para el seguimiento y control del contrato."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Carga, actualización, publicación de documentos (estudios previos, pliegos, actas, contratos, adendas) y respuesta a observaciones de los procesos de contratación.",
+    "Reporte oportuno y veraz de los procesos contractuales ante los órganos de control fiscal (Contraloría).",
+    "Registro y actualización de datos en cualquier otra plataforma institucional o gubernamental que requiera la entidad.",
+    "Elaboración, foliación, organización y custodia de las carpetas o expedientes contractuales desde la etapa previa hasta la postcontractual.",
+    "Verificación de que cada proceso cuente con todos los soportes legales requeridos (pólizas, paz y salvos, actas de inicio, suspensión, reinicio, entrega y liquidación).",
+    "Redacción y revisión de minuta de contratos, actas administrativas, respuestas a peticiones u observaciones de proponentes.",
+    "Verificación del cumplimiento de requisitos habilitantes técnicos, jurídicos o financieros según las directrices de la entidad. 8) Repercute indirectamente en la eficiente garantía de los derechos de toda la comunidad del territorio del Municipio de María la Baja (Bolívar)."
+   ],
+   "necesidad": [
+    "La ESE Hospital Local María La Baja requiere garantizar la eficiencia, transparencia y legalidad en la gestión de sus procesos de contratación pública y privada, en estricto cumplimiento del régimen contractual aplicable a las Empresas Sociales del Estado, la reglamentación vigente en Colombia y su Manual Interno de Contratación. El constante flujo operacional de la entidad demanda una gestión técnica continua en la estructuración, tramitación, ejecución y liquidación de los contratos institucionales. Sin embargo, el volumen documental y procedimental desborda la capacidad operativa de la planta de personal existente, haciendo imprescindible contar con apoyo profesional especializado para evitar represamientos, riesgos jurídicos o fallas operativas en el área encargada.",
+    "Asimismo, es indispensable asegurar la correcta administración, trazabilidad y publicidad de la información contractual mediante la operación técnica de plataformas tecnológicas de obligatorio reporte estatal, tales como el SECOP II y el SIA OBSERVA de los órganos de control fiscal. El correcto cargue de antecedentes, pliegos, actas, pólizas y expedientes digitales en estos sistemas exige un conocimiento preciso de las herramientas informáticas y del marco normativo contractual público. Omitir, retrasar o diligenciar de forma errónea esta información expone a la ESE a sanciones disciplinarias y fiscales, además de vulnerar el principio de publicidad y el acceso a la información pública de los ciudadanos y entes reguladores.",
+    "Por consiguiente, surge la necesidad insustituible de contratar la prestación de servicios profesionales de una persona natural o jurídica con idoneidad y experiencia en contratación estatal y gestión de plataformas públicas. Con ello se busca garantizar la conformación adecuada de los expedientes físicos y digitales, el cumplimiento oportuno de los calendarios normativos de reporte, la asistencia técnica en la redacción y revisión de minuta contractual y el fortalecimiento administrativo del área. De esta manera, se asegura la continuidad operativa de la ESE Hospital Local María La Baja y la óptima inversión de sus recursos públicos en pro de la prestación de los servicios de salud a la comunidad."
+   ],
+   "conveniencia": [
+    "La contratación de estos servicios profesionales resulta conveniente para la E.S.E. Hospital Local María La Baja, en tanto fortalece la capacidad operativa y técnica del área de contratación sin incrementar la planta permanente de personal. Permite mitigar el riesgo de fallas procedimentales o vacíos jurídicos en los procesos de adquisición de bienes, servicios e insumos asistenciales, salvaguardando el patrimonio público y previniendo eventuales sanciones por extemporaneidad o inconsistencias en los reportes a los organismos de control. Contar con un apoyo idóneo y capacitado garantiza la estandarización y optimización de los trámites contractuales, elevando los niveles de eficiencia y transparencia institucional.",
+    "La medida es oportuna dado que la gestión contractual de la entidad hospitalaria requiere un dinamismo continuo e ininterrumpido para asegurar el abastecimiento de insumos, el mantenimiento de infraestructura y la vinculación de talento humano necesarios para la prestación del servicio público de salud. La ejecución inmediata de este contrato evita represamientos administrativos, garantiza el cumplimiento riguroso de los cronogramas de reporte exigidos por el SECOP II y la Contraloría en las fechas legales estipuladas, y asegura que la E.S.E. cuente con la agilidad requerida para dar respuesta oportuna a las demandas asistenciales y operativas de la comunidad del municipio de María La Baja."
+   ],
+   "consideraciones": [],
+   "rubro": "AC.2.1.2.02.02.009.01",
+   "rubroNombre": "Honorarios profesionales",
+   "idoneidad": "",
+   "mesesSug": 4,
+   "vigTexto": "",
+   "valorSug": 14000000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "DANIEL ESTEBAN ACOSTA VARGAS",
+    "ndoc": "1051234789",
+    "sexo": "m",
+    "cdp": "2026.CEN.01.000867",
+    "rp": "2026.CEN.01.000867",
+    "consec": 70,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Administrativo",
+   "variante": "Profesional – contratación, SECOP II y SIA Observa"
+  },
+  {
+   "id": "administrativo-asistente-gerencia",
+   "nombre": "Administrativo – Asistente administrativa de Gerencia",
+   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO ASISTENTE ADMINISTRATIVA PARA DESARROLLAR LAS ACTIVIDADES INHERENTES A SU PERFIL, BRINDANDO APOYO A LA GERENCIA Y A LOS PROCESOS ADMINISTRATIVOS DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA, DE CONFORMIDAD CON LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DEL SERVICIO.",
+   "tipo": "APOYO A LA GESTIÓN",
+   "obligaciones": [
+    "Recepcionar, radicar, clasificar, direccionar y hacer seguimiento a la correspondencia física y digital (oficios, memorandos, peticiones y circulares) recibida y emitida por la Gerencia de la E.S.E., garantizando su oportuna trazabilidad.",
+    "Organizar y llevar el control actualizado de la agenda de compromisos, reuniones, comités institucionales y audiencias de la Gerencia, asegurando la disponibilidad de espacios e insumos requeridos.",
+    "Elaborar borradores de oficios, comunicaciones oficiales, memorandos internos y actas de reuniones o comités institucionales en los que intervenga la Gerencia o los procesos administrativos, garantizando su redacción técnica y ortografía.9) Apoyar la foliación, transferencia, archivo y Custodia de los expedientes físicos y digitales a cargo de la Gerencia, conforme a las Tablas de Retención Documental (TRD) y las políticas de gestión documental de la institución10) Brindar atención presencial y telefónica oportuna, cordial y eficiente a usuarios internos (servidores y contratistas) y externos que acudan a la Gerencia o a los procesos administrativos de la E.S.E. Hospital Local María La Baja.",
+    "Preparar la documentación, convocatorias, carpetas de trabajo y requerimientos logísticos necesarios para el desarrollo de la Junta Directiva, Comité Directivo y demás comités institucionales a cargo de la Gerencia.",
+    "Realizar el monitoreo y seguimiento al cumplimiento de las tareas, requerimientos e informes asignados a las diferentes áreas administrativas y operativas por parte de la Gerencia.",
+    "Mantener estricta reserva y confidencialidad respecto a la información, documentos y trámites que conozca en razón del desarrollo del objeto contractual, absteniéndose de darles uso diferente al estrictamente institucional."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Asistencia técnica y administrativa directa a la Gerencia de la E.S.E. en la preparación, seguimiento y organización de la agenda institucional, comités internos y flujo documental directivo.",
+    "Recepción, radicación, clasificación, custodia y despacho de las comunicaciones oficiales e internas de la institución, garantizando el cumplimiento de la tabla de retención documental (TRD) y las normas asistenciales y administrativas.",
+    "Apoyo operativo en el diligenciamiento, tramitación y seguimiento de requisiciones, órdenes de compra, actas y consolidación de reportes de las diferentes áreas funcionales del hospital.",
+    "Orientación, recepción y redireccionamiento de requerimientos, peticiones y correspondencia dirigidos a la Gerencia y áreas administrativas, velando por la oportunidad y la trazabilidad de las respuestas.",
+    "Desarrollo de las actividades operativas e inherentes al perfil profesional bajo el estricto cumplimiento de los planes de acción, manuales de procesos, procedimientos e instructivos institucionales de la E.S.E. Hospital Local María La Baja. -"
+   ],
+   "necesidad": [
+    "La E.S.E. Hospital Local María La Baja es una entidad pública descentralizada del orden municipal dedicada a la prestación de servicios de salud de primer nivel de atención. Para el desarrollo oportuno, eficiente y continuo de sus funciones misionales y asistenciales, la institución requiere del soporte transversal de procesos administrativos y de gestiones documentales rigurosas que coordinen las actuaciones internas y externas de la Gerencia.",
+    "La Gerencia y las dependencias administrativas manejan diariamente un alto volumen de información, correspondencia formal, seguimiento de planes de acción, trámites ante entes de control, atención al ciudadano y gestión de agendas institucionales.",
+    "Actualmente, la carga operativa y administrativa del Hospital supera la capacidad instalada de la planta de personal permanente. La entidad no cuenta con personal de planta suficiente y disponible para asumir de manera exclusiva las labores operativas y de asistencia directa que demanda el despacho gerencial y las áreas de apoyo administrativo.",
+    "Prescindir de este apoyo operativo generaría reprocesos en la gestión documental, retrasos en la respuesta a solicitudes internas y externas, congestión en el flujo de información interinstitucional y posibles afectaciones en la oportunidad y trazabilidad de las decisiones gerenciales."
+   ],
+   "conveniencia": [
+    "La E.S.E. Hospital Local María La Baja requiere garantizar la continuidad, calidad y eficiencia en la prestación de los servicios de salud de primer nivel de atención, lo cual exige el funcionamiento continuo y articulado de la Gerencia y sus áreas administrativas. En este marco, la contratación de servicios de Apoyo a la Gestión como Asistente Administrativa resulta plenamente conveniente, en tanto brinda el soporte operativo indispensable para la radicación, custodia y trazabilidad del flujo documental, la atención e información al usuario interno y externo, la gestión de agendas y el acompañamiento logístico a la administración, optimizando los tiempos de respuesta y asegurando el cumplimiento de la Misión Institucional.",
+    "Asimismo, la contratación es oportuna debido a la necesidad inmediata e ininterrumpida de mantener el orden y la dinámica operativa del despacho gerencial y las dependencias de apoyo, evitando represamientos documentales, traumatismos institucionales o fallas en el trámite de solicitudes públicas. Dado que la planta de personal actual de la Empresa Social del Estado resulta insuficiente para asumir estas cargas de trabajo sin descuidar sus funciones misionales, se justifica la vinculación de personal externo bajo la modalidad de Prestación de Servicios de Apoyo a la Gestión, de conformidad con el artículo 2.2.1.2.1.4.9 del Decreto 1082 de 2015."
+   ],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área hospitalaria que coadyuven a la labor de seguridad y protección de los elementos físicos, materiales y talento humano."
+   ],
+   "rubro": "AC.2.1.2.02.02.009.03",
+   "rubroNombre": "Remuneración servicios técnicos",
+   "idoneidad": "",
+   "mesesSug": 3,
+   "vigTexto": "",
+   "valorSug": 7650000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "PAOLA ANDREA SALAS MENDOZA",
+    "ndoc": "1048765123",
+    "sexo": "f",
+    "cdp": "2026.CEN.01.000875",
+    "rp": "2026.CEN.01.000875",
+    "consec": 78,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Administrativo",
+   "variante": "Asistente administrativa de Gerencia"
   },
   {
    "id": "medicos-urgencias",
@@ -1885,13 +2115,17 @@
   "C-HLMLB-20260901-54",
   "C-HLMLB-20260901-61",
   "C-HLMLB-20260901-63",
+  "C-HLMLB-20260901-69",
+  "C-HLMLB-20260901-70",
   "C-HLMLB-20260901-71",
   "C-HLMLB-20260901-72",
   "C-HLMLB-20260901-74",
   "C-HLMLB-20260901-75",
+  "C-HLMLB-20260901-78",
   "C-HLMLB-20260901-88",
   "C-HLMLB-20260901-91",
   "C-HLMLB-20260901-92",
+  "C-HLMLB-20260901-95",
   "C-HLMLB-20260901-96",
   "C-HLMLB-20260916-04",
   "C-HLMLB-20260921-01",
