@@ -1605,8 +1605,8 @@
   },
   {
    "id": "servicios-generales",
-   "nombre": "Servicios generales",
-   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR EN LA ORGANIZACIÓN Y LIMPIEZA DE LAS INSTALACIONES DE LA ENTIDAD Y SERVICIOS GENERALES POR CUENTA DE LA ESE HOSPITA LOCAL MARIA LA BAJA.",
+   "nombre": "Servicios generales – Aseo – sede principal",
+   "objeto": "PRESTACIÓN DE SERVICIOS COMO AUXILIAR EN LA ORGANIZACIÓN Y LIMPIEZA DE LAS INSTALACIONES DE LA ENTIDAD Y SERVICIOS GENERALES POR CUENTA DE LA ESE HOSPITA LOCAL MARIA LA BAJA.",
    "tipo": "APOYO A LA GESTIÓN",
    "obligaciones": [
     "Realizar el aseo, orden, limpieza y desinfección diaria de las oficinas, salas de juntas, archivos y demás dependencias del área administrativa de la E.S.E., garantizando un entorno óptimo para las labores del personal.",
@@ -1659,7 +1659,258 @@
     "fnec": "2026-08-28",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
+   },
+   "grupo": "Servicios generales",
+   "variante": "Aseo – sede principal"
+  },
+  {
+   "id": "servicios-generales-san-pablo",
+   "nombre": "Servicios generales – Aseo – San Pablo",
+   "objeto": "PRESTACIÓN DE SERVICIOS COMO AUXILIAR EN LA ORGANIZACIÓN Y LIMPIEZA DE LAS INSTALACIONES DE LA ENTIDAD Y SERVICIOS GENERALES SAN PABLO POR CUENTA DE LA ESE HOSPITAL LOCAL MARIA LA BAJA.",
+   "tipo": "APOYO A LA GESTIÓN",
+   "obligaciones": [
+    "Realizar el aseo, orden, limpieza y desinfección diaria de las oficinas, salas de juntas, archivos y demás dependencias del área administrativa de la E.S.E., garantizando un entorno óptimo para las labores del personal.",
+    "Ejecutar las actividades de limpieza y desinfección profunda en las áreas asistenciales (consultorios, salas de espera, urgencias, pasillos y zonas de tránsito de pacientes), cumpliendo estrictamente con los protocolos de asepsia hospitalaria para mitigar riesgos de contaminación cruzada.",
+    "Realizar la limpieza, lavado y desinfección periódica y rigurosa de todos los baños del hospital, tanto de uso público/pacientes como los asignados al personal administrativo y asistencial, asegurando permanentemente el suministro de insumos básicos (papel higiénico, jabón, toallas de manos).",
+    "Efectuar el aseo, desinfección y orden de las áreas de cocina, cafetines o preparación de alimentos de la institución, asegurando que las superficies, electrodomésticos y utensilios comunes se mantengan en perfectas condiciones higiénicas.",
+    "Realizar el barrido, limpieza y recolección de residuos en las zonas comunes, salas de recepción, pasillos principales, accesos vehiculares y peatonales, así como en los alrededores de la planta física del hospital.",
+    "Apoyar en la recolección, clasificación y traslado de los residuos institucionales (ordinarios, reciclables y peligrosos/biomédicos) desde las diferentes áreas hasta el centro de acopio temporal, de estricto acuerdo con el Plan de Gestión Integral de Residuos Hospitalarios (PGIRH) de la E.S.E.",
+    "Velar por el uso eficiente, racional y seguro de los elementos, insumos y productos químicos de limpieza asignados para su labor, informando oportunamente al supervisor del contrato sobre la necesidad de reposición de estos.",
+    "Aplicar rigurosamente las normas de bioseguridad vigentes, el uso obligatorio y correcto de los Elementos de Protección Personal (EPP) requeridos para el desarrollo de sus actividades, y el manejo seguro de sustancias químicas (fichas de seguridad).13) Informar de manera inmediata al supervisor del contrato o al área correspondiente sobre cualquier daño, avería, filtración o anomalía detectada en la infraestructura, mobiliario o baterías sanitarias del hospital durante la ejecución de sus labores.",
+    "Prestar el apoyo requerido en el movimiento, organización y adecuación del mobiliario (sillas, mesas, tableros) para la realización de reuniones, capacitaciones, brigadas de salud o eventos programados por la E.S.E.",
+    "Mantener total reserva y confidencialidad respecto a la información, documentos o dinámicas institucionales a las que tenga acceso o conocimiento con ocasión del desarrollo de sus actividades en las diferentes dependencias del hospital.",
+    "Desarrollar las demás actividades inherentes al perfil de Auxiliar de Servicios Generales que le sean asignadas por el supervisor del contrato, de conformidad con las necesidades del servicio y los lineamientos de la E.S.E. Hospital Local María La Baja."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Garantizar la limpieza y desinfección de las diferentes áreas asignadas del hospital (áreas administrativas, salas de espera, pasillos, consultorios, urgencias, etc.), aplicando los protocolos específicos para áreas críticas, semicríticas y no críticas.",
+    "Utilizar los detergentes, desinfectantes (como hipoclorito de sodio en las ppm requeridas) y elementos de bioseguridad autorizados por el comité de infecciones de la E.S.E.",
+    "Limpieza de pisos, paredes, ventanas, consultorio, mobiliario médico, cocina, baños y de oficina, asegurando un entorno óptimo para la prestación del servicio de salud.",
+    "Recolección, transporte interno y segregación en la fuente de los residuos generados en la institución, cumpliendo estrictamente con el Plan de Gestión Integral de Residuos Hospitalarios y Similares (colores de bolsas, rutas sanitarias y horarios establecidos).",
+    "Desinfección de los recipientes de basura y del área de almacenamiento central o intermedio de residuos.",
+    "Preparación y distribución de bebidas (agua, café) para las áreas administrativas o reuniones institucionales, bajo estrictas normas de higiene."
+   ],
+   "necesidad": [
+    "Las instituciones prestadoras de servicios de salud (IPS), por la naturaleza de las actividades que realizan, son entornos de alto riesgo biológico donde confluyen microorganismos patógenos, fluidos corporales y residuos peligrosos. En este contexto, los procesos de limpieza, desinfección, higienización y mantenimiento de la infraestructura física no corresponden a labores meramente estéticas, sino a componentes críticos de la bioseguridad y de la política de Seguridad del Paciente. Estos procesos son indispensables para prevenir y mitigar las Infecciones Asociadas a la Atención en Salud (IAAS), protegiendo la vida de los usuarios, sus familias y el talento humano de la institución.",
+    "La E.S.E. Hospital Local María La Baja, como entidad encargada de garantizar la prestación de servicios de salud de primer nivel de complejidad en el municipio de María La Baja, Bolívar, cuenta con diversas áreas asistenciales (urgencias, consulta externa, hospitalización, sala de partos, laboratorio, entre otras) y áreas administrativas. Todas estas zonas requieren una intervención permanente, rigurosa y especializada de aseo y desinfección, de conformidad con lo establecido en el Manual de Bioseguridad institucional y las directrices del Ministerio de Salud y Protección Social.",
+    "Actualmente, la planta de personal globalizada de la E.S.E. no dispone del número suficiente de operarios o auxiliares de servicios generales para cubrir la alta demanda de limpieza y desinfección en las diferentes jornadas y sedes, ni para asegurar la correcta ruta de evacuación de residuos hospitalarios y similares según el Plan de Gestión Integral de Residuos Hospitalarios (PGIRH). La falta de personal de apoyo en esta área generaría un riesgo inminente de contaminación cruzada, deterioro de las instalaciones y posibles sanciones por parte de los entes de inspección, vigilancia y control (Superintendencia Nacional de Salud y Secretaría de Salud Departamental).",
+    "Por lo tanto, ante la imposibilidad de asumir estas actividades exclusivamente con el personal de planta y con el fin de no paralizar ni afectar la continuidad del servicio público de salud, la E.S.E. Hospital Local María La Baja requiere contratar, bajo la modalidad de prestación de servicios de apoyo a la gestión, a una persona natural con el perfil de Auxiliar de Servicios Generales. Este contratista coadyuvará a mantener las condiciones óptimas de asepsia, salubridad y orden en la infraestructura hospitalaria, garantizando un ambiente seguro, digno y humanizado para toda la comunidad del municipio."
+   ],
+   "conveniencia": [
+    "La contratación del servicio de apoyo a la gestión para la seguridad, control de acceso y custodia de la E.S.E. Hospital Local María La Baja es plenamente conveniente y oportuna, en tanto garantiza un entorno seguro que blinda la continuidad ininterrumpida de la prestación del servicio público esencial de salud las 24 horas del día. Institucionalmente, esta medida resulta indispensable para salvaguardar el patrimonio público, proteger la integridad física del talento humano y de los usuarios, y mitigar riesgos asociados a alteraciones del orden público que puedan afectar la operación hospitalaria. Temporalmente, el proceso responde a una necesidad actual y de carácter permanente que no puede ser cubierta por la planta de personal existente, permitiendo así una administración eficiente de los flujos de ingreso y el reporte inmediato de novedades. De este modo, la ejecución del contrato se alinea con la planeación estratégica y presupuestal de la entidad, asegurando la estabilidad, el correcto funcionamiento y el cumplimiento de las metas institucionales de cara a la comunidad."
+   ],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área hospitalaria que coadyuven a la labor de seguridad y protección de los elementos físicos, materiales y talento humano."
+   ],
+   "rubro": "AC.2.1.2.02.02.008.001",
+   "rubroNombre": "Remuneración vigilancia y aseo",
+   "idoneidad": "",
+   "mesesSug": 4,
+   "vigTexto": "",
+   "valorSug": 7004000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "ANA MILENA BARRIOS CASTRO",
+    "ndoc": "1048234561",
+    "sexo": "f",
+    "cdp": "2026.CEN.01.000899",
+    "rp": "2026.CEN.01.000899",
+    "consec": 102,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Servicios generales",
+   "variante": "Aseo – San Pablo"
+  },
+  {
+   "id": "servicios-generales-mampujan",
+   "nombre": "Servicios generales – Aseo – Centro de salud Rosas de Mampuján",
+   "objeto": "PRESTACIÓN DE SERVICIOS COMO AUXILIAR EN LA ORGANIZACIÓN Y LIMPIEZA DE LAS INSTALACIONES DE LA ENTIDAD Y SERVICIOS GENERALES EN CENTRO DE SALUD ROSAS DE MAMPUJÁN POR CUENTA DE LA ESE HOSPITA LOCAL MARIA LA BAJA.",
+   "tipo": "APOYO A LA GESTIÓN",
+   "obligaciones": [
+    "Realizar el aseo, orden, limpieza y desinfección diaria de las oficinas, salas de juntas, archivos y demás dependencias del área administrativa de la E.S.E., garantizando un entorno óptimo para las labores del personal.",
+    "Ejecutar las actividades de limpieza y desinfección profunda en las áreas asistenciales (consultorios, salas de espera, urgencias, pasillos y zonas de tránsito de pacientes), cumpliendo estrictamente con los protocolos de asepsia hospitalaria para mitigar riesgos de contaminación cruzada.",
+    "Realizar la limpieza, lavado y desinfección periódica y rigurosa de todos los baños del hospital, tanto de uso público/pacientes como los asignados al personal administrativo y asistencial, asegurando permanentemente el suministro de insumos básicos (papel higiénico, jabón, toallas de manos).",
+    "Efectuar el aseo, desinfección y orden de las áreas de cocina, cafetines o preparación de alimentos de la institución, asegurando que las superficies, electrodomésticos y utensilios comunes se mantengan en perfectas condiciones higiénicas.",
+    "Realizar el barrido, limpieza y recolección de residuos en las zonas comunes, salas de recepción, pasillos principales, accesos vehiculares y peatonales, así como en los alrededores de la planta física del hospital.",
+    "Apoyar en la recolección, clasificación y traslado de los residuos institucionales (ordinarios, reciclables y peligrosos/biomédicos) desde las diferentes áreas hasta el centro de acopio temporal, de estricto acuerdo con el Plan de Gestión Integral de Residuos Hospitalarios (PGIRH) de la E.S.E.",
+    "Velar por el uso eficiente, racional y seguro de los elementos, insumos y productos químicos de limpieza asignados para su labor, informando oportunamente al supervisor del contrato sobre la necesidad de reposición de estos.",
+    "Aplicar rigurosamente las normas de bioseguridad vigentes, el uso obligatorio y correcto de los Elementos de Protección Personal (EPP) requeridos para el desarrollo de sus actividades, y el manejo seguro de sustancias químicas (fichas de seguridad).13) Informar de manera inmediata al supervisor del contrato o al área correspondiente sobre cualquier daño, avería, filtración o anomalía detectada en la infraestructura, mobiliario o baterías sanitarias del hospital durante la ejecución de sus labores.",
+    "Prestar el apoyo requerido en el movimiento, organización y adecuación del mobiliario (sillas, mesas, tableros) para la realización de reuniones, capacitaciones, brigadas de salud o eventos programados por la E.S.E.",
+    "Mantener total reserva y confidencialidad respecto a la información, documentos o dinámicas institucionales a las que tenga acceso o conocimiento con ocasión del desarrollo de sus actividades en las diferentes dependencias del hospital.",
+    "Desarrollar las demás actividades inherentes al perfil de Auxiliar de Servicios Generales que le sean asignadas por el supervisor del contrato, de conformidad con las necesidades del servicio y los lineamientos de la E.S.E. Hospital Local María La Baja."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Garantizar la limpieza y desinfección de las diferentes áreas asignadas del hospital (áreas administrativas, salas de espera, pasillos, consultorios, urgencias, etc.), aplicando los protocolos específicos para áreas críticas, semicríticas y no críticas.",
+    "Utilizar los detergentes, desinfectantes (como hipoclorito de sodio en las ppm requeridas) y elementos de bioseguridad autorizados por el comité de infecciones de la E.S.E.",
+    "Limpieza de pisos, paredes, ventanas, consultorio, mobiliario médico, cocina, baños y de oficina, asegurando un entorno óptimo para la prestación del servicio de salud.",
+    "Recolección, transporte interno y segregación en la fuente de los residuos generados en la institución, cumpliendo estrictamente con el Plan de Gestión Integral de Residuos Hospitalarios y Similares (colores de bolsas, rutas sanitarias y horarios establecidos).",
+    "Desinfección de los recipientes de basura y del área de almacenamiento central o intermedio de residuos.",
+    "Preparación y distribución de bebidas (agua, café) para las áreas administrativas o reuniones institucionales, bajo estrictas normas de higiene."
+   ],
+   "necesidad": [
+    "Las instituciones prestadoras de servicios de salud (IPS), por la naturaleza de las actividades que realizan, son entornos de alto riesgo biológico donde confluyen microorganismos patógenos, fluidos corporales y residuos peligrosos. En este contexto, los procesos de limpieza, desinfección, higienización y mantenimiento de la infraestructura física no corresponden a labores meramente estéticas, sino a componentes críticos de la bioseguridad y de la política de Seguridad del Paciente. Estos procesos son indispensables para prevenir y mitigar las Infecciones Asociadas a la Atención en Salud (IAAS), protegiendo la vida de los usuarios, sus familias y el talento humano de la institución.",
+    "La E.S.E. Hospital Local María La Baja, como entidad encargada de garantizar la prestación de servicios de salud de primer nivel de complejidad en el municipio de María La Baja, Bolívar, cuenta con diversas áreas asistenciales (urgencias, consulta externa, hospitalización, sala de partos, laboratorio, entre otras) y áreas administrativas. Todas estas zonas requieren una intervención permanente, rigurosa y especializada de aseo y desinfección, de conformidad con lo establecido en el Manual de Bioseguridad institucional y las directrices del Ministerio de Salud y Protección Social.",
+    "Actualmente, la planta de personal globalizada de la E.S.E. no dispone del número suficiente de operarios o auxiliares de servicios generales para cubrir la alta demanda de limpieza y desinfección en las diferentes jornadas y sedes, ni para asegurar la correcta ruta de evacuación de residuos hospitalarios y similares según el Plan de Gestión Integral de Residuos Hospitalarios (PGIRH). La falta de personal de apoyo en esta área generaría un riesgo inminente de contaminación cruzada, deterioro de las instalaciones y posibles sanciones por parte de los entes de inspección, vigilancia y control (Superintendencia Nacional de Salud y Secretaría de Salud Departamental).",
+    "Por lo tanto, ante la imposibilidad de asumir estas actividades exclusivamente con el personal de planta y con el fin de no paralizar ni afectar la continuidad del servicio público de salud, la E.S.E. Hospital Local María La Baja requiere contratar, bajo la modalidad de prestación de servicios de apoyo a la gestión, a una persona natural con el perfil de Auxiliar de Servicios Generales. Este contratista coadyuvará a mantener las condiciones óptimas de asepsia, salubridad y orden en la infraestructura hospitalaria, garantizando un ambiente seguro, digno y humanizado para toda la comunidad del municipio."
+   ],
+   "conveniencia": [
+    "La contratación del servicio de apoyo a la gestión para la seguridad, control de acceso y custodia de la E.S.E. Hospital Local María La Baja es plenamente conveniente y oportuna, en tanto garantiza un entorno seguro que blinda la continuidad ininterrumpida de la prestación del servicio público esencial de salud las 24 horas del día. Institucionalmente, esta medida resulta indispensable para salvaguardar el patrimonio público, proteger la integridad física del talento humano y de los usuarios, y mitigar riesgos asociados a alteraciones del orden público que puedan afectar la operación hospitalaria. Temporalmente, el proceso responde a una necesidad actual y de carácter permanente que no puede ser cubierta por la planta de personal existente, permitiendo así una administración eficiente de los flujos de ingreso y el reporte inmediato de novedades. De este modo, la ejecución del contrato se alinea con la planeación estratégica y presupuestal de la entidad, asegurando la estabilidad, el correcto funcionamiento y el cumplimiento de las metas institucionales de cara a la comunidad."
+   ],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área hospitalaria que coadyuven a la labor de seguridad y protección de los elementos físicos, materiales y talento humano."
+   ],
+   "rubro": "AC.2.1.2.02.02.008.001",
+   "rubroNombre": "Remuneración vigilancia y aseo",
+   "idoneidad": "",
+   "vigTexto": "",
+   "mesesSug": 4,
+   "valorSug": 6128500,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "CAROLINA ESTHER RAMOS MENDOZA",
+    "ndoc": "1049871234",
+    "sexo": "f",
+    "cdp": "2026.CEN.01.000919",
+    "rp": "2026.CEN.01.000919",
+    "consec": 3,
+    "fnec": "2026-09-15",
+    "fcdp": "2026-09-16",
+    "fsus": "2026-09-16"
+   },
+   "grupo": "Servicios generales",
+   "variante": "Aseo – Centro de salud Rosas de Mampuján",
+   "vigSug": {
+    "vmodo": "dias",
+    "meses": 3,
+    "vdias": 15
+   },
+   "pagoSug": {
+    "pmodo": "varios",
+    "pagos": [
+     875500,
+     1751000,
+     1751000,
+     1751000
+    ]
    }
+  },
+  {
+   "id": "servicios-generales-lavanderia",
+   "nombre": "Servicios generales – Auxiliar de lavandería",
+   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR DE LAVANDERÍA PARA DESARROLLAR LAS ACTIVIDADES RELACIONADAS CON EL LAVADO, DESINFECCIÓN, SECADO, ORGANIZACIÓN Y MANEJO DE LA ROPA HOSPITALARIA, DE CONFORMIDAD CON LOS LINEAMIENTOS INSTITUCIONALES, LOS PROTOCOLOS DE BIOSEGURIDAD Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+   "tipo": "APOYO A LA GESTIÓN",
+   "obligaciones": [
+    "Efectuar la recolección, recepción y clasificación de la ropa hospitalaria sucia y/o contaminada proveniente de los diferentes servicios de la ESE, aplicando la separación por tipo de prenda, nivel de contaminación y color, de acuerdo con los protocolos de bioseguridad e higiene institucional.",
+    "Realizar el proceso de lavado y desinfección de la ropa hospitalaria utilizando adecuadamente las dosificaciones de detergentes, desinfectantes y demás insumos químicos provistos por la entidad, garantizando la eliminación de agentes patógenos.7) Ejecutar las actividades de secado, planchado (si aplica) y doblado de las prendas y lencería hospitalaria, asegurando la conservación de las telas y el cumplimiento de los estándares de calidad e higiene requeridos.",
+    "Organizar y clasificar la ropa limpia en los estantes y áreas destinadas para tal fin, garantizando un almacenamiento adecuado que evite la contaminación cruzada o el deterioro de los textiles.",
+    "Entregar la ropa hospitalaria limpia a las diferentes áreas y servicios de la ESE (Urgencias, Hospitalización, Partos, Quirófano, entre otros), de acuerdo con los horarios y necesidades establecidas por la institución.10) Apoyar el control de inventario de las prendas y lencería hospitalaria, registrando las entradas y salidas, e informando oportunamente al supervisor del contrato sobre prendas deterioradas, manchadas, desgastadas o dadas de baja.11) Cumplir de manera estricta los protocolos de bioseguridad, manejo de residuos hospitalarios (PGIRASA) y usar permanentemente los Elementos de Protección Personal (EPP) requeridos para el desempeño de sus actividades.",
+    "Realizar la limpieza, aseo y desinfección recurrente y terminal de las áreas físicas de la lavandería, así como la limpieza externa y reporte de fallas de los equipos a su cargo (lavadoras, secadoras, planchas).",
+    "Garantizar la estricta separación entre la \"zona sucia\" y la \"zona limpia\" de la lavandería para evitar la contaminación cruzada de la ropa hospitalaria. N."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Recepción y separación de la ropa hospitalaria (contaminada/sucia vs. no contaminada) de acuerdo con las áreas de origen de la ESE.",
+    "Aplicación de insumos y procesos químicos/térmicos para garantizar la eliminación de patógenos, asegurando la higiene del material textil.",
+    "Tratamiento térmico de secado y acondicionamiento de las prendas para su posterior uso.",
+    "Clasificación por servicios (urgencias, hospitalización, quirófanos, etc.), empaque adecuado para evitar recontaminación y almacenamiento en acopios temporales.",
+    "Entrega oportuna de la ropa limpia a los diferentes servicios y control del flujo de prendas para evitar pérdidas o deterioro prematuro.",
+    "Cumplimiento riguroso de los manuales de procesos internos de la E.S.E. Hospital Local María La Baja",
+    "Adherencia a las normas de manejo de carga contaminada, uso obligatorio y correcto de Elementos de Protección Personal (EPP), y segregación adecuada de residuos generados en el área.",
+    "Minimización del riesgo de infecciones asociadas a la atención en salud (IAAS) mediante el correcto tratamiento de los textiles."
+   ],
+   "necesidad": [
+    "La E.S.E. Hospital Local María La Baja tiene como misión fundamental garantizar la prestación de servicios de salud con altos estándares de calidad, oportunidad, seguridad y humanización a toda la comunidad de su área de influencia. Para cumplir con esta labor de manera efectiva y segura, la institución requiere mantener un entorno hospitalario limpio, desinfectado y funcional que minimice los riesgos de infecciones asociadas a la atención en salud (IAAS).",
+    "En el marco de la operación hospitalaria, el manejo de la lencería e indumentaria institucional (sabanas, cobijas, batas, uniformes y demás ropa hospitalaria) constituye un proceso crítico. Este material requiere de un ciclo continuo y riguroso de recolección, lavado, desinfección, secado, doblado, organización y distribución, cumpliendo estrictamente con los protocolos de bioseguridad y la normatividad sanitaria vigente.",
+    "Actualmente, la demanda asistencial del hospital exige garantizar la disponibilidad permanente de prendas procesadas bajo estándares técnicos de higiene, asegurando la asepsia de los procesos y protegiendo la salud tanto de los usuarios como del personal médico y administrativo.",
+    "En razón a que la planta de personal de la E.S.E. es insuficiente para cubrir la totalidad de las actividades operativas inherentes a esta área, o no cuenta con la capacidad instalada para responder de manera holgada a dicho flujo operativo, se hace indispensable la contratación de un servicio de apoyo a la gestión.",
+    "Por lo anterior, se requiere la vinculación de personal capacitado en el rol de Auxiliar de Lavandería, que desarrolle de forma continua, eficiente y coordinada las actividades operativas de procesamiento de ropa hospitalaria, velando por la aplicación constante de los lineamientos institucionales, los protocolos de bioseguridad y respondiendo oportunamente a las necesidades operativas de la E.S.E. Hospital Local María La Baja."
+   ],
+   "conveniencia": [
+    "La ejecución del contrato de prestación de servicios de apoyo a la gestión como auxiliar de lavandería resulta indispensable para la E.S.E. Hospital Local María La Baja, toda vez que garantiza el soporte operativo en los procesos de lavado, desinfección, secado, organización y distribución de la ropa hospitalaria. Este proceso es fundamental para dar cumplimiento a los estándares del Sistema Obligatorio de Garantía de Calidad en Salud (SOGCS) y las normas de bioseguridad, previniendo la transmisión de infecciones asociadas a la atención en salud (IAAS) y asegurando la disponibilidad permanente de textiles limpios e higienizados para el uso de los pacientes y el personal asistencial en las diferentes áreas del hospital.",
+    "La contratación se justifica de manera oportuna ante la necesidad continua e ininterrumpida de mantener el flujo operativo de la lavandería institucional para la atención efectiva de los usuarios de la E.S.E. Al no contar la entidad con el personal de planta suficiente para cubrir esta labor operativa especializada de forma exclusiva, resulta idóneo vincular apoyo externo bajo la modalidad de prestación de servicios para dar respuesta inmediata a las exigencias del servicio prestado, garantizando la continuidad en la prestación de los servicios de salud con calidad, seguridad y eficiencia."
+   ],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área hospitalaria que coadyuven a la labor de seguridad y protección de los elementos físicos, materiales y talento humano."
+   ],
+   "rubro": "AC.2.1.2.02.02.008.001",
+   "rubroNombre": "Remuneración vigilancia y aseo",
+   "idoneidad": "",
+   "mesesSug": 2,
+   "vigTexto": "",
+   "valorSug": 4000000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "SANDRA LILIANA TORRES DÍAZ",
+    "ndoc": "45367812",
+    "sexo": "f",
+    "cdp": "2026.CEN.01.000844",
+    "rp": "2026.CEN.01.000844",
+    "consec": 56,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Servicios generales",
+   "variante": "Auxiliar de lavandería"
+  },
+  {
+   "id": "servicios-generales-residuos",
+   "nombre": "Servicios generales – Manejo de residuos",
+   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR DE SERVICIOS GENERALES PARA DESARROLLAR LAS ACTIVIDADES, RELACIONADAS CON EL MANEJO DE RESIDUOS Y EL APOYO AL FUNCIONAMIENTO INSTITUCIONAL, DE CONFORMIDAD CON LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+   "tipo": "APOYO A LA GESTIÓN",
+   "obligaciones": [
+    "Realizar la recolección, clasificación y segregación adecuada de los residuos sólidos, líquidos, peligrosos (biológicos, infecciosos, cortopunzantes) y no peligrosos (reciclables, ordinarios) en las diferentes áreas de la E.S.E., cumpliendo estrictamente con el PGIRASA (Plan de Gestión Integral de Residuos Generados en la Atención en Salud y Otras Actividades) y la normativa vigente.6) Cumplir con los horarios y rutas internas establecidas por la institución para el transporte de residuos desde las áreas de generación hasta el almacenamiento central o intermedio, evitando el cruce con áreas limpias o de alto flujo de pacientes.",
+    "Mantener en óptimas condiciones de orden, aseo y desinfección el cuarto de almacenamiento central de residuos de la institución.8) Apoyar y supervisar el proceso de entrega de los residuos peligrosos y especiales a la empresa gestora externa autorizada, garantizando el diligenciamiento de los registros y planillas correspondientes.",
+    "Ejecutar las labores de aseo, limpieza profunda y desinfección en las áreas asignadas (administrativas, asistenciales, áreas comunes y asistenciales según requerimiento), aplicando las técnicas y protocolos de bioseguridad institucionales.10) Utilizar de manera racional, eficiente y segura los productos químicos, insumos de aseo y elementos de protección personal (EPP) suministrados o asignados para el desarrollo de sus labores.",
+    "Brindar apoyo operativo en la movilidad interna de mobiliario, traslado de enseres o adecuación de espacios para eventos o contingencias institucionales, según las necesidades del servicio.",
+    "Usar obligatoria y permanentemente los Elementos de Protección Personal (tapabocas, guantes de calibre adecuado, calzado de seguridad, delantal, etc.) requeridos para el manejo de residuos y labores de aseo.",
+    "Notificar de manera inmediata al supervisor del contrato o al área de Salud Ocupacional/SST cualquier incidente, accidente de trabajo (ej. pinchazos o exposición a fluido corporal) o condición de riesgo detectada en las instalaciones de la E.S.E."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Recolección, segregación en la fuente (clasificación según el código de colores), transporte interno y almacenamiento centralizado de residuos ordinarios, reciclables, biocontaminados y/o peligrosos.",
+    "Aplicación rigurosa del Plan de Gestión Integral de Residuos Hospitalarios y Similares (PGIRASA / PGIRH) y de los protocolos de bioseguridad exigidos en el sector salud.",
+    "Apoyo en el pesaje, registro y entrega de los residuos a las empresas autorizadas para su transporte y disposición final.",
+    "Mantenimiento de las condiciones higiénico-sanitarias en áreas administrativas, asistenciales, salas de espera, pasillos y zonas comunes de la E.S.E.",
+    "Adecuación y preparación de espacios para reuniones o eventos institucionales, traslado interno de mobiliario o insumos menores, y apoyo en la distribución de materiales requeridos para la operación diaria.",
+    "Todas las actividades deben ejecutarse conforme a los manuales de funciones, guías técnicas, protocolos de bioseguridad y necesidades operativas que defina la E.S.E. Hospital Local María La Baja.",
+    "La entidad (E.S.E.) debe proveer los Elementos de Protección Personal (EPP), insumos de limpieza y herramientas necesarias para la ejecución segura de las labores."
+   ],
+   "necesidad": [
+    "La Empresa Social del Estado Hospital Local María La Baja requiere garantizar el funcionamiento continuo, adecuado y eficiente de sus instalaciones físicas, así como mantener las condiciones óptimas de higiene, aseo, desinfección y orden en todas las áreas administrativas y asistenciales.",
+    "Debido a que la entidad no cuenta con el personal de planta suficiente para cubrir la demanda total de estas actividades operativas, y considerando la naturaleza de los servicios de salud brindados a la comunidad, resulta imperativo la prestación de servicios de apoyo a la gestión de un Auxiliar de Servicios Generales.",
+    "Esta vinculación busca atender las necesidades logísticas y de mantenimiento básico institucional conforme a los lineamientos, protocolos de bioseguridad y estándares de calidad vigentes de la E.S.E., asegurando así un entorno seguro, limpio y funcional tanto para los usuarios como para el personal médico y administrativo."
+   ],
+   "conveniencia": [
+    "Resulta conveniente para la E.S.E. Hospital Local María La Baja la suscripción del presente contrato, en tanto permite contar con el talento humano necesario para desarrollar de forma continua las labores de apoyo a servicios generales y la gestión integral de residuos hospitalarios y ordinarios. Esto garantiza el mantenimiento de un entorno higiénico, bioseguro y operacionalmente idóneo para la prestación de los servicios de salud, dando cumplimiento a los estándares exigidos por el Sistema Obligatorio de Garantía de Calidad en Salud y la normativa ambiental vigente, todo ello ante la insuficiencia de personal de planta para cubrir la demanda operativa del hospital.",
+    "La contratación es oportuna en la medida en que responde de manera inmediata y prioritaria a la necesidad ininterrumpida de preservar las condiciones sanitarias de las instalaciones físicas, evitando focos de contaminación o interrupciones en la ruta de desechos que puedan poner en riesgo la atención a los usuarios. Asimismo, la suscripción se realiza en el momento en que la institución cuenta con la correspondiente disponibilidad presupuestal dentro de la vigencia, asegurando la cobertura del servicio sin dilaciones que comprometan el funcionamiento institucional."
+   ],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área hospitalaria que coadyuven a la labor de seguridad y protección de los elementos físicos, materiales y talento humano."
+   ],
+   "rubro": "AC.2.1.2.02.02.008.001",
+   "rubroNombre": "Remuneración vigilancia y aseo",
+   "idoneidad": "",
+   "mesesSug": 2,
+   "vigTexto": "",
+   "valorSug": 3600000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "PEDRO ANTONIO SALAS HERRERA",
+    "ndoc": "73245678",
+    "sexo": "m",
+    "cdp": "2026.CEN.01.000845",
+    "rp": "2026.CEN.01.000845",
+    "consec": 57,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Servicios generales",
+   "variante": "Manejo de residuos"
   },
   {
    "id": "sistema-de-informacion",
@@ -2891,6 +3142,7 @@
   "C-HLMLB-20260901-08",
   "C-HLMLB-20260901-09",
   "C-HLMLB-20260901-10",
+  "C-HLMLB-20260901-102",
   "C-HLMLB-20260901-103",
   "C-HLMLB-20260901-105",
   "C-HLMLB-20260901-11",
@@ -2916,7 +3168,13 @@
   "C-HLMLB-20260901-44",
   "C-HLMLB-20260901-45",
   "C-HLMLB-20260901-46",
+  "C-HLMLB-20260901-51",
+  "C-HLMLB-20260901-52",
+  "C-HLMLB-20260901-53",
   "C-HLMLB-20260901-54",
+  "C-HLMLB-20260901-55",
+  "C-HLMLB-20260901-56",
+  "C-HLMLB-20260901-57",
   "C-HLMLB-20260901-58",
   "C-HLMLB-20260901-59",
   "C-HLMLB-20260901-60",
@@ -2946,6 +3204,7 @@
   "C-HLMLB-20260901-96",
   "C-HLMLB-20260901-99",
   "C-HLMLB-20260916-01",
+  "C-HLMLB-20260916-03",
   "C-HLMLB-20260916-04",
   "C-HLMLB-20260921-01",
   "C-HLMLB-20261001-01",
@@ -3012,11 +3271,12 @@
    "ATENCIONES": "ATENCIONES",
    "ESTADISTICAS": "ESTADÍSTICAS",
    "VALIDACION": "VALIDACIÓN",
-   "NISPERO": "NÍSPERO"
+   "NISPERO": "NÍSPERO",
+   "MAMPUJAN": "MAMPUJÁN",
+   "LAVANDERIA": "LAVANDERÍA"
   },
   "frases": {
    "PRESTACIÓN DE SERVICIO DE APOYO": "PRESTACIÓN DE SERVICIOS DE APOYO",
-   "PRESTACIÓN DE SERVICIOS COMO AUXILIAR EN LA ORGANIZACIÓN": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR EN LA ORGANIZACIÓN",
    "INFRASTRUCTURA": "INFRAESTRUCTURA",
    "ENCERES": "ENSERES",
    "PARA LA ADECUACIONES": "PARA LAS ADECUACIONES",
