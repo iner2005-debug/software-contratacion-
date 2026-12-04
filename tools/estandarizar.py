@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Estandariza los textos del catálogo con las reglas de data/catalogo.json → "estandar".
 
-- Nombre de la entidad dentro de los objetos: siempre igual (estandar.entidad).
+- Nombre de la entidad: solo si estandar.entidad tiene valor (hoy vacío: cada texto conserva
+  la forma de su documento original).
 - Tildes en las palabras de los objetos (estandar.tildes).
 - Un solo nombre por código de rubro (estandar.rubros).
 
@@ -21,7 +22,8 @@ CORTE_RE = r'\s+(?:\d+\.\d+\.?\s*OBLIGACIONES GENERALES.*|CONTRATANTE:\s*1\).*)$
 def objeto(txt, E):
     # Si el Word tenía pegada la sección siguiente (obligaciones), se corta.
     nuevo = re.sub(CORTE_RE, '', txt, flags=re.S)
-    nuevo = re.sub(ENT_RE, E['entidad'], nuevo)
+    if E.get('entidad'):
+        nuevo = re.sub(ENT_RE, E['entidad'], nuevo)
     for mal, bien in E['tildes'].items():
         nuevo = re.sub(r'(?<![A-ZÁÉÍÓÚÑ])' + mal + r'(?![A-ZÁÉÍÓÚÑ])', bien, nuevo)
     for mal, bien in E.get('frases', {}).items():
@@ -39,7 +41,7 @@ def main():
             print(f"· {p['nombre']}\n    antes: {p['objeto'][:150]}\n    ahora: {o[:150]}")
             p['objeto'] = o; cambios += 1
         # nombre de la entidad también dentro de obligaciones, alcances y demás textos
-        for campo in ('obligaciones', 'alcances', 'necesidad', 'conveniencia', 'consideraciones'):
+        for campo in (('obligaciones', 'alcances', 'necesidad', 'conveniencia', 'consideraciones') if E.get('entidad') else ()):
             nuevo = [re.sub(ENT_RE, E['entidad'], x, flags=re.I) for x in p.get(campo, [])]
             if nuevo != p.get(campo, []):
                 print(f"· {p['nombre']}: entidad en {campo}")

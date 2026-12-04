@@ -272,7 +272,7 @@ function crearVariante(base,g,v,abrirObjeto){
 const ENT_RE=/(?:E\.?\s?S\.?\s?E\.?|EMPRESA SOCI?AL DEL ESTADO)\s+HOSPITA?L?\s+LOCAL\s+(?:DE\s+)?MAR[IÍ]A\s+LA\s+BAJA(?:\s*[-–]\s*BOL[IÍ]VAR)?/g;
 const CORTE_RE=/\s+(?:\d+\.\d+\.?\s*OBLIGACIONES GENERALES[\s\S]*|CONTRATANTE:\s*1\)[\s\S]*)$/;
 function estandarizarObjeto(txt){const E=D.estandar;if(!E||!txt)return txt;
- let t=String(txt).replace(CORTE_RE,'').replace(ENT_RE,E.entidad);
+ let t=String(txt).replace(CORTE_RE,'');if(E.entidad)t=t.replace(ENT_RE,E.entidad);
  for(const[mal,bien] of Object.entries(E.tildes||{}))t=t.replace(new RegExp(`(?<![A-ZÁÉÍÓÚÑ])${mal}(?![A-ZÁÉÍÓÚÑ])`,'g'),bien);
  for(const[mal,bien] of Object.entries(E.frases||{}))t=t.split(mal).join(bien);
  return t.replace(/\s+/g,' ').trim()}
@@ -280,6 +280,6 @@ const rubroOficial=codigo=>(D.estandar&&D.estandar.rubros||{})[String(codigo||''
 /* aplica las reglas a un perfil y devuelve qué cambió */
 function estandarizarPerfil(p){const c=[];
  const o=estandarizarObjeto(p.objeto);if(o!==p.objeto){c.push('objeto (nombre de la entidad, tildes o texto sobrante)');p.objeto=o}
- const ENT_I=new RegExp(ENT_RE.source,'gi');['obligaciones','alcances','necesidad','conveniencia','consideraciones'].forEach(k=>{if(!Array.isArray(p[k]))return;const n=p[k].map(x=>x.replace(ENT_I,D.estandar.entidad));if(JSON.stringify(n)!==JSON.stringify(p[k])){c.push('nombre de la entidad en '+k);p[k]=n}});
+ const ENT_I=new RegExp(ENT_RE.source,'gi');if(D.estandar&&D.estandar.entidad)['obligaciones','alcances','necesidad','conveniencia','consideraciones'].forEach(k=>{if(!Array.isArray(p[k]))return;const n=p[k].map(x=>x.replace(ENT_I,D.estandar.entidad));if(JSON.stringify(n)!==JSON.stringify(p[k])){c.push('nombre de la entidad en '+k);p[k]=n}});
  const r=rubroOficial(p.rubro);if(r&&r!==p.rubroNombre){c.push(`nombre del rubro: «${p.rubroNombre||'—'}» → «${r}»`);p.rubroNombre=r}
  return c}
