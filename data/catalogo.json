@@ -981,7 +981,7 @@
   },
   {
    "id": "abogado",
-   "nombre": "Asesor jurídico (abogado)",
+   "nombre": "Abogado – defensa judicial y extrajudicial",
    "tipo": "SERVICIOS PROFESIONALES",
    "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA BRINDAR ASESORÍA Y APOYO JURÍDICO A LA ESE HOSPITAL LOCAL MARÍA LA BAJA, EJERCIENDO LA REPRESENTACIÓN JUDICIAL Y EXTRAJUDICIAL DE LA ENTIDAD EN LOS PROCESOS Y ACTUACIONES QUE LE SEAN ENCOMENDADOS, LA DEFENSA DE LOS INTERESES INSTITUCIONALES, LA EMISIÓN DE CONCEPTOS JURÍDICOS, EL ACOMPAÑAMIENTO EN ASUNTOS DE NATURALEZA LEGAL Y ADMINISTRATIVA, Y LAS DEMÁS ACTIVIDADES PROPIAS DE SU PERFIL PROFESIONAL, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ENTIDAD.",
    "rubro": "AC.2.1.2.02.02.009.01",
@@ -1035,6 +1035,230 @@
     "rp": "2026.CEN.01.000868",
     "consec": 71,
     "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   }
+  },
+  {
+   "id": "abogado-defensa",
+   "nombre": "Abogado – defensa en procesos jurídicos",
+   "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO ASESOR JURIDICO EN LA DEFENSA EN LOS PROCESOS JURIDICOS PARA LA EMPRESA SOCIAL DEL ESTADO HOSPITAL LOCAL MARIA LA BAJA - BOLIVAR.",
+   "tipo": "SERVICIOS PROFESIONALES",
+   "obligaciones": [
+    "Brindar concepto, asesoría y acompañamiento jurídico oportuno a la Dirección General, Subdirecciones y demás dependencias de la E.S.E. HOSPITAL LOCAL MARÍA LA BAJA en los asuntos legales, administrativos y operacionales que le sean asignados.",
+    "Proyectar y dar respuesta de fondo, oportuna y motivada a los Derechos de Petición, quejas, reclamos y solicitudes formuladas por empleados, ex-empleados, contratistas, usuarios, órganos de control y terceros.",
+    "Asesorar y dar trámite jurídico a las solicitudes y requerimientos en materia laboral administrativa y contractual presentados por el personal vinculado a la institución.",
+    "Analizar la viabilidad de mecanismos alternativos de solución de conflictos (conciliaciones, arreglos directos) cuando resulten favorables para la E.S.E., emitiendo el respectivo concepto técnico-jurídico antes del Comité de Conciliación de la entidad.",
+    "Identificar y reportar oportunamente a la Gerencia las causas recurrentes de litigiosidad dentro del Hospital, sugiriendo recomendaciones operativas o administrativas para mitigar riesgos legales.",
+    "Formular de manera fundamentada las impugnaciones a los fallos de tutela de primera instancia desfavorable a los intereses de la entidad, así como hacer seguimiento a los incidentes de desacato para evitar medidas sancionatorias contra la gerencia o funcionarios.",
+    "Elaborar y radicar las respuestas a las acciones de tutela notificados a la E.S.E., garantizando el cumplimiento estricto de los términos perentorios de 1 a 3 días establecidos por los despachos judiciales.",
+    "Desarrollar el objeto del contrato en consonancia con la Constitución Política, la Ley 80 de 1993, la Ley 1150 de 2007, el Código General del Proceso, el CPACA y la normatividad interna de la E.S.E. Hospital Local María La Baja.",
+    "Mantener organizados y al día los expedientes físicos y/o digitales de los procesos judiciales, tutelas y peticiones asignados, garantizando su disponibilidad para la entidad al finalizar la ejecución contractual."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Elaboración de conceptos técnicos sobre la interpretación de normas aplicables al sector salud, función pública y gestión hospitalaria.",
+    "Apoyar en la redacción y respuesta a Derechos de Petición, Acciones de Tutela, requerimientos de entes de control (Contraloría, Procuraduría, Personería) y la Superintendencia Nacional de Salud",
+    "Asesoría en procedimientos administrativos, de personal, disciplinarios o de atención al usuario que requieran sustento jurídico.",
+    "Asistencia o asesoría en audiencias de conciliación, requerimientos judiciales o administrativos cuando le sea delegado."
+   ],
+   "necesidad": [
+    "La Empresa Social del Estado (E.S.E.) Hospital Local María La Baja – Bolívar, en el cumplimiento de sus funciones constitucionales y legales como prestadora de servicios de salud en el sector público, está expuesta de manera permanente a una alta carga de requerimientos de autoridades contenciosas, administrativas y de control, así como a peticiones, quejas, reclamos y acciones constitucionales (principalmente acciones de tutela y derechos de petición) interpuestas por usuarios, trabajadores y terceros.",
+    "La atención oportuna, rigurosa y técnicamente fundamentada de estas actuaciones es un deber legal crítico. El incumplimiento o la contestación extemporánea o inadecuada de dichos requerimientos y acciones judiciales generan graves riesgos para la entidad, entre los que se destacan:",
+    "• Sanciones disciplinarias y administrativas contra la entidad y sus representantes.",
+    "• Apertura de desacatos en acciones de tutela que pueden derivar en órdenes de arresto o multas para la gerencia.",
+    "• Afectación al patrimonio público del hospital por posibles fallos adversos, condenas económicas o medidas cautelares (embargos).",
+    "• Vulneración del derecho a la salud y al debido proceso de la comunidad usuaria por falta de trámite efectivo.",
+    "Actualmente, la E.S.E. Hospital Local María La Baja no cuenta dentro de su planta de personal con la capacidad operativa suficiente ni especializada en materia jurídico-administrativa y constitucional para asumir la defensa técnica, proyectar las contestaciones, estructurar los argumentos de defensa y hacer el seguimiento exhaustivo a la alta demanda procesal y procedimental que ingresa diariamente a la institución.",
+    "Por lo tanto, se hace indispensable y prioritario contratar la prestación de servicios profesionales de un Asesor Jurídico que asuma la defensa técnica institucional, garantizando la elaboración, radicación y seguimiento oportuno de las contestaciones a peticiones, requerimientos de organismos de control y acciones constitucionales, velando por la protección del patrimonio público, la legalidad de los actos de la entidad y el debido proceso en todas las actuaciones judiciales y administrativas."
+   ],
+   "conveniencia": [
+    "La contratación de servicios profesionales de asesoría y defensa jurídica resulta indispensable e imperiosa para la Empresa Social del Estado Hospital Local María La Baja, dado que la entidad afronta de manera continua diversos litigios, requerimientos y procesos judiciales en las jurisdicciones contencioso-administrativa, laboral y civil, los cuales comprometen potencialmente su estabilidad financiera y operatividad. Contar con un profesional especializado en la materia permite garantizar una representación técnica calificada que proteja el patrimonio público, prevenga contingentaciones fiscales adversas y asegure la observancia del debido proceso en cada una de las actuaciones procesales. Asimismo, la vinculación externa mediante la modalidad de prestación de servicios se justifica plenamente al constatarse que la planta de personal actual de la institución no cuenta con el número suficiente de cargos especializados para asumir de forma exclusiva la carga procesal activa y la atención oportuna de las demandas interpuestas contra el hospital.",
+    "Desde la perspectiva de la oportunidad, el presente proceso contractual responde a la necesidad inmediata y contingente de atender con rigor técnico los términos, audiencias, contestaciones de demanda y recursos dentro de los expedientes judiciales en curso, evitando fallos en contra por indebida representación o extemporaneidad procesal. La vinculación en este momento específico resulta estratégica para mitigar el riesgo de embargos sobre los recursos de la salud, salvaguardar el cumplimiento de los fines estatales encomendados a la E.S.E. y alinearse con los objetivos institucionalizados en el Plan de Acción y Gestión Contable y Jurídica de la vigencia. De esta manera, se consolida una actuación preventiva y defensiva oportuna que asegura la continuidad, calidad e idoneidad en la gestión administrativa y la prestación de los servicios de salud a la comunidad."
+   ],
+   "consideraciones": [
+    "Se requiere una persona con conocimientos específicos en el Área del Derecho para la asesoría y contestaciones de requerimientos, acciones constitucionales y demás temas legales relacionados con la Gerencia."
+   ],
+   "rubro": "AC.2.1.2.02.02.009.01",
+   "rubroNombre": "Honorarios profesionales",
+   "idoneidad": "",
+   "mesesSug": 4,
+   "vigTexto": "",
+   "valorSug": 18400000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "ANDRÉS FELIPE OSPINA RUIZ",
+    "ndoc": "1045678123",
+    "sexo": "m",
+    "cdp": "2026.CEN.01.000869",
+    "rp": "2026.CEN.01.000869",
+    "consec": 72,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   }
+  },
+  {
+   "id": "abogado-externo",
+   "nombre": "Abogado externo – asesoría legal, administrativa y contractual",
+   "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA BRINDAR ASESORÍA Y APOYO JURÍDICO EXTERNO A LA ESE HOSPITAL LOCAL MARÍA LA BAJA, MEDIANTE EL ACOMPAÑAMIENTO A LOS DIFERENTES PROCESOS Y ACTUACIONES DE CARÁCTER LEGAL, ADMINISTRATIVO Y CONTRACTUAL QUE LE SEAN ASIGNADOS, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ENTIDAD.",
+   "tipo": "SERVICIOS PROFESIONALES",
+   "obligaciones": [
+    "Brindar concepto, asesoría y acompañamiento jurídico oportuno a la Dirección General, Subdirecciones y demás dependencias de la E.S.E. HOSPITAL LOCAL MARÍA LA BAJA en los asuntos legales, administrativos, financieros y operacionales que le sean asignados.",
+    "Asesorar y apoyar en la sustanciación y respuesta de actuaciones administrativas, procesos disciplinarios internos, investigaciones fiscales, disciplinarias o penales promovidas por organismos de control (Procuraduría, Contraloría, Personería, Fiscalía, Superintendencia Nacional de Salud, entre otros).",
+    "Apoyar a realizar el seguimiento, proyectar o revisar las contestaciones de demandas, acciones de tutela, medios de control, incidentes de desacato, peticiones, reclamos y solicitudes de conciliación extrajudicial en los que la E.S.E. sea parte o tenga interés directo.",
+    "Asistir y participar con voz pero sin voto (cuando aplique) en el Comité de Conciliación, Comité de Contratación y demás comités institucionales donde se requiera su criterio y soporte jurídico.",
+    "Apoyar a la realización de reuniones de comités con sus respectivas actas, consignando las tareas, compromisos y / o tareas y actividades pendientes para el cumplimiento de compromisos y obligaciones asumidas.",
+    "Realizar el apoyo jurídico en la defensa jurídica de los intereses de la entidad ante requerimientos judiciales, jurídicos y/o administrativos que pudieran realizar. Guardar estricta reserva y confidencialidad sobre la información, datos personales, expedientes administrativos y documentos institucionales a los que tenga acceso en desarrollo del contrato, garantizando la observancia de la Ley 1581 de 2012."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Elaboración de conceptos técnicos sobre la interpretación de normas aplicables al sector salud, función pública y gestión hospitalaria.",
+    "Apoyar en la redacción y respuesta a Derechos de Petición, Acciones de Tutela, requerimientos de entes de control (Contraloría, Procuraduría, Personería) y la Superintendencia Nacional de Salud",
+    "Asesoría en procedimientos administrativos, de personal, disciplinarios o de atención al usuario que requieran sustento jurídico.",
+    "Asistencia o asesoría en audiencias de conciliación, requerimientos judiciales o administrativos cuando le sea delegado."
+   ],
+   "necesidad": [
+    "La E.S.E. Hospital Local María La Baja requiere garantizar que sus actuaciones legales, administrativas y contractuales se ajusten estrictamente al ordenamiento jurídico vigente y a sus lineamientos institucionales. En el desarrollo de su gestión diaria, la entidad adelanta múltiples procesos que demandan la expedición de actos administrativos, la estructuración y seguimiento de procesos contractuales, la respuesta a requerimientos de entes de control y ciudadanos, y la atención de asuntos legales que prevengan el daño antijurídico. Dado que la carga operativa y la complejidad de estos trámites superan la capacidad instalada de la planta de personal, surge la necesidad imperiosa de contratar la prestación de servicios profesionales de asesoría y apoyo jurídico externo. Este acompañamiento especializado permitirá respaldar la toma de decisiones, blindar jurídicamente la gestión institucional, optimizar la ejecución contractual y proteger los intereses patrimoniales y normativos de la E.S.E.",
+    "Es así que la Empresa Social Del Estado Hospital Local María La Baja, por no poseer el personal suficiente para el desarrollo de las actividades de la PRESTACIÓN DE SERVICIOS PROFESIONALES PARA BRINDAR ASESORÍA Y APOYO JURÍDICO EXTERNO A LA ESE HOSPITAL LOCAL MARÍA LA BAJA, MEDIANTE EL ACOMPAÑAMIENTO A LOS DIFERENTES PROCESOS Y ACTUACIONES DE CARÁCTER LEGAL, ADMINISTRATIVO Y CONTRACTUAL QUE LE SEAN ASIGNADOS, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ENTIDAD. , se requiere la contratación de las actividades de las dimensiones antes descritas. La necesidad descrita repercutirá en la buena marcha operacional reflejado en las actuaciones legales y administrativas del centro hospitalario, Impartiendo gestiones para alcanzar los objetivos y metas establecidas por la actual administración dentro de sus rutas de trabajo."
+   ],
+   "conveniencia": [
+    "La conveniencia de la presente contratación radica en la necesidad imperiosa de la E.S.E. Hospital Local María La Baja de blindar jurídicamente sus decisiones e intervenciones administrativas, contractuales y asistenciales, asegurando un ajuste estricto al ordenamiento legal vigente. Toda vez que la entidad requiere gestionar un volumen constante de procesos normativos y mitigar la exposición a riesgos de litigiosidad o fallos adverso que comprometan la estabilidad financiera del hospital, la vinculación de un apoyo jurídico externo especializado fortalece la capacidad analítica y procedimental de la administración, garantizando una adecuada formulación de contratos, la oportuna sustanciación de conceptos legales y la defensa sólida de los intereses institucionales.",
+    "En términos de oportunidad, el requerimiento resulta plenamente pertinente para el desarrollo de la gestión institucional de la vigencia, en razón a que las dinámicas contractuales y operativas de la E.S.E. exigen un acompañamiento técnico continuo e inmediato que impida paralizaciones o reproches por parte de los entes de control. Disponer en tiempo real de asesoría técnica calificada en la etapa previa, selectiva, ejecutiva y postcontractual, así como en la atención de requerimientos gubernamentales y ciudadanos, asegura que la entidad dé cumplimiento ágil, eficaz y sin dilaciones a sus metas del plan de gestión, protegiendo en todo momento la legalidad y la continuidad en la prestación del servicio público de salud."
+   ],
+   "consideraciones": [],
+   "rubro": "AC.2.1.2.02.02.009.01",
+   "rubroNombre": "Honorarios profesionales",
+   "idoneidad": "",
+   "mesesSug": 4,
+   "vigTexto": "",
+   "valorSug": 18400000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "LAURA MARCELA TORRES DÍAZ",
+    "ndoc": "1050987456",
+    "sexo": "f",
+    "cdp": "2026.CEN.01.000872",
+    "rp": "2026.CEN.01.000872",
+    "consec": 75,
+    "fnec": "2026-08-28",
+    "fcdp": "",
+    "fsus": "2026-09-01"
+   }
+  },
+  {
+   "id": "abogado-externo-contratacion",
+   "nombre": "Abogado externo – contratación y actos administrativos",
+   "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA BRINDAR ASESORIA Y APOYO JURIDICO EXTERNO A LA E.S.E. HOSPITAL LOCAL MARIA LA BAJA, MEDIANTE EL ACOMPAÑAMIENTO A LOS DIFERENTES PROCESOS Y ACTUACIONES DE CARÁCTER LEGAL, ADMINISTRATIVO Y CONTRACTUAL QUE LE SEAN ASIGNADOS DE CONFORMIDAD CON LA NORMATIVA VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES Y LAS NECESIDADES DE LA ENTIDAD. CONTRATANTE: 1) Realizar todas las acciones tendientes al cumplimiento del contrato. 2) Ejercer la vigilancia en debida forma por intermedio del supervisor o del funcionario delegado para tal fin. 3) Suministrar toda la información requerida en cumplimiento del objeto contractual. 4) Pagar el contrato según la periocidad pactada. 5) Expedir el respectivo registró presupuestal. 6) Verificar los aportes efectuados de seguridad social en favor del contratista. Las demás que se requieran para el cumplimiento y desarrollo del objeto contractual. CONTRATISTA: 1) Garantizar el cumplimiento del objeto contractual y de las obligaciones pactadas. 2) Obrar con seriedad y diligencia en el servicio contratado. 3) Reportar en caso de cualquier novedad o anomalía de manera inmediata la situación al funcionario encargado de la Supervisión del contrato. 4) Acatar las directrices que durante el desarrollo del contrato le imparta la E.S.E. a través de la Supervisión o de la Gerencia. 5) Apoyar la elaboración y realizar la revisión jurídica de estudios previos, pliegos de condiciones, términos de referencia, solicitudes de oferta y documentos de selección. 6) Proyectar y revisar las minutas de contratos, convenios, otrosíes, adiciones, prórrogas, suspensiones, modificaciones y actas de liquidación que requiera la E.S.E. 7) Asesorar y validar legalmente el cumplimiento de las pólizas y garantías presentadas por los contratistas y proveedores de la entidad. 8) Proyectar las respuestas a las observaciones presentadas por los interesados dentro de los procesos de selección precontractual. 9) Elaborar, revisar y fundamentar jurídicamente las resoluciones, acuerdos, directivas y demás actos administrativos encomendados por la Gerencia o las áreas competentes. 10) Proyectar las respuestas técnicas y jurídicas a los requerimientos, informes de auditoría, hallazgos y solicitudes formuladas por la Contraloría, Procuraduría, Personería y Superintendencia Nacional de Salud, entre otros. 11) Apoyar en la proyección de contestación de demandas, acciones de tutela, incidentes de desacato, medios de control administrativos y solicitudes de conciliación extrajudicial en las que esté vinculada la E.S.E. 12) Brindar asesoría preventiva y permanente a la Gerencia y a los comités institucionales en la adopción de decisiones que impliquen impacto legal o financiero para el Hospital. 13) Asistir, participar y conceptuar en las sesiones de los Comités de Contratación, Conciliación o demás instancias institucionales cuando sea requerido por la entidad. 14) Guardar estricta reserva y confidencialidad sobre la información, datos personales, expedientes administrativos y documentos institucionales a los que tenga acceso en desarrollo del contrato, garantizando la observancia de la Ley 1581 de 2012 15) Guardar la debida y completa reserva y confidencialidad sobre la información y los documentos de que tenga conocimiento o a los que tenga acceso en virtud del contrato. 16) Realizarse el examen médico ocupacional de que trata el artículo 18 del decreto 0723 de abril 15 de 2013 y entregar el resultado a la E.S.E. dentro del término establecido para el efecto. 17) Asumir de manera total y exclusiva, la responsabilidad derivada de la calidad e idoneidad de las actividades objeto del contrato, así como de los actos u omisiones. En consecuencia, se compromete a mantener libre a la E.S.E. de cualquier responsabilidad por este aspecto y a salir siempre en defensa de la entidad contratante frente a reclamaciones judiciales o extrajudiciales, acciones de tutela, acciones de cumplimiento que le instaure personas afectadas en razón del desarrollo del objeto contractual y a reconocerle a la E.S.E. Contratante, cualquier suma que esta entidad deba pagar por tal concepto. 18) Realizar aquellas actividades y obligaciones que se den en la ejecución para la satisfacción del objeto contractual. 19) Presentar Cuenta de Cobro e informe de Gestión anexando planilla de seguridad social debidamente pagada, para el pago de la gestión realizada, previa certificado de cumplimiento del supervisor de la entidad.",
+   "tipo": "SERVICIOS PROFESIONALES",
+   "obligaciones": [
+    "Apoyar la elaboración y realizar la revisión jurídica de estudios previos, pliegos de condiciones, términos de referencia, solicitudes de oferta y documentos de selección.",
+    "Proyectar y revisar las minutas de contratos, convenios, otrosíes, adiciones, prórrogas, suspensiones, modificaciones y actas de liquidación que requiera la E.S.E.",
+    "Asesorar y validar legalmente el cumplimiento de las pólizas y garantías presentadas por los contratistas y proveedores de la entidad.",
+    "Proyectar las respuestas a las observaciones presentadas por los interesados dentro de los procesos de selección precontractual.",
+    "Elaborar, revisar y fundamentar jurídicamente las resoluciones, acuerdos, directivas y demás actos administrativos encomendados por la Gerencia o las áreas competentes.",
+    "Proyectar las respuestas técnicas y jurídicas a los requerimientos, informes de auditoría, hallazgos y solicitudes formuladas por la Contraloría, Procuraduría, Personería y Superintendencia Nacional de Salud, entre otros.",
+    "Apoyar en la proyección de contestación de demandas, acciones de tutela, incidentes de desacato, medios de control administrativos y solicitudes de conciliación extrajudicial en las que esté vinculada la E.S.E.",
+    "Brindar asesoría preventiva y permanente a la Gerencia y a los comités institucionales en la adopción de decisiones que impliquen impacto legal o financiero para el Hospital.",
+    "Asistir, participar y conceptuar en las sesiones de los Comités de Contratación, Conciliación o demás instancias institucionales cuando sea requerido por la entidad."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Asistir en la elaboración, revisión y validación legal de los estudios previos, pliegos de condiciones, términos de referencia, minutas de contratos, convenios, adiciones, prórrogas, modificaciones y actas de liquidación contractual que requiera la entidad.",
+    "Brindar soporte en las fases precontractual, contractual y postcontractual, garantizando la observancia del Estatuto Contratación de la E.S.E. y el régimen normativo aplicable al sector salud.",
+    "Proferir conceptos jurídicos especializados sobre la viabilidad legal de procedimientos contractuales y la atención de solicitudes u observaciones presentadas por los proponentes o contratistas.",
+    "Elaborar, revisar y conceptuar sobre resoluciones, acuerdos, circulares y demás actos administrativos que deba expedir la Gerencia o las distintas dependencias del hospital.",
+    "Elaborar y revisar las respuestas a los requerimientos, hallazgos, informes u observaciones emitidos por organismos de control (Procuraduría, Contraloría, Personería, Superintendencia Nacional de Salud, entre otros).",
+    "Proyectar las respuestas a derechos de petición, recursos de reposición, apelación y demás solicitudes de carácter legal formuladas por usuarios, funcionarios, exfuncionarios o terceros.",
+    "Brindar apoyo técnico-jurídico en la preparación de defensas, contestación de demandas, acciones de tutela, incidentes de desacato y conciliaciones prejudiciales o judiciales en las que sea parte la E.S.E.",
+    "Acompañar el monitoreo de los procesos judiciales y administrativos en trámite, sugiriendo estrategias legales de prevención del daño antijurídico."
+   ],
+   "necesidad": [
+    "La E.S.E. Hospital Local María La Baja requiere de manera prioritaria contar con acompañamiento, asesoría y apoyo jurídico externo continuo y especializado en las áreas legal, administrativa y contractual. La entidad maneja un volumen considerable de procesos administrativos, actuaciones judiciales, peticiones, requerimientos de entes de control y procedimientos de contratación pública bajo el régimen especial de salud (Ley 100 de 1993).",
+    "Actualmente, la E.S.E. no dispone en su planta de personal de un equipo jurídico suficiente para asumir con la exclusividad, oportunidad y rigor técnico necesarios la carga operativa y la complejidad de las distintas actuaciones legales que demanda el giro ordinario de sus funciones.",
+    "Por tanto, existe la necesidad imperiosa de vincular un profesional en derecho con experiencia en el sector público y de la salud. Este perfil garantizará el blindaje jurídico de los procesos institucionales, la oportuna respuesta a las autoridades de control, la adecuada estructuración contractual y la defensa técnica de los intereses de la entidad, asegurando que sus actuaciones se enmarquen estrictamente en la normatividad vigente y en las políticas institucionales."
+   ],
+   "conveniencia": [
+    "La vinculación de este servicio resulta altamente conveniente para la E.S.E. Hospital Local María La Baja, ya que permite fortalecer su gestión institucional mediante la asistencia legal experta en la toma de decisiones administrativas, la gestión contractual y la atención preventiva de controversias jurídicas. Contar con un soporte jurídico externo especializado minimiza el riesgo de responsabilidades legales, disciplinarias, fiscales o patrimoniales para la entidad y sus directivos, garantizando que todos los actos y contratos se estructuren bajo criterios de legalidad, transparencia y eficacia dentro del marco normativo del sector salud.",
+    "La oportunidad de la contratación radica en la urgencia e inmediatez con la que la entidad debe dar trámite continuo a sus procesos de contratación pública, atender requerimientos de organismos de control y respuesta a acciones judiciales o administrativas en curso. Postergar o carecer de este apoyo técnico-jurídico pondría en riesgo la continuidad de las operaciones hospitalarias y el cumplimiento de las metas institucionales, por lo que resulta indispensable contar con el servicio de forma inmediata para asegurar la fluidez de las actuaciones legales y la protección integral de los intereses del Hospital."
+   ],
+   "consideraciones": [
+    "Se requiere una persona con conocimientos específicos en el Área del Derecho para la asesoría y contestaciones de requerimientos, acciones constitucionales y demás temas legales relacionados con la Gerencia."
+   ],
+   "rubro": "AC.2.1.2.02.02.009.01",
+   "rubroNombre": "Honorarios profesionales",
+   "idoneidad": "",
+   "mesesSug": 4,
+   "vigTexto": "",
+   "valorSug": 18400000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "NATALIA ISABEL ROJAS PÉREZ",
+    "ndoc": "1047321654",
+    "sexo": "f",
+    "cdp": "2026.CEN.01.000871",
+    "rp": "2026.CEN.01.000871",
+    "consec": 74,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   }
+  },
+  {
+   "id": "abogado-contratacion",
+   "nombre": "Abogado – contratación (apoyo a la Gerencia)",
+   "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA BRINDAR ASESORIA Y APOYO JURIDICO A LA GERENCIA Y A LA ESE HOSPITAL LOCAL MARIA LA BAJA EN LOS PROCESOS DE CONTRATACIÓN, MEDIANTE EL ACOMPAÑAMIENTO, REVISIÓN Y FORTALECIMIENTO DE LA GESTIÓN CONTRACTUAL DE LA ENTIDAD, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS Y NECESIDADES INSTITUCIONALES. 3.3. OBLIGACIONES GENERALES.",
+   "tipo": "SERVICIOS PROFESIONALES",
+   "obligaciones": [
+    "Elaborar y revisar los estudios previos, análisis del sector y matrices de riesgos para los procesos contractuales de la E.S.E.",
+    "Proyectar los términos de referencia, pliegos de condiciones o invitaciones públicas y sus adendas, garantizando su ajuste al Manual de Contratación de la E.S.E. y a la normatividad vigente.",
+    "Elaborar la minuta de los contratos y/o convenios derivados de las modalidades de selección del manual de contratación interno.",
+    "Realizar la evaluación jurídica de las ofertas o propuestas presentadas por los interesados y elaborar los informes de evaluación correspondientes.",
+    "Proyectar las respuestas a las observaciones presentadas por los proponentes en las distintas etapas del proceso de selección.",
+    "Participar, cuando sea requerido, como asesor en el Comité de Compras y Contratación de la E.S.E.",
+    "Revisar la idoneidad y suficiencia jurídica de las garantías únicas (pólizas) presentadas por los contratistas y proyectar los actos de aprobación.",
+    "Proyectar las modificatorias, adiciones, prórrogas, suspensiones o reinicios de los contratos suscritos por la E.S.E.",
+    "Brindar asesoría jurídica para la proyección de las actas de liquidación (bilateral o unilateral) de los contratos.",
+    "Proyectar conceptos jurídicos sobre requerimientos, presuntos incumplimientos, aplicación de multas, cláusulas penales o caducidad."
+   ],
+   "supervisor": "adm",
+   "alcances": [
+    "Asesorar y revisar la estructuración técnica, jurídica y financiera de los estudios y documentos previos.",
+    "Elaborar los pliegos de condiciones, términos de referencia e invitaciones públicas o directas según la modalidad aplicable.",
+    "Elaborar o revisar las evaluaciones jurídicas de las ofertas o propuestas presentadas por los oferentes.",
+    "Redactar la respuesta a las observaciones jurídicas formuladas por los interesados a los pliegos de condiciones o invitaciones.",
+    "Verificar la adecuación jurídica de las pólizas de cumplimiento, responsabilidad civil u otras garantías requeridas a los contratistas.",
+    "Brindar soporte legal a los supervisores designados para el trámite de suspensiones, cesiones, modificaciones o imposición de multas/sanciones por incumplimiento.",
+    "Elaborar las actas de liquidación bilateral o unilateral de los contratos y convenios suscritos por la entidad.",
+    "Redactar y revisar las minutas de contratos, convenios, otrosíes, adiciones, prorrogas o suspensiones que requiera el Hospital."
+   ],
+   "necesidad": [
+    "Actualmente, el volumen de operaciones, la complejidad técnica de las modalidades de contratación en el sector salud (compra de medicamentos, mantenimiento de equipos biomédicos, servicios asistenciales, entre otros) y la constante actualización legislativa y jurisprudencial hacen indispensable contar con un profesional del derecho con experiencia demostrable en contratación pública y régimen de Empresas Sociales del Estado. Las razones fundamentales que justifican esta contratación son:",
+    "• Gestión integral del ciclo contractual: Se requiere soporte jurídico técnico continuo en las etapas precontractual (estudios previos, pliegos, invitaciones), contractual (minutas, adiciones, modificaciones) y postcontractual (liquidaciones).",
+    "• Cumplimiento normativo y mitigación del riesgo: Garantizar el cumplimiento del Estatuto Interno de Contratación y las directrices de Colombia Compra Eficiente, evitando vicios de nulidad, controversias o hallazgos por parte de los entes de control (Contraloría, Procuraduría y Personería).",
+    "• Direccionamiento en plataformas de contratación estatal: Asegurar el cargue oportuno, riguroso y transparente de los procesos en el sistema SECOP II, conforme a los lineamientos legales exigidos a las entidades públicas.",
+    "• Atención a entes de control y peticiones: Proyectar respuestas oportunas a requerimientos de organismos de control y a derechos de petición de proveedores, oferentes o la comunidad en materia precontractual y contractual."
+   ],
+   "conveniencia": [
+    "La contratación de un profesional del Derecho especializado en contratación pública resulta conveniente para la Empresa Social del Estado Hospital Local María La Baja, por cuanto garantiza la seguridad jurídica y el estricto cumplimiento de los principios de transparencia, economía y selección objetiva en todas las fases del proceso contractual (precontractual, contractual y postcontractual). Al contar con un experto dedicado a la estructuración de estudios previos, pliegos de condiciones, revisión de expedientes y adecuada gestión en la plataforma SECOP II, la entidad mitiga de manera efectiva el riesgo de contingencias legales, vicios de nulidad o hallazgos por parte de los organismos de control, asegurando que la adquisición de bienes y servicios asistenciales se realice en apego al ordenamiento jurídico colombiano.",
+    "Asimismo, la vinculación es oportuna debido a que responde a una necesidad actual e inmediata requerida para dar cumplimiento al Plan Anual de Adquisiciones de la presente vigencia y mantener el flujo ininterrumpido de las operaciones institucionales. Dado que la planta de personal actual no dispone de la suficiencia o dedicación exclusiva para absorber el alto volumen de trámites precontractuales y de liquidación que exige el hospital diario, disponer de esta asesoría legal en este momento evita dilataciones en la compra de insumos, medicamentos y servicios asistenciales esenciales, salvaguardando así la continuidad en la prestación del servicio público de salud para la comunidad del municipio."
+   ],
+   "consideraciones": [],
+   "rubro": "AC.2.1.2.02.02.009.01",
+   "rubroNombre": "Honorarios profesionales",
+   "idoneidad": "",
+   "mesesSug": 4,
+   "vigTexto": "",
+   "valorSug": 18400000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "CARLOS ANDRÉS MEJÍA SALAS",
+    "ndoc": "73185246",
+    "sexo": "m",
+    "cdp": "2026.CEN.01.000870",
+    "rp": "2026.CEN.01.000870",
+    "consec": 1,
+    "fnec": "2026-08-31",
     "fcdp": "2026-09-01",
     "fsus": "2026-09-01"
    }
@@ -1634,6 +1858,7 @@
  ],
  "usados": [
   "C-HLMLB-20260701-99",
+  "C-HLMLB-20260901-01",
   "C-HLMLB-20260901-08",
   "C-HLMLB-20260901-09",
   "C-HLMLB-20260901-15",
@@ -1651,6 +1876,9 @@
   "C-HLMLB-20260901-61",
   "C-HLMLB-20260901-63",
   "C-HLMLB-20260901-71",
+  "C-HLMLB-20260901-72",
+  "C-HLMLB-20260901-74",
+  "C-HLMLB-20260901-75",
   "C-HLMLB-20260901-88",
   "C-HLMLB-20260901-91",
   "C-HLMLB-20260901-92",
