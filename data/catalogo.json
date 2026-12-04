@@ -1558,6 +1558,52 @@
    "variante": "Matuya"
   },
   {
+   "id": "promotora-nanguma",
+   "nombre": "Promotor(a) de salud – Ñanguma",
+   "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO PROMOTORA DE SALUD PARA DESARROLLAR LAS ACTIVIDADES INHERENTES A SU PERFIL EN EL CORREGIMIENTO DE ÑANGUMA Y SU ÁREA DE INFLUENCIA, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES, LOS ESTÁNDARES DE CALIDAD Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+   "tipo": "APOYO A LA GESTIÓN",
+   "obligaciones": [
+    "Mantener los lugares y elementos directamente involucrados con la atención del paciente con las condiciones de asepsia necesaria.",
+    "Realizar las búsquedas activas de pacientes, visitas domiciliarias y el apoyo en la realización, coordinación y otros de las charlas que se dicten dentro de la entidad.",
+    "Apoyar todas las curaciones que el medico te turno indique.",
+    "Realizar el acompañamiento de remisiones o traslados a centros hospitalarios de mayor complejidad, cumpliendo lo ordenado por el médico de turno y/o supervisora del contrato cuando lo requiera por la necesidad del servicio.",
+    "Realizar desinfección y esterilización del material médico."
+   ],
+   "supervisor": "cie",
+   "alcances": [
+    "La contratación tiene como limites satisfacer la necesidad presentada, para la prestación de servicios como DE APOYO A LA GESTIÓN COMO PROMOTORA DE SALUD PARA DESARROLLAR LAS ACTIVIDADES INHERENTES A SU PERFIL EN EL CORREGIMIENTO LOS BELLOS Y SU ÁREA DE INFLUENCIA, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES, LOS ESTÁNDARES DE CALIDAD Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA.",
+    "Conllevara a la buena marcha del área, garantizando la satisfacción de las necesidades de la comunidad en general.",
+    "La satisfacción de la necesidad repercutirá en la buena marcha de la gestión administrativa y cumplimiento contractual."
+   ],
+   "necesidad": [
+    "La EMPRESA SOCIAL DEL ESTADO HOSPITAL LOCAL DE MARIA LA BAJA, no posee el personal suficiente para el desarrollo de las actividades de la PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO PROMOTORA DE SALUD PARA DESARROLLAR LAS ACTIVIDADES INHERENTES A SU PERFIL EN EL CORREGIMIENTO LOS BELLOS Y SU ÁREA DE INFLUENCIA, DE CONFORMIDAD CON LA NORMATIVIDAD VIGENTE, LOS LINEAMIENTOS INSTITUCIONALES, LOS ESTÁNDARES DE CALIDAD Y LAS NECESIDADES DE LA ESE HOSPITAL LOCAL MARÍA LA BAJA, se requiere la contratación de las actividades de las dimensiones antes descritas. La necesidad descrita repercutirá en la buena marcha operacional reflejando la eficiencia dentro del área, impartiendo gestiones para alcanzar los objetivos y metas establecidas por la actual administración dentro de sus rutas de trabajo."
+   ],
+   "conveniencia": [],
+   "consideraciones": [
+    "Es necesario impartir las actividades concernientes dentro del área, que coadyuven a la labor de los profesionales que dentro del mismo se encuentran."
+   ],
+   "rubro": "AC.2.4.5.02.09.03",
+   "rubroNombre": "Remuneración servicios técnicos",
+   "idoneidad": "",
+   "mesesSug": 2,
+   "vigTexto": "",
+   "valorSug": 3502000,
+   "pagoTexto": "",
+   "ejemplo": {
+    "nombre": "YESICA PAOLA ACOSTA BARRIOS",
+    "ndoc": "1049567321",
+    "sexo": "f",
+    "cdp": "2026.CEN.01.000862",
+    "rp": "2026.CEN.01.000862",
+    "consec": 67,
+    "fnec": "2026-08-28",
+    "fcdp": "2026-09-01",
+    "fsus": "2026-09-01"
+   },
+   "grupo": "Promotor(a) de salud",
+   "variante": "Ñanguma"
+  },
+  {
    "id": "servicios-generales",
    "nombre": "Servicios generales",
    "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN COMO AUXILIAR EN LA ORGANIZACIÓN Y LIMPIEZA DE LAS INSTALACIONES DE LA ENTIDAD Y SERVICIOS GENERALES POR CUENTA DE LA ESE HOSPITA LOCAL MARIA LA BAJA.",
@@ -2845,6 +2891,7 @@
   "C-HLMLB-20260901-08",
   "C-HLMLB-20260901-09",
   "C-HLMLB-20260901-10",
+  "C-HLMLB-20260901-103",
   "C-HLMLB-20260901-105",
   "C-HLMLB-20260901-11",
   "C-HLMLB-20260901-12",
@@ -2879,6 +2926,7 @@
   "C-HLMLB-20260901-64",
   "C-HLMLB-20260901-65",
   "C-HLMLB-20260901-66",
+  "C-HLMLB-20260901-67",
   "C-HLMLB-20260901-69",
   "C-HLMLB-20260901-70",
   "C-HLMLB-20260901-71",
